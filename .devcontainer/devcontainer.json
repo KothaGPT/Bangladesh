@@ -1,0 +1,1 @@
+{"name":"Bangladesh Workspace","build":{"dockerfile":"Dockerfile"},"postCreateCommand":"bash scripts/bootstrap.sh"}

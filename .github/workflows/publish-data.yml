@@ -1,0 +1,46 @@
+name: Publish bangladesh-data
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+concurrency:
+  group: pypi-bangladesh-data
+  cancel-in-progress: false
+jobs:
+  validate-build-publish:
+    if: startsWith(github.event.release.tag_name, 'bangladesh-data-v')
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/bangladesh-data
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: uv sync --all-packages --all-groups
+      - run: uv run pytest
+      - run: uv run python -m tools.release.validate --package bangladesh-data --tag "${GITHUB_REF_NAME}"
+      - run: uv build --package bangladesh-data --out-dir dist/bangladesh-data --clear
+      - run: uv run python -m tools.release.publish --package bangladesh-data --version "${GITHUB_REF_NAME#bangladesh-data-v}" --directory dist/bangladesh-data
+      - name: Generate distribution SBOM
+        uses: anchore/sbom-action@v0
+        with:
+          path: dist/bangladesh-data
+          format: spdx-json
+          output-file: dist/bangladesh-data/sbom.spdx.json
+      - name: Attest distribution provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: "dist/bangladesh-data/*"
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/bangladesh-data/

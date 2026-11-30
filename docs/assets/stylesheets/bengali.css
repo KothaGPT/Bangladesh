@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap");
+
+/* Noto Sans Bengali is the primary font for all Bengali documentation. */
+
+:root {
+  --bangladesh-font-bengali: "Noto Sans Bengali", "Noto Sans", sans-serif;
+}
+
+body,
+.md-typeset {
+  font-family: var(--bangladesh-font-bengali);
+  font-feature-settings: "kern";
+  text-rendering: optimizeLegibility;
+}
+
+code,
+pre,
+.md-typeset code {
+  font-family: "Roboto Mono", monospace;
+}

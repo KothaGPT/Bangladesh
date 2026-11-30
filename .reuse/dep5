@@ -1,0 +1,17 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+
+Files: packages/** tools/** tests/** examples/** docs/** .github/** .config/** .devcontainer/** apps/** services/** deployments/** research/** benchmarks/** scripts/** .changes/**
+Copyright: 2026 Bangladesh Contributors
+License: MIT
+
+Files: README.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md GOVERNANCE.md SUPPORT.md CHANGELOG.md AUTHORS.md CITATION.cff FUNDING.yml Makefile pyproject.toml mkdocs.yml SCAFFOLD_STATUS.md IMPLEMENTATION_PLAN.md IMPLEMENTATION_SUMMARY.md scaffold-manifest.json THIRD-PARTY-NOTICES.md .editorconfig .gitattributes .gitignore .pre-commit-config.yaml
+Copyright: 2026 Bangladesh Contributors
+License: MIT
+
+Files: datasets/README.md datasets/manifest.json datasets/schemas/** datasets/**/README.md sources/**
+Copyright: 2026 Bangladesh Contributors
+License: MIT
+
+Files: LICENSE LICENSES/MIT.txt uv.lock
+Copyright: 2026 Bangladesh Contributors
+License: MIT

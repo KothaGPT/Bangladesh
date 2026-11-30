@@ -1,0 +1,15 @@
+name: Data correction
+description: Report a sourced dataset correction.
+body:
+  - type: input
+    id: dataset
+    attributes: { label: Dataset ID and record ID }
+    validations: { required: true }
+  - type: textarea
+    id: correction
+    attributes: { label: Existing value and correction }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Evidence URL }
+    validations: { required: true }

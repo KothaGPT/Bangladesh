@@ -1,0 +1,19 @@
+name: Dataset validation
+on:
+  pull_request:
+    paths: ["datasets/**", "sources/**", "schemas/**"]
+  push:
+    branches: [main]
+    paths: ["datasets/**", "sources/**", "schemas/**"]
+permissions: { contents: read }
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: uv sync --all-packages --all-groups
+      - run: uv run python -m tools.development.check_schemas
+      - run: uv run bangladesh data validate --root datasets --strict
