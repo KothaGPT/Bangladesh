@@ -1,0 +1,14 @@
+services:
+  api:
+    build:
+      context: ../..
+      dockerfile: services/api/Dockerfile
+    environment:
+      BANGLADESH_DATA_DIR: /data
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../../datasets:/data:ro
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
