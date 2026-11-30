@@ -21,7 +21,7 @@ def atomic_destination(destination: str | Path) -> Iterator[tuple[Path, Path]]:
     temporary = Path(temporary_name)
     try:
         yield target, temporary
-        with temporary.open("rb") as stream:
+        with temporary.open("r+b") as stream:
             os.fsync(stream.fileno())
         os.replace(temporary, target)
     except Exception:
