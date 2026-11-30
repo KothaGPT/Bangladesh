@@ -4,35 +4,53 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-data
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-sdk
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-schema
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-catalog
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-cli
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-search
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
   - package-ecosystem: pip
     directory: /packages/bangladesh-api
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ⬆
