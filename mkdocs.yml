@@ -1,0 +1,36 @@
+site_name: বাংলাদেশ · Bangladesh
+site_description: Bangladesh Open Data & Developer Ecosystem
+strict: true
+nav:
+  - Home: index.md
+  - Getting started: getting-started/quickstart.md
+  - Architecture: architecture/overview.md
+  - Packages:
+      - Data: packages/data.md
+      - SDK: packages/sdk.md
+      - Catalog: packages/catalog.md
+      - API: packages/api.md
+  - Governance: data-governance/licensing.md
+  - Bengali: localization/bengali.md
+  - Operations:
+      - Release guide: development/releasing.md
+      - Development: development/README.md
+      - Security: security/README.md
+      - Deployment: deployment/README.md
+  - References:
+      - CLI: cli/README.md
+      - SDK: sdk/README.md
+      - API: api/README.md
+      - Data sources: data-sources/README.md
+      - Dataset model: datasets/README.md
+      - Contributing: contributing/README.md
+      - API reference: reference/README.md
+      - Bengali font: assets/fonts/NotoSansBengali/README.md
+theme:
+  name: material
+  font:
+    text: Noto Sans Bengali
+    code: Roboto Mono
+  features: [navigation.sections, content.code.copy]
+extra_css: [assets/stylesheets/bengali.css]
+markdown_extensions: [admonition, tables, toc, pymdownx.superfences]
