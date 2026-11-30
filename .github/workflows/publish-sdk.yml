@@ -44,7 +44,7 @@ jobs:
           format: spdx-json
           output-file: dist/bangladesh-sdk/sbom.spdx.json
       - name: Attest distribution provenance
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: "dist/bangladesh-sdk/*"
       - uses: pypa/gh-action-pypi-publish@release/v1
