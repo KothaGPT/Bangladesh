@@ -1,0 +1,11 @@
+name: Feature request
+description: Propose a feature.
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: Problem and use case }
+    validations: { required: true }
+  - type: textarea
+    id: solution
+    attributes: { label: Proposed behavior }
+    validations: { required: true }

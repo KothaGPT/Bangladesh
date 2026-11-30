@@ -1,0 +1,38 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-data
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-sdk
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-schema
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-catalog
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-cli
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-search
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /packages/bangladesh-api
+    schedule:
+      interval: weekly

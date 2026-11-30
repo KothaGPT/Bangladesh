@@ -1,0 +1,18 @@
+name: Dataset request
+description: Propose a new dataset.
+body:
+  - type: input
+    id: name
+    attributes: { label: Dataset name and domain }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Authoritative source URL }
+    validations: { required: true }
+  - type: input
+    id: license
+    attributes: { label: License or redistribution terms }
+  - type: textarea
+    id: fields
+    attributes: { label: Proposed fields and intended use }
+    validations: { required: true }

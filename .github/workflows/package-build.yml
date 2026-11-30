@@ -1,0 +1,25 @@
+name: Build distributions
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: uv sync --all-packages --all-groups
+      - run: uv run python -m tools.development.check_schemas
+      - run: uv build --package bangladesh-schema
+      - run: uv build --package bangladesh-data
+      - run: uv build --package bangladesh-sdk
+      - run: uv build --package bangladesh-catalog
+      - run: uv build --package bangladesh-search
+      - run: uv build --package bangladesh-cli
+      - run: uv build --package bangladesh-api
+      - uses: actions/upload-artifact@v4
+        with: { name: distributions, path: dist/ }

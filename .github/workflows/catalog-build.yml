@@ -1,0 +1,20 @@
+name: Catalog build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["datasets/**", "sources/**"]
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: uv sync --all-packages --all-groups
+      - run: uv run python -m tools.development.check_schemas
+      - run: uv run bangladesh catalog build --source datasets --output build/catalog
+      - uses: actions/upload-artifact@v4
+        with: { name: catalog, path: build/catalog/ }

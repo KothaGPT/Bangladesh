@@ -1,0 +1,29 @@
+name: Validate release candidate
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Package to validate
+        required: true
+        type: choice
+        options: [bangladesh-data, bangladesh-sdk]
+      version:
+        description: Strict SemVer version (must match package pyproject and changelog)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: uv sync --all-packages --all-groups
+      - run: uv run pytest
+      - run: uv run python -m tools.release.validate --package "${{ inputs.package }}" --tag "${{ inputs.package }}-v${{ inputs.version }}"
+      - run: uv build --package "${{ inputs.package }}" --out-dir "dist/${{ inputs.package }}" --clear
+      - run: uv run python -m tools.release.publish --package "${{ inputs.package }}" --version "${{ inputs.version }}" --directory "dist/${{ inputs.package }}"
