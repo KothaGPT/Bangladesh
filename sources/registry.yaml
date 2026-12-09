@@ -49,6 +49,11 @@ sources:
     url: https://www.wikidata.org/
     license:
       status: pending_review
+  - id: geoboundaries
+    name: geoBoundaries
+    url: https://www.geoboundaries.org/
+    license:
+      status: pending_review
   - id: geonames
     name: GeoNames geographical database
     url: https://www.geonames.org/

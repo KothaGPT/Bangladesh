@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "geojson",
+      "path": "boundaries.geojson",
+      "records": 64,
+      "sha256": "71d19db17156e3def6312e3038b4bd5cd6faf48973619aad0599e1307f6f69ab"
+    }
+  ],
+  "id": "bd.geography.district-boundaries",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের জেলার সীমানা (সরলীকৃত)",
+    "en": "District boundaries of Bangladesh (simplified)"
+  },
+  "primary_file": "boundaries.geojson",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:37:25.968000Z",
+    "sources": [
+      {
+        "id": "geoboundaries",
+        "name": "geoBoundaries gbOpen BGD ADM2 (BBS/OCHA via HDX)",
+        "retrieved_at": "2026-12-09T15:37:25.968000Z",
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM2/"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}

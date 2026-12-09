@@ -8,7 +8,7 @@ Files: README.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md GOVERNANCE.md SU
 Copyright: 2026 Bangladesh Contributors
 License: MIT
 
-Files: datasets/README.md datasets/manifest.json datasets/schemas/** datasets/**/README.md datasets/**/*.json sources/**
+Files: datasets/README.md datasets/manifest.json datasets/schemas/** datasets/**/README.md datasets/**/*.json datasets/**/*.geojson sources/**
 Copyright: 2026 Bangladesh Contributors
 License: MIT
 
