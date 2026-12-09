@@ -1,3 +1,46 @@
 version: 1
-sources: []
-# Add exact official/public source metadata only after checking source terms.
+# Candidate authoritative sources for Bangladesh datasets.
+# All entries remain license.status: pending_review until maintainers and
+# legal review confirm redistribution terms. Do not mark approved without
+# an SPDX license ID and documented permission evidence.
+sources:
+  - id: bbs
+    name: Bangladesh Bureau of Statistics (BBS)
+    url: https://bbs.gov.bd/
+    license:
+      status: pending_review
+  - id: bangladesh-bank
+    name: Bangladesh Bank
+    url: https://www.bb.org.bd/en/index.php/econdata
+    license:
+      status: pending_review
+  - id: banbeis
+    name: Bangladesh Bureau of Educational Information and Statistics (BANBEIS)
+    url: https://banbeis.gov.bd/
+    license:
+      status: pending_review
+  - id: dghs
+    name: Directorate General of Health Services (DGHS)
+    url: https://dghs.gov.bd/
+    license:
+      status: pending_review
+  - id: nbr
+    name: National Board of Revenue (NBR)
+    url: https://nbr.gov.bd/
+    license:
+      status: pending_review
+  - id: bmd
+    name: Bangladesh Meteorological Department (BMD)
+    url: https://www.bmd.gov.bd/web/en/
+    license:
+      status: pending_review
+  - id: geonames
+    name: GeoNames geographical database
+    url: https://www.geonames.org/
+    license:
+      status: pending_review
+  - id: openstreetmap
+    name: OpenStreetMap
+    url: https://www.openstreetmap.org/
+    license:
+      status: pending_review
