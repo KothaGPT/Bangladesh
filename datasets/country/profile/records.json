@@ -1,0 +1,39 @@
+[
+  {
+    "calling_code": "+880",
+    "capital": "Dhaka",
+    "capital_bn": "ঢাকা",
+    "currency_code": "BDT",
+    "currency_name_bn": "টাকা",
+    "currency_name_en": "Taka",
+    "divisions": 8,
+    "id": "bangladesh",
+    "iso_a2": "BD",
+    "iso_a3": "BGD",
+    "iso_numeric": "050",
+    "languages": [
+      {
+        "code": "bn",
+        "name_bn": "বাংলা",
+        "name_en": "Bengali",
+        "official": true
+      },
+      {
+        "code": "en",
+        "name_bn": "ইংরেজি",
+        "name_en": "English",
+        "official": false
+      }
+    ],
+    "name_bn": "বাংলাদেশ",
+    "name_en": "Bangladesh",
+    "official_name_bn": "গণপ্রজাতন্ত্রী বাংলাদেশ",
+    "official_name_en": "People's Republic of Bangladesh",
+    "region": "South Asia",
+    "subregion": "Southern Asia",
+    "timezones": [
+      "Asia/Dhaka"
+    ],
+    "type": "country"
+  }
+]

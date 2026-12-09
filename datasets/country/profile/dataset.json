@@ -1,0 +1,35 @@
+{
+  "domain": "country",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 1,
+      "sha256": "04317dbaac35fa632978da518c147c47116692971afe7cfc3a982f21db210a54"
+    }
+  ],
+  "id": "bd.country.profile",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশ দেশের প্রোফাইল",
+    "en": "Bangladesh country profile"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:25:37.980595Z",
+    "sources": [
+      {
+        "id": "iso-3166",
+        "name": "Compiled country reference data (ISO 3166-1, ITU, national records)",
+        "retrieved_at": "2026-12-09T15:25:37.980595Z",
+        "url": "https://www.iso.org/iso-3166-country-codes.html"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}

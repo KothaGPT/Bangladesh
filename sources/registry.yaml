@@ -34,6 +34,11 @@ sources:
     url: https://www.bmd.gov.bd/web/en/
     license:
       status: pending_review
+  - id: iso-3166
+    name: ISO 3166 country codes
+    url: https://www.iso.org/iso-3166-country-codes.html
+    license:
+      status: pending_review
   - id: geonames
     name: GeoNames geographical database
     url: https://www.geonames.org/
