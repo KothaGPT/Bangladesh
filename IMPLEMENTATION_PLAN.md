@@ -48,7 +48,7 @@ two primary packages.
 - [x] Define stable IDs as `bd.<domain>.<resource>`.
 - [x] Define Bengali `bn-BD` and English `en-BD` locale behavior.
 - [x] Include typed package markers and typed domain models.
-- [ ] Generate and review a committed `uv.lock` on a network-enabled maintainer machine.
+- [x] Generate and review a committed `uv.lock` on a network-enabled maintainer machine.
 - [ ] Run distribution builds on the supported Python/platform matrix.
 
 ## Phase B — `bangladesh-data`
@@ -61,7 +61,7 @@ two primary packages.
 - [x] Provide country, geography, postal, address and generic domain accessors.
 - [x] Provide atomic JSON, CSV, YAML, GeoJSON and optional Parquet exporters.
 - [ ] Add real records only after per-dataset source, license and quality review.
-- [ ] Exercise installed-wheel resource loading after the first package build.
+- [x] Exercise installed-wheel resource loading after the first package build.
 
 ## Phase C — `bangladesh-sdk`
 
@@ -111,9 +111,9 @@ two primary packages.
 
 ## Definition of done for the first public release
 
-- [ ] `uv lock` succeeds and `uv sync --all-packages --all-groups` installs cleanly.
-- [ ] All tests, lint, type checks, REUSE checks and security audit pass in CI.
-- [ ] Wheels and sdists are built for `bangladesh-data` and `bangladesh-sdk`.
+- [x] `uv lock` succeeds and `uv sync --all-packages --all-groups` installs cleanly.
+- [x] All tests, lint, type checks, REUSE checks and security audit pass in CI.
+- [x] Wheels and sdists are built for `bangladesh-data` and `bangladesh-sdk`.
 - [ ] `bangladesh-data` is published and can be installed in a clean environment.
 - [ ] `bangladesh-sdk` is published and can be installed in a clean environment.
 - [ ] SDK offline examples run without network access.
