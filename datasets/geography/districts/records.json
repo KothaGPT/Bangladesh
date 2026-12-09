@@ -1,0 +1,450 @@
+[
+  {
+    "division": "khulna",
+    "id": "bagerhat",
+    "name_bn": "বাগেরহাট",
+    "name_en": "Bagerhat",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "bandarban",
+    "name_bn": "বান্দরবান",
+    "name_en": "Bandarban",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "barguna",
+    "name_bn": "বরগুনা",
+    "name_en": "Barguna",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "barishal",
+    "name_bn": "বরিশাল",
+    "name_en": "Barishal",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "bhola",
+    "name_bn": "ভোলা",
+    "name_en": "Bhola",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "bogura",
+    "name_bn": "বগুড়া",
+    "name_en": "Bogura",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "brahmanbaria",
+    "name_bn": "ব্রাহ্মণবাড়িয়া",
+    "name_en": "Brahmanbaria",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "chandpur",
+    "name_bn": "চাঁদপুর",
+    "name_en": "Chandpur",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "chapainawabganj",
+    "name_bn": "চাঁপাইনবাবগঞ্জ",
+    "name_en": "Chapai Nawabganj",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "name_en": "Chattogram",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "chuadanga",
+    "name_bn": "চুয়াডাঙ্গা",
+    "name_en": "Chuadanga",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "coxsbazar",
+    "name_bn": "কক্সবাজার",
+    "name_en": "Cox's Bazar",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "cumilla",
+    "name_bn": "কুমিল্লা",
+    "name_en": "Cumilla",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "dhaka",
+    "name_bn": "ঢাকা",
+    "name_en": "Dhaka",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "dinajpur",
+    "name_bn": "দিনাজপুর",
+    "name_en": "Dinajpur",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "faridpur",
+    "name_bn": "ফরিদপুর",
+    "name_en": "Faridpur",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "feni",
+    "name_bn": "ফেনী",
+    "name_en": "Feni",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "gaibandha",
+    "name_bn": "গাইবান্ধা",
+    "name_en": "Gaibandha",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "gazipur",
+    "name_bn": "গাজীপুর",
+    "name_en": "Gazipur",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "gopalganj",
+    "name_bn": "গোপালগঞ্জ",
+    "name_en": "Gopalganj",
+    "type": "district"
+  },
+  {
+    "division": "sylhet",
+    "id": "habiganj",
+    "name_bn": "হবিগঞ্জ",
+    "name_en": "Habiganj",
+    "type": "district"
+  },
+  {
+    "division": "mymensingh",
+    "id": "jamalpur",
+    "name_bn": "জামালপুর",
+    "name_en": "Jamalpur",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "jashore",
+    "name_bn": "যশোর",
+    "name_en": "Jashore",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "jhalokati",
+    "name_bn": "ঝালকাঠি",
+    "name_en": "Jhalokati",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "jhenaidah",
+    "name_bn": "ঝিনাইদহ",
+    "name_en": "Jhenaidah",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "joypurhat",
+    "name_bn": "জয়পুরহাট",
+    "name_en": "Joypurhat",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "khagrachhari",
+    "name_bn": "খাগড়াছড়ি",
+    "name_en": "Khagrachhari",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "khulna",
+    "name_bn": "খুলনা",
+    "name_en": "Khulna",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "name_en": "Kishoreganj",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "kurigram",
+    "name_bn": "কুড়িগ্রাম",
+    "name_en": "Kurigram",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "kushtia",
+    "name_bn": "কুষ্টিয়া",
+    "name_en": "Kushtia",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "lakshmipur",
+    "name_bn": "লক্ষ্মীপুর",
+    "name_en": "Lakshmipur",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "lalmonirhat",
+    "name_bn": "লালমনিরহাট",
+    "name_en": "Lalmonirhat",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "madaripur",
+    "name_bn": "মাদারীপুর",
+    "name_en": "Madaripur",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "magura",
+    "name_bn": "মাগুরা",
+    "name_en": "Magura",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "manikganj",
+    "name_bn": "মানিকগঞ্জ",
+    "name_en": "Manikganj",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "meherpur",
+    "name_bn": "মেহেরপুর",
+    "name_en": "Meherpur",
+    "type": "district"
+  },
+  {
+    "division": "sylhet",
+    "id": "moulvibazar",
+    "name_bn": "মৌলভীবাজার",
+    "name_en": "Moulvibazar",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "munshiganj",
+    "name_bn": "মুন্সীগঞ্জ",
+    "name_en": "Munshiganj",
+    "type": "district"
+  },
+  {
+    "division": "mymensingh",
+    "id": "mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "name_en": "Mymensingh",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "naogaon",
+    "name_bn": "নওগাঁ",
+    "name_en": "Naogaon",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "narail",
+    "name_bn": "নড়াইল",
+    "name_en": "Narail",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "narayanganj",
+    "name_bn": "নারায়ণগঞ্জ",
+    "name_en": "Narayanganj",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "narsingdi",
+    "name_bn": "নরসিংদী",
+    "name_en": "Narsingdi",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "natore",
+    "name_bn": "নাটোর",
+    "name_en": "Natore",
+    "type": "district"
+  },
+  {
+    "division": "mymensingh",
+    "id": "netrokona",
+    "name_bn": "নেত্রকোনা",
+    "name_en": "Netrokona",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "nilphamari",
+    "name_bn": "নীলফামারী",
+    "name_en": "Nilphamari",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "noakhali",
+    "name_bn": "নোয়াখালী",
+    "name_en": "Noakhali",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "pabna",
+    "name_bn": "পাবনা",
+    "name_en": "Pabna",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "panchagarh",
+    "name_bn": "পঞ্চগড়",
+    "name_en": "Panchagarh",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "patuakhali",
+    "name_bn": "পটুয়াখালী",
+    "name_en": "Patuakhali",
+    "type": "district"
+  },
+  {
+    "division": "barishal",
+    "id": "pirojpur",
+    "name_bn": "পিরোজপুর",
+    "name_en": "Pirojpur",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "rajbari",
+    "name_bn": "রাজবাড়ী",
+    "name_en": "Rajbari",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "rajshahi",
+    "name_bn": "রাজশাহী",
+    "name_en": "Rajshahi",
+    "type": "district"
+  },
+  {
+    "division": "chattogram",
+    "id": "rangamati",
+    "name_bn": "রাঙ্গামাটি",
+    "name_en": "Rangamati",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "rangpur",
+    "name_bn": "রংপুর",
+    "name_en": "Rangpur",
+    "type": "district"
+  },
+  {
+    "division": "khulna",
+    "id": "satkhira",
+    "name_bn": "সাতক্ষীরা",
+    "name_en": "Satkhira",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "shariatpur",
+    "name_bn": "শরীয়তপুর",
+    "name_en": "Shariatpur",
+    "type": "district"
+  },
+  {
+    "division": "mymensingh",
+    "id": "sherpur",
+    "name_bn": "শেরপুর",
+    "name_en": "Sherpur",
+    "type": "district"
+  },
+  {
+    "division": "rajshahi",
+    "id": "sirajganj",
+    "name_bn": "সিরাজগঞ্জ",
+    "name_en": "Sirajganj",
+    "type": "district"
+  },
+  {
+    "division": "sylhet",
+    "id": "sunamganj",
+    "name_bn": "সুনামগঞ্জ",
+    "name_en": "Sunamganj",
+    "type": "district"
+  },
+  {
+    "division": "sylhet",
+    "id": "sylhet",
+    "name_bn": "সিলেট",
+    "name_en": "Sylhet",
+    "type": "district"
+  },
+  {
+    "division": "dhaka",
+    "id": "tangail",
+    "name_bn": "টাঙ্গাইল",
+    "name_en": "Tangail",
+    "type": "district"
+  },
+  {
+    "division": "rangpur",
+    "id": "thakurgaon",
+    "name_bn": "ঠাকুরগাঁও",
+    "name_en": "Thakurgaon",
+    "type": "district"
+  }
+]

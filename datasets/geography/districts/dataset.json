@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 64,
+      "sha256": "c237aec7a0e2bc813b82969d061924229c508f58f1f9950544e64729a5da1c9b"
+    }
+  ],
+  "id": "bd.geography.districts",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের জেলাসমূহ",
+    "en": "Bangladesh districts"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:26:53.914251Z",
+    "sources": [
+      {
+        "id": "national-portal",
+        "name": "Bangladesh National Information Portal — district directory",
+        "retrieved_at": "2026-12-09T15:26:53.914251Z",
+        "url": "https://bangladesh.gov.bd/"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}
