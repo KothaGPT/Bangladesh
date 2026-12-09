@@ -1,0 +1,35 @@
+{
+  "domain": "environment",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 576,
+      "sha256": "67cde117f20ae67f70c65a56e001d2f02f38d0f905fa147603200c978bf06cbe"
+    }
+  ],
+  "id": "bd.environment.rivers",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের নদী",
+    "en": "Rivers of Bangladesh"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:35:39.690380Z",
+    "sources": [
+      {
+        "id": "wikidata",
+        "name": "Wikidata river items (Q4022) located in Bangladesh",
+        "retrieved_at": "2026-12-09T15:35:39.690380Z",
+        "url": "https://www.wikidata.org/wiki/Q4022"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}

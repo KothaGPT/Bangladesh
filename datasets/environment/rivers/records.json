@@ -1,0 +1,4034 @@
+[
+  {
+    "id": "haraboti",
+    "name_bn": "হারাবতী",
+    "name_en": "Haraboti",
+    "qid": "Q31725684",
+    "type": "river"
+  },
+  {
+    "id": "updakhali",
+    "name_bn": "উপদাখালী",
+    "name_en": "Updakhali",
+    "qid": "Q31725759",
+    "type": "river"
+  },
+  {
+    "id": "gondor",
+    "name_bn": "গন্দর",
+    "name_en": "Gondor",
+    "qid": "Q31726247",
+    "type": "river"
+  },
+  {
+    "id": "mohashing",
+    "name_bn": "মহাসিং",
+    "name_en": "Mohashing",
+    "qid": "Q31727287",
+    "type": "river"
+  },
+  {
+    "id": "aymon",
+    "name_bn": "আইমন",
+    "name_en": "Aymon",
+    "qid": "Q31727355",
+    "type": "river"
+  },
+  {
+    "id": "kaliganga-river",
+    "name_bn": "কালিগঙ্গা",
+    "name_en": "Kaliganga River",
+    "qid": "Q31727417",
+    "type": "river"
+  },
+  {
+    "id": "khiru",
+    "name_bn": "খিরু",
+    "name_en": "Khiru",
+    "qid": "Q31727428",
+    "type": "river"
+  },
+  {
+    "id": "gajikhali",
+    "name_bn": "গাজীখালী",
+    "name_en": "Gajikhali",
+    "qid": "Q31727439",
+    "type": "river"
+  },
+  {
+    "id": "adi-brahmaputra",
+    "name_bn": "আদি ব্রহ্মপুত্র",
+    "name_en": "Adi Brahmaputra",
+    "qid": "Q31727502",
+    "type": "river"
+  },
+  {
+    "id": "dolu",
+    "name_bn": "ডলু",
+    "name_en": "Dolu",
+    "qid": "Q31727550",
+    "type": "river"
+  },
+  {
+    "id": "tongkabati",
+    "name_bn": "টংকাবতী",
+    "name_en": "Tongkabati",
+    "qid": "Q31728248",
+    "type": "river"
+  },
+  {
+    "id": "lalakhal",
+    "name_bn": "লালাখাল",
+    "name_en": "Lalakhal",
+    "qid": "Q55232267",
+    "type": "river"
+  },
+  {
+    "id": "soai",
+    "name_bn": "সোয়াই",
+    "name_en": "Soai",
+    "qid": "Q64347914",
+    "type": "river"
+  },
+  {
+    "id": "utma",
+    "name_bn": "উৎমাছড়া",
+    "name_en": "Utma",
+    "qid": "Q64819902",
+    "type": "river"
+  },
+  {
+    "id": "reju",
+    "name_bn": "রেজু",
+    "name_en": "Reju",
+    "qid": "Q97383806",
+    "type": "river"
+  },
+  {
+    "id": "charalbone",
+    "name_bn": "চাড়ালবোন",
+    "name_en": "Charalbone",
+    "qid": "Q117443322",
+    "type": "river"
+  },
+  {
+    "id": "balasmora",
+    "name_bn": "বালাশমোড়া",
+    "name_en": "Balasmora",
+    "qid": "Q117445103",
+    "type": "river"
+  },
+  {
+    "id": "roseya",
+    "name_bn": "রসিয়া",
+    "name_en": "Roseya",
+    "qid": "Q118115047",
+    "type": "river"
+  },
+  {
+    "id": "sapar",
+    "name_bn": "সাপার",
+    "name_en": "Sapar",
+    "qid": "Q118115227",
+    "type": "river"
+  },
+  {
+    "id": "dhupikhali",
+    "name_bn": "ধূপিখালী",
+    "name_en": "Dhupikhali",
+    "qid": "Q118116790",
+    "type": "river"
+  },
+  {
+    "id": "ilisha",
+    "name_bn": "ইলিশা",
+    "name_en": "Ilisha",
+    "qid": "Q118116796",
+    "type": "river"
+  },
+  {
+    "id": "betai",
+    "name_bn": "বেতাই",
+    "name_en": "Betai",
+    "qid": "Q118436306",
+    "type": "river"
+  },
+  {
+    "id": "jidai",
+    "name_bn": "জিডাই",
+    "name_en": "Jidai",
+    "qid": "Q118608808",
+    "type": "river"
+  },
+  {
+    "id": "dhulia-q119648103",
+    "name_bn": "ধূলিয়া",
+    "name_en": "Dhulia",
+    "qid": "Q119648103",
+    "type": "river"
+  },
+  {
+    "id": "kajla",
+    "name_bn": "কাজলা",
+    "name_en": "Kajla",
+    "qid": "Q119648100",
+    "type": "river"
+  },
+  {
+    "id": "dhalai-river-phulpur",
+    "name_bn": "ধলাই",
+    "name_en": "Dhalai River (Phulpur)",
+    "qid": "Q119648101",
+    "type": "river"
+  },
+  {
+    "id": "lauri",
+    "name_bn": "লাউরী",
+    "name_en": "Lauri",
+    "qid": "Q124515111",
+    "type": "river"
+  },
+  {
+    "id": "sagorkhali",
+    "name_bn": "সাগরখালী",
+    "name_en": "Sagorkhali",
+    "qid": "Q126900622",
+    "type": "river"
+  },
+  {
+    "id": "umkrem",
+    "name_bn": "উমক্রেম",
+    "name_en": "Umkrem",
+    "qid": "Q127414230",
+    "type": "river"
+  },
+  {
+    "id": "dhala",
+    "name_bn": "ঢালা",
+    "name_en": "Dhala",
+    "qid": "Q127424229",
+    "type": "river"
+  },
+  {
+    "id": "mangkeimakhong",
+    "name_bn": "তেঁতইগাঁও",
+    "name_en": "Mangkeimakhong",
+    "qid": "Q131433031",
+    "type": "river"
+  },
+  {
+    "id": "kach",
+    "name_bn": "কাছ",
+    "name_en": "Kach",
+    "qid": "Q133924220",
+    "type": "river"
+  },
+  {
+    "id": "vokti",
+    "name_bn": "ভক্তি",
+    "name_en": "Vokti",
+    "qid": "Q133934576",
+    "type": "river"
+  },
+  {
+    "id": "old-brahmaputra-q134001937",
+    "name_bn": "মরা ব্রহ্মপুত্র",
+    "name_en": "Old Brahmaputra",
+    "qid": "Q134001937",
+    "type": "river"
+  },
+  {
+    "id": "velamoti",
+    "name_bn": "ভেলামতি",
+    "name_en": "Velamoti",
+    "qid": "Q134442459",
+    "type": "river"
+  },
+  {
+    "id": "sonarbon",
+    "name_bn": "সোনারবন",
+    "name_en": "Sonarbon",
+    "qid": "Q135495295",
+    "type": "river"
+  },
+  {
+    "id": "norai",
+    "name_bn": "নড়াই",
+    "name_en": "Norai",
+    "qid": "Q136410060",
+    "type": "river"
+  },
+  {
+    "id": "rakkhosini",
+    "name_bn": "রাক্ষসিনী",
+    "name_en": "Rakkhosini",
+    "qid": "Q136522401",
+    "type": "river"
+  },
+  {
+    "id": "raktadaha",
+    "name_bn": "রক্তদহ",
+    "name_en": "Raktadaha",
+    "qid": "Q137384943",
+    "type": "river"
+  },
+  {
+    "id": "ghagra",
+    "name_bn": "ঘাগড়া",
+    "name_en": "Ghagra",
+    "qid": "Q137399804",
+    "type": "river"
+  },
+  {
+    "id": "tilai",
+    "name_bn": "তিলাই",
+    "name_en": "Tilai",
+    "qid": "Q137691629",
+    "type": "river"
+  },
+  {
+    "id": "khorkhoria",
+    "name_bn": "খড়খড়িয়া",
+    "name_en": "Khorkhoria",
+    "qid": "Q137691635",
+    "type": "river"
+  },
+  {
+    "id": "kathgora",
+    "name_bn": "কাঠগড়া",
+    "name_en": "Kathgora",
+    "qid": "Q142186573",
+    "type": "river"
+  },
+  {
+    "id": "vogai",
+    "name_bn": "ভোগাই",
+    "name_en": "Vogai",
+    "qid": "Q24764887",
+    "type": "river"
+  },
+  {
+    "id": "jadukata",
+    "name_bn": "যাদুকাটা",
+    "name_en": "Jadukata",
+    "qid": "Q24764902",
+    "type": "river"
+  },
+  {
+    "id": "jamuneshwari",
+    "name_bn": "দেওনাই-চাড়ালকাটা-যমুনেশ্বরী",
+    "name_en": "Jamuneshwari",
+    "qid": "Q24764956",
+    "type": "river"
+  },
+  {
+    "id": "ghorautra",
+    "name_bn": "ঘোড়াউত্রা",
+    "name_en": "Ghorautra",
+    "qid": "Q24764964",
+    "type": "river"
+  },
+  {
+    "id": "nona",
+    "name_bn": "নোনা",
+    "name_en": "Nona",
+    "qid": "Q24764968",
+    "type": "river"
+  },
+  {
+    "id": "kankra",
+    "name_bn": "কাঁকড়া",
+    "name_en": "Kankra",
+    "qid": "Q24764972",
+    "type": "river"
+  },
+  {
+    "id": "kanchamatia",
+    "name_bn": "কাঁচামাটিয়া",
+    "name_en": "Kanchamatia",
+    "qid": "Q24765002",
+    "type": "river"
+  },
+  {
+    "id": "barera",
+    "name_bn": "বাড়েরা",
+    "name_en": "Barera",
+    "qid": "Q24765006",
+    "type": "river"
+  },
+  {
+    "id": "sirkhali",
+    "name_bn": "সিরখালি",
+    "name_en": "Sirkhali",
+    "qid": "Q24765016",
+    "type": "river"
+  },
+  {
+    "id": "lacchi",
+    "name_bn": "লাচ্ছি",
+    "name_en": "Lacchi",
+    "qid": "Q24765034",
+    "type": "river"
+  },
+  {
+    "id": "afra",
+    "name_bn": "আফ্রা",
+    "name_en": "Afra",
+    "qid": "Q24765056",
+    "type": "river"
+  },
+  {
+    "id": "arpangashia",
+    "name_bn": "অর্পণগাছিয়া",
+    "name_en": "Arpangashia",
+    "qid": "Q24765060",
+    "type": "river"
+  },
+  {
+    "id": "kocha",
+    "name_bn": "কচা",
+    "name_en": "Kocha",
+    "qid": "Q24765065",
+    "type": "river"
+  },
+  {
+    "id": "chandana",
+    "name_bn": "চন্দনা-বারাশিয়া",
+    "name_en": "Chandana",
+    "qid": "Q24765138",
+    "type": "river"
+  },
+  {
+    "id": "burishwar",
+    "name_bn": "বুড়িশ্বর",
+    "name_en": "Burishwar",
+    "qid": "Q24765204",
+    "type": "river"
+  },
+  {
+    "id": "mukteshwari",
+    "name_bn": "মুক্তেশ্বরী টেকা",
+    "name_en": "Mukteshwari",
+    "qid": "Q24765242",
+    "type": "river"
+  },
+  {
+    "id": "bandsa",
+    "name_bn": "বান্দসা",
+    "name_en": "Bandsa",
+    "qid": "Q24765268",
+    "type": "river"
+  },
+  {
+    "id": "kharia",
+    "name_bn": "খাড়িয়া",
+    "name_en": "Kharia",
+    "qid": "Q24765276",
+    "type": "river"
+  },
+  {
+    "id": "sugandha",
+    "name_bn": "সুগন্ধা",
+    "name_en": "Sugandha",
+    "qid": "Q24765293",
+    "type": "river"
+  },
+  {
+    "id": "sandhya",
+    "name_bn": "সন্ধ্যা",
+    "name_en": "Sandhya",
+    "qid": "Q24765298",
+    "type": "river"
+  },
+  {
+    "id": "canel",
+    "name_bn": "ফটিকছড়ি খাল",
+    "name_en": "Canel",
+    "qid": "Q24765399",
+    "type": "river"
+  },
+  {
+    "id": "ichamoti",
+    "name_bn": "ইছামতি",
+    "name_en": "Ichamoti",
+    "qid": "Q24765610",
+    "type": "river"
+  },
+  {
+    "id": "lower-karatoya",
+    "name_bn": "করতোয়া নিম্ন",
+    "name_en": "Lower Karatoya",
+    "qid": "Q24765631",
+    "type": "river"
+  },
+  {
+    "id": "beki",
+    "name_bn": "বেকি",
+    "name_en": "Beki",
+    "qid": "Q27997052",
+    "type": "river"
+  },
+  {
+    "id": "tulsiganga",
+    "name_bn": "তুলসীগঙ্গা",
+    "name_en": "Tulsiganga",
+    "qid": "Q28970910",
+    "type": "river"
+  },
+  {
+    "id": "jaflong",
+    "name_bn": "জাফলং",
+    "name_en": "Jaflong",
+    "qid": "Q29715478",
+    "type": "river"
+  },
+  {
+    "id": "kompo",
+    "name_bn": "কম্পো",
+    "name_en": "Kompo",
+    "qid": "Q31724204",
+    "type": "river"
+  },
+  {
+    "id": "tongi",
+    "name_bn": "টঙ্গী",
+    "name_en": "Tongi",
+    "qid": "Q31725171",
+    "type": "river"
+  },
+  {
+    "id": "gorveshwari",
+    "name_bn": "গর্ভেশ্বরী",
+    "name_en": "Gorveshwari",
+    "qid": "Q31725497",
+    "type": "river"
+  },
+  {
+    "id": "norto",
+    "name_bn": "নর্ত",
+    "name_en": "Norto",
+    "qid": "Q31725551",
+    "type": "river"
+  },
+  {
+    "id": "tulai",
+    "name_bn": "রাক্ষসিনী-তেঁতুলিয়া",
+    "name_en": "Tulai",
+    "qid": "Q31725656",
+    "type": "river"
+  },
+  {
+    "id": "senua",
+    "name_bn": "সেনুয়া",
+    "name_en": "Senua",
+    "qid": "Q31725677",
+    "type": "river"
+  },
+  {
+    "id": "arial-khan",
+    "name_bn": "আড়িয়াল খাঁ নদ",
+    "name_en": "Arial Khan",
+    "qid": "Q16344880",
+    "type": "river"
+  },
+  {
+    "id": "mogra",
+    "name_bn": "মগড়া",
+    "name_en": "Mogra",
+    "qid": "Q16346108",
+    "type": "river"
+  },
+  {
+    "id": "makunda",
+    "name_bn": "মাকুন্দা",
+    "name_en": "Makunda",
+    "qid": "Q16878218",
+    "type": "river"
+  },
+  {
+    "id": "gumani-q16891931",
+    "name_bn": "গুমানি",
+    "name_en": "Gumani",
+    "qid": "Q16891931",
+    "type": "river"
+  },
+  {
+    "id": "haringhata",
+    "name_bn": "হরিণঘাটা",
+    "name_en": "Haringhata",
+    "qid": "Q16892123",
+    "type": "river"
+  },
+  {
+    "id": "kholpetua",
+    "name_bn": "খোলপেটুয়া",
+    "name_en": "Kholpetua",
+    "qid": "Q16893369",
+    "type": "river"
+  },
+  {
+    "id": "nilganj",
+    "name_bn": "নীলগঞ্জ",
+    "name_en": "Nilganj",
+    "qid": "Q16895901",
+    "type": "river"
+  },
+  {
+    "id": "dhankhali",
+    "name_bn": "ধানখালী",
+    "name_en": "Dhankhali",
+    "qid": "Q16909058",
+    "type": "river"
+  },
+  {
+    "id": "dhanshiri",
+    "name_bn": "ধানসিঁড়ি",
+    "name_en": "Dhanshiri",
+    "qid": "Q16939037",
+    "type": "river"
+  },
+  {
+    "id": "shibsa",
+    "name_bn": "শিবসা",
+    "name_en": "Shibsa",
+    "qid": "Q16943045",
+    "type": "river"
+  },
+  {
+    "id": "betna",
+    "name_bn": "বেতনা",
+    "name_en": "Betna",
+    "qid": "Q16951389",
+    "type": "river"
+  },
+  {
+    "id": "chiri",
+    "name_bn": "চিরি",
+    "name_en": "Chiri",
+    "qid": "Q16957847",
+    "type": "river"
+  },
+  {
+    "id": "tentulia",
+    "name_bn": "তেঁতুলিয়া",
+    "name_en": "Tentulia",
+    "qid": "Q16978851",
+    "type": "river"
+  },
+  {
+    "id": "khawthlangtuipui",
+    "name_bn": "খোয়াথল্যাংতুইপুই",
+    "name_en": "Khawthlangtuipui",
+    "qid": "Q16987069",
+    "type": "river"
+  },
+  {
+    "id": "sharing-the-water-of-the-ganges",
+    "name_bn": "গঙ্গার জল বণ্টন",
+    "name_en": "Sharing the water of the Ganges",
+    "qid": "Q17070577",
+    "type": "river"
+  },
+  {
+    "id": "small-jamuna",
+    "name_bn": "ছোট যমুনা",
+    "name_en": "Small Jamuna",
+    "qid": "Q17070787",
+    "type": "river"
+  },
+  {
+    "id": "muhuri",
+    "name_bn": "মুহুরী",
+    "name_en": "Muhuri",
+    "qid": "Q17075120",
+    "type": "river"
+  },
+  {
+    "id": "sajek",
+    "name_bn": "কাচালং",
+    "name_en": "Sajek",
+    "qid": "Q20824000",
+    "type": "river"
+  },
+  {
+    "id": "matamuhuri",
+    "name_bn": "মাতামুহুরী",
+    "name_en": "Matamuhuri",
+    "qid": "Q20824320",
+    "type": "river"
+  },
+  {
+    "id": "kajibacha",
+    "name_bn": "কাজিবাছা",
+    "name_en": "Kajibacha",
+    "qid": "Q21061103",
+    "type": "river"
+  },
+  {
+    "id": "shoilmari",
+    "name_bn": "শোলমারি",
+    "name_en": "Shoilmari",
+    "qid": "Q21061119",
+    "type": "river"
+  },
+  {
+    "id": "bhodra",
+    "name_bn": "ভদ্রা",
+    "name_en": "Bhodra",
+    "qid": "Q21061128",
+    "type": "river"
+  },
+  {
+    "id": "kakshiyali",
+    "name_bn": "কাকশিয়ালী",
+    "name_en": "Kakshiyali",
+    "qid": "Q21061222",
+    "type": "river"
+  },
+  {
+    "id": "khiro",
+    "name_bn": "খিরো",
+    "name_en": "Khiro",
+    "qid": "Q21747997",
+    "type": "river"
+  },
+  {
+    "id": "akhira-nadi",
+    "name_bn": "আখিরা",
+    "name_en": "Akhira Nadi",
+    "qid": "Q21748593",
+    "type": "river"
+  },
+  {
+    "id": "busi-chara",
+    "name_bn": null,
+    "name_en": "Busi Chara",
+    "qid": "Q21747671",
+    "type": "river"
+  },
+  {
+    "id": "burircharer-dona",
+    "name_bn": null,
+    "name_en": "Burircharer Dona",
+    "qid": "Q21747668",
+    "type": "river"
+  },
+  {
+    "id": "buriswar",
+    "name_bn": null,
+    "name_en": "Buriswar",
+    "qid": "Q21747669",
+    "type": "river"
+  },
+  {
+    "id": "chatal",
+    "name_bn": null,
+    "name_en": "Chatal",
+    "qid": "Q21747695",
+    "type": "river"
+  },
+  {
+    "id": "chiknai-nadi",
+    "name_bn": null,
+    "name_en": "Chiknai Nadi",
+    "qid": "Q21747708",
+    "type": "river"
+  },
+  {
+    "id": "chunkuri",
+    "name_bn": null,
+    "name_en": "Chunkuri",
+    "qid": "Q21747719",
+    "type": "river"
+  },
+  {
+    "id": "churkuni-gang",
+    "name_bn": null,
+    "name_en": "Churkuni Gang",
+    "qid": "Q21747720",
+    "type": "river"
+  },
+  {
+    "id": "deluti",
+    "name_bn": null,
+    "name_en": "Deluti",
+    "qid": "Q21747738",
+    "type": "river"
+  },
+  {
+    "id": "deonai-nadi",
+    "name_bn": null,
+    "name_en": "Deonai Nadi",
+    "qid": "Q21747739",
+    "type": "river"
+  },
+  {
+    "id": "deoshiri",
+    "name_bn": null,
+    "name_en": "Deoshiri",
+    "qid": "Q21747740",
+    "type": "river"
+  },
+  {
+    "id": "dhamalia-q21747750",
+    "name_bn": null,
+    "name_en": "Dhamalia",
+    "qid": "Q21747750",
+    "type": "river"
+  },
+  {
+    "id": "dhamalia-q21747751",
+    "name_bn": null,
+    "name_en": "Dhamalia",
+    "qid": "Q21747751",
+    "type": "river"
+  },
+  {
+    "id": "dhanda-khali",
+    "name_bn": null,
+    "name_en": "Dhanda Khāli",
+    "qid": "Q21747752",
+    "type": "river"
+  },
+  {
+    "id": "dharmaganj",
+    "name_bn": null,
+    "name_en": "Dharmaganj",
+    "qid": "Q21747758",
+    "type": "river"
+  },
+  {
+    "id": "dhanpur-nullah",
+    "name_bn": null,
+    "name_en": "Dhanpur Nullah",
+    "qid": "Q21747756",
+    "type": "river"
+  },
+  {
+    "id": "dhulia-q21747762",
+    "name_bn": null,
+    "name_en": "Dhulia",
+    "qid": "Q21747762",
+    "type": "river"
+  },
+  {
+    "id": "dochhari-chara",
+    "name_bn": null,
+    "name_en": "Dochhari Chara",
+    "qid": "Q21747767",
+    "type": "river"
+  },
+  {
+    "id": "dhunagada-nadi",
+    "name_bn": null,
+    "name_en": "Dhunagada Nadi",
+    "qid": "Q21747764",
+    "type": "river"
+  },
+  {
+    "id": "dubaldia",
+    "name_bn": null,
+    "name_en": "Dubaldia",
+    "qid": "Q21747774",
+    "type": "river"
+  },
+  {
+    "id": "dunghi-chara",
+    "name_bn": null,
+    "name_en": "Dunghi Chara",
+    "qid": "Q21747779",
+    "type": "river"
+  },
+  {
+    "id": "gaba-chari",
+    "name_bn": null,
+    "name_en": "Gaba Chari",
+    "qid": "Q21747791",
+    "type": "river"
+  },
+  {
+    "id": "fatki",
+    "name_bn": null,
+    "name_en": "Fatki",
+    "qid": "Q21747788",
+    "type": "river"
+  },
+  {
+    "id": "fuldi",
+    "name_bn": null,
+    "name_en": "Fuldi",
+    "qid": "Q21747789",
+    "type": "river"
+  },
+  {
+    "id": "galachipa",
+    "name_bn": null,
+    "name_en": "Galachipa",
+    "qid": "Q21747795",
+    "type": "river"
+  },
+  {
+    "id": "ganeshpura",
+    "name_bn": null,
+    "name_en": "Ganeshpura",
+    "qid": "Q21747798",
+    "type": "river"
+  },
+  {
+    "id": "galghasia",
+    "name_bn": null,
+    "name_en": "Galghasia",
+    "qid": "Q21747797",
+    "type": "river"
+  },
+  {
+    "id": "gangaram-chara",
+    "name_bn": null,
+    "name_en": "Gangārām Chara",
+    "qid": "Q21747800",
+    "type": "river"
+  },
+  {
+    "id": "mouths-of-the-ganges",
+    "name_bn": null,
+    "name_en": "Mouths of the Ganges",
+    "qid": "Q21747801",
+    "type": "river"
+  },
+  {
+    "id": "ghuria-chara",
+    "name_bn": null,
+    "name_en": "Ghuria Chara",
+    "qid": "Q21747822",
+    "type": "river"
+  },
+  {
+    "id": "ghumira",
+    "name_bn": null,
+    "name_en": "Ghumira",
+    "qid": "Q21747820",
+    "type": "river"
+  },
+  {
+    "id": "ghungui",
+    "name_bn": null,
+    "name_en": "Ghungui",
+    "qid": "Q21747821",
+    "type": "river"
+  },
+  {
+    "id": "gopla-lungla",
+    "name_bn": null,
+    "name_en": "Gopla Lungla",
+    "qid": "Q21747831",
+    "type": "river"
+  },
+  {
+    "id": "gonoro-chara",
+    "name_bn": null,
+    "name_en": "Gonoro Chara",
+    "qid": "Q21747829",
+    "type": "river"
+  },
+  {
+    "id": "goyain-nadi",
+    "name_bn": null,
+    "name_en": "Goyain Nadi",
+    "qid": "Q21747832",
+    "type": "river"
+  },
+  {
+    "id": "grai",
+    "name_bn": null,
+    "name_en": "Grai",
+    "qid": "Q21747833",
+    "type": "river"
+  },
+  {
+    "id": "gur",
+    "name_bn": null,
+    "name_en": "Gur",
+    "qid": "Q21747839",
+    "type": "river"
+  },
+  {
+    "id": "gurnal",
+    "name_bn": null,
+    "name_en": "Gurnal",
+    "qid": "Q21747840",
+    "type": "river"
+  },
+  {
+    "id": "halta",
+    "name_bn": null,
+    "name_en": "Halta",
+    "qid": "Q21747847",
+    "type": "river"
+  },
+  {
+    "id": "hunai-khiang",
+    "name_bn": null,
+    "name_en": "Hunai Khiang",
+    "qid": "Q21747876",
+    "type": "river"
+  },
+  {
+    "id": "nunda-nadi",
+    "name_bn": null,
+    "name_en": "Nunda Nadi",
+    "qid": "Q21747877",
+    "type": "river"
+  },
+  {
+    "id": "ichhamati-nadi",
+    "name_bn": null,
+    "name_en": "Ichhamati Nadi",
+    "qid": "Q21747883",
+    "type": "river"
+  },
+  {
+    "id": "itakhola-r",
+    "name_bn": null,
+    "name_en": "Itakhola R",
+    "qid": "Q21747890",
+    "type": "river"
+  },
+  {
+    "id": "iubundha",
+    "name_bn": null,
+    "name_en": "Iubundha",
+    "qid": "Q21747891",
+    "type": "river"
+  },
+  {
+    "id": "iramati-nadi",
+    "name_bn": null,
+    "name_en": "Iramati Nadi",
+    "qid": "Q21747889",
+    "type": "river"
+  },
+  {
+    "id": "kynchiang",
+    "name_bn": null,
+    "name_en": "Kynchiang",
+    "qid": "Q21747892",
+    "type": "river"
+  },
+  {
+    "id": "jalgabha",
+    "name_bn": null,
+    "name_en": "Jalgabha",
+    "qid": "Q21747897",
+    "type": "river"
+  },
+  {
+    "id": "jamuneswari",
+    "name_bn": null,
+    "name_en": "Jamuneswari",
+    "qid": "Q21747902",
+    "type": "river"
+  },
+  {
+    "id": "jayanti",
+    "name_bn": null,
+    "name_en": "Jayanti",
+    "qid": "Q21747906",
+    "type": "river"
+  },
+  {
+    "id": "jhanja-nadi",
+    "name_bn": null,
+    "name_en": "Jhanja Nadi",
+    "qid": "Q21747907",
+    "type": "river"
+  },
+  {
+    "id": "jarir-dona",
+    "name_bn": null,
+    "name_en": "Jarir Dona",
+    "qid": "Q21747904",
+    "type": "river"
+  },
+  {
+    "id": "jhapjhapia",
+    "name_bn": null,
+    "name_en": "Jhapjhapia",
+    "qid": "Q21747910",
+    "type": "river"
+  },
+  {
+    "id": "jibdari",
+    "name_bn": null,
+    "name_en": "Jibdari",
+    "qid": "Q21747914",
+    "type": "river"
+  },
+  {
+    "id": "jhinai",
+    "name_bn": null,
+    "name_en": "Jhinai",
+    "qid": "Q21747912",
+    "type": "river"
+  },
+  {
+    "id": "kabadak",
+    "name_bn": null,
+    "name_en": "Kabadak",
+    "qid": "Q21747919",
+    "type": "river"
+  },
+  {
+    "id": "jirag-nadi",
+    "name_bn": null,
+    "name_en": "Jirag Nadi",
+    "qid": "Q21747916",
+    "type": "river"
+  },
+  {
+    "id": "kacha",
+    "name_bn": null,
+    "name_en": "Kacha",
+    "qid": "Q21747920",
+    "type": "river"
+  },
+  {
+    "id": "kakri",
+    "name_bn": null,
+    "name_en": "Kakri",
+    "qid": "Q21747933",
+    "type": "river"
+  },
+  {
+    "id": "kalbader",
+    "name_bn": null,
+    "name_en": "Kalbader",
+    "qid": "Q21747940",
+    "type": "river"
+  },
+  {
+    "id": "kamala-nadi",
+    "name_bn": null,
+    "name_en": "Kamala Nadi",
+    "qid": "Q21747951",
+    "type": "river"
+  },
+  {
+    "id": "kanail-n",
+    "name_bn": null,
+    "name_en": "Kanail N",
+    "qid": "Q21747955",
+    "type": "river"
+  },
+  {
+    "id": "kami-chara",
+    "name_bn": null,
+    "name_en": "Kami Chara",
+    "qid": "Q21747953",
+    "type": "river"
+  },
+  {
+    "id": "kapna-n",
+    "name_bn": null,
+    "name_en": "Kapna N",
+    "qid": "Q21747961",
+    "type": "river"
+  },
+  {
+    "id": "karulia",
+    "name_bn": null,
+    "name_en": "Karulia",
+    "qid": "Q21747969",
+    "type": "river"
+  },
+  {
+    "id": "khagdon",
+    "name_bn": null,
+    "name_en": "Khagdon",
+    "qid": "Q21747981",
+    "type": "river"
+  },
+  {
+    "id": "khar-khari",
+    "name_bn": null,
+    "name_en": "Khar Khari",
+    "qid": "Q21747991",
+    "type": "river"
+  },
+  {
+    "id": "khneru-n",
+    "name_bn": null,
+    "name_en": "Khneru N",
+    "qid": "Q21747995",
+    "type": "river"
+  },
+  {
+    "id": "bhubaneswar",
+    "name_bn": null,
+    "name_en": "Bhubaneswar",
+    "qid": "Q21748530",
+    "type": "river"
+  },
+  {
+    "id": "binodpur-nadi",
+    "name_bn": null,
+    "name_en": "Binodpur Nadi",
+    "qid": "Q21748532",
+    "type": "river"
+  },
+  {
+    "id": "ghukshir",
+    "name_bn": null,
+    "name_en": "Ghukshir",
+    "qid": "Q21748578",
+    "type": "river"
+  },
+  {
+    "id": "dauk-nadi",
+    "name_bn": null,
+    "name_en": "Dauk Nadi",
+    "qid": "Q21748577",
+    "type": "river"
+  },
+  {
+    "id": "kodla",
+    "name_bn": null,
+    "name_en": "Kodla",
+    "qid": "Q21748582",
+    "type": "river"
+  },
+  {
+    "id": "adrak-chhara",
+    "name_bn": null,
+    "name_en": "Adrak Chhara",
+    "qid": "Q21748586",
+    "type": "river"
+  },
+  {
+    "id": "soya",
+    "name_bn": null,
+    "name_en": "Soya",
+    "qid": "Q21748584",
+    "type": "river"
+  },
+  {
+    "id": "ali-khiang",
+    "name_bn": null,
+    "name_en": "Ali Khiang",
+    "qid": "Q21748596",
+    "type": "river"
+  },
+  {
+    "id": "arpangasia",
+    "name_bn": null,
+    "name_en": "Arpangasia",
+    "qid": "Q21748614",
+    "type": "river"
+  },
+  {
+    "id": "hombung-khiang",
+    "name_bn": null,
+    "name_en": "Hombung Khiang",
+    "qid": "Q21749059",
+    "type": "river"
+  },
+  {
+    "id": "amsan-khiang",
+    "name_bn": null,
+    "name_en": "Amsan Khiang",
+    "qid": "Q21749060",
+    "type": "river"
+  },
+  {
+    "id": "tukpui-khiang",
+    "name_bn": null,
+    "name_en": "Tukpui Khiang",
+    "qid": "Q21749068",
+    "type": "river"
+  },
+  {
+    "id": "madhuchi-khiang",
+    "name_bn": null,
+    "name_en": "Madhuchi Khiang",
+    "qid": "Q21749077",
+    "type": "river"
+  },
+  {
+    "id": "kia-khiang",
+    "name_bn": null,
+    "name_en": "Kia Khiang",
+    "qid": "Q21749080",
+    "type": "river"
+  },
+  {
+    "id": "likkion-khiang",
+    "name_bn": null,
+    "name_en": "Likkion Khiang",
+    "qid": "Q21749089",
+    "type": "river"
+  },
+  {
+    "id": "simperam-khiang",
+    "name_bn": null,
+    "name_en": "Simperam Khiang",
+    "qid": "Q21749093",
+    "type": "river"
+  },
+  {
+    "id": "baraikhali-klia",
+    "name_bn": null,
+    "name_en": "Baraikhali Klia",
+    "qid": "Q21749100",
+    "type": "river"
+  },
+  {
+    "id": "rekan-khiang",
+    "name_bn": null,
+    "name_en": "Rekan Khiang",
+    "qid": "Q21749108",
+    "type": "river"
+  },
+  {
+    "id": "mara-passur",
+    "name_bn": null,
+    "name_en": "Mara Passur",
+    "qid": "Q21749115",
+    "type": "river"
+  },
+  {
+    "id": "pokie-khiang",
+    "name_bn": null,
+    "name_en": "Pokie Khiang",
+    "qid": "Q21749139",
+    "type": "river"
+  },
+  {
+    "id": "pona-don",
+    "name_bn": null,
+    "name_en": "Pona Don",
+    "qid": "Q21749136",
+    "type": "river"
+  },
+  {
+    "id": "narisa-khiang",
+    "name_bn": null,
+    "name_en": "Narisa Khiang",
+    "qid": "Q21749149",
+    "type": "river"
+  },
+  {
+    "id": "nablain-khiang",
+    "name_bn": null,
+    "name_en": "Nablain Khiang",
+    "qid": "Q21749155",
+    "type": "river"
+  },
+  {
+    "id": "atar-khal",
+    "name_bn": null,
+    "name_en": "Atar Khal",
+    "qid": "Q21749152",
+    "type": "river"
+  },
+  {
+    "id": "nerlian-khiang",
+    "name_bn": null,
+    "name_en": "Nerlian Khiang",
+    "qid": "Q21749157",
+    "type": "river"
+  },
+  {
+    "id": "nali",
+    "name_bn": null,
+    "name_en": "Nali",
+    "qid": "Q21749195",
+    "type": "river"
+  },
+  {
+    "id": "nangli-char",
+    "name_bn": null,
+    "name_en": "Nangli Char",
+    "qid": "Q21749204",
+    "type": "river"
+  },
+  {
+    "id": "arua-bovar",
+    "name_bn": null,
+    "name_en": "Arua Bovar",
+    "qid": "Q21749217",
+    "type": "river"
+  },
+  {
+    "id": "sapia-khal",
+    "name_bn": null,
+    "name_en": "Sapia Khāl",
+    "qid": "Q21749241",
+    "type": "river"
+  },
+  {
+    "id": "khol-meghna",
+    "name_bn": null,
+    "name_en": "Khol Meghna",
+    "qid": "Q21749312",
+    "type": "river"
+  },
+  {
+    "id": "meghna-char",
+    "name_bn": null,
+    "name_en": "Meghna Char",
+    "qid": "Q21749316",
+    "type": "river"
+  },
+  {
+    "id": "tomto-chara",
+    "name_bn": null,
+    "name_en": "Tomto Chara",
+    "qid": "Q21749323",
+    "type": "river"
+  },
+  {
+    "id": "sindiro-chaung",
+    "name_bn": null,
+    "name_en": "Sindiro Chaung",
+    "qid": "Q21749321",
+    "type": "river"
+  },
+  {
+    "id": "malak-chaung",
+    "name_bn": null,
+    "name_en": "Malak Chaung",
+    "qid": "Q21749326",
+    "type": "river"
+  },
+  {
+    "id": "lalua-don",
+    "name_bn": null,
+    "name_en": "Lalua Don",
+    "qid": "Q21752779",
+    "type": "river"
+  },
+  {
+    "id": "mouth-of-ganges",
+    "name_bn": null,
+    "name_en": "Mouth of Ganges",
+    "qid": "Q21752776",
+    "type": "river"
+  },
+  {
+    "id": "begabati",
+    "name_bn": null,
+    "name_en": "Begabati",
+    "qid": "Q21752793",
+    "type": "river"
+  },
+  {
+    "id": "mora-nad",
+    "name_bn": null,
+    "name_en": "Mora Nad",
+    "qid": "Q21752798",
+    "type": "river"
+  },
+  {
+    "id": "dhaijan-nadi",
+    "name_bn": null,
+    "name_en": "Dhaijan Nadi",
+    "qid": "Q21752832",
+    "type": "river"
+  },
+  {
+    "id": "burikhora",
+    "name_bn": null,
+    "name_en": "Burikhora",
+    "qid": "Q21752833",
+    "type": "river"
+  },
+  {
+    "id": "garbheswari-nadi",
+    "name_bn": null,
+    "name_en": "Garbheswari Nadi",
+    "qid": "Q21752848",
+    "type": "river"
+  },
+  {
+    "id": "purnabhaba",
+    "name_bn": null,
+    "name_en": "Purnabhaba",
+    "qid": "Q21752852",
+    "type": "river"
+  },
+  {
+    "id": "shoa-nadi",
+    "name_bn": null,
+    "name_en": "Shoa Nadi",
+    "qid": "Q21752862",
+    "type": "river"
+  },
+  {
+    "id": "rakhasini-nadi",
+    "name_bn": null,
+    "name_en": "Rakhasini Nadi",
+    "qid": "Q21752871",
+    "type": "river"
+  },
+  {
+    "id": "alkasni-nadi",
+    "name_bn": null,
+    "name_en": "Alkasni Nadi",
+    "qid": "Q21752869",
+    "type": "river"
+  },
+  {
+    "id": "kulik-nadi",
+    "name_bn": null,
+    "name_en": "Kulik Nadi",
+    "qid": "Q21752888",
+    "type": "river"
+  },
+  {
+    "id": "mora-rasiya-nadi",
+    "name_bn": null,
+    "name_en": "Mora Rasiya Nadi",
+    "qid": "Q21752894",
+    "type": "river"
+  },
+  {
+    "id": "charalbon-nadi",
+    "name_bn": null,
+    "name_en": "Charalbon Nadi",
+    "qid": "Q21752896",
+    "type": "river"
+  },
+  {
+    "id": "bhurijhari-nadi",
+    "name_bn": null,
+    "name_en": "Bhurijhari Nadi",
+    "qid": "Q21752902",
+    "type": "river"
+  },
+  {
+    "id": "berang-nadi",
+    "name_bn": null,
+    "name_en": "Berang Nadi",
+    "qid": "Q21752903",
+    "type": "river"
+  },
+  {
+    "id": "parki-nadi",
+    "name_bn": null,
+    "name_en": "Parki Nadi",
+    "qid": "Q21752900",
+    "type": "river"
+  },
+  {
+    "id": "bhesha-nadi",
+    "name_bn": null,
+    "name_en": "Bhesha Nadi",
+    "qid": "Q21752901",
+    "type": "river"
+  },
+  {
+    "id": "gobra-nadi",
+    "name_bn": null,
+    "name_en": "Gobra Nadi",
+    "qid": "Q21752904",
+    "type": "river"
+  },
+  {
+    "id": "kochua-khal",
+    "name_bn": null,
+    "name_en": "Kochua Khal",
+    "qid": "Q21752933",
+    "type": "river"
+  },
+  {
+    "id": "putimari",
+    "name_bn": null,
+    "name_en": "Putimari",
+    "qid": "Q21752956",
+    "type": "river"
+  },
+  {
+    "id": "kamarbola",
+    "name_bn": null,
+    "name_en": "Kamarbola",
+    "qid": "Q21752962",
+    "type": "river"
+  },
+  {
+    "id": "kendua-nadi",
+    "name_bn": null,
+    "name_en": "Kendua Nadi",
+    "qid": "Q21752977",
+    "type": "river"
+  },
+  {
+    "id": "gupay-nadi",
+    "name_bn": null,
+    "name_en": "Gupay Nadi",
+    "qid": "Q21752983",
+    "type": "river"
+  },
+  {
+    "id": "morsal-gang",
+    "name_bn": null,
+    "name_en": "Morsal Gang",
+    "qid": "Q21752992",
+    "type": "river"
+  },
+  {
+    "id": "chhoto-domukhi-khal",
+    "name_bn": null,
+    "name_en": "Chhoto Domukhi Khāl",
+    "qid": "Q21753007",
+    "type": "river"
+  },
+  {
+    "id": "batlua",
+    "name_bn": null,
+    "name_en": "Batlua",
+    "qid": "Q21753030",
+    "type": "river"
+  },
+  {
+    "id": "mara-bhadar-gang",
+    "name_bn": null,
+    "name_en": "Mara Bhadar Gang",
+    "qid": "Q21753047",
+    "type": "river"
+  },
+  {
+    "id": "aluah-gang",
+    "name_bn": null,
+    "name_en": "Aluah Gang",
+    "qid": "Q21753082",
+    "type": "river"
+  },
+  {
+    "id": "dhumghat-gang",
+    "name_bn": null,
+    "name_en": "Dhumghat Gang",
+    "qid": "Q21753081",
+    "type": "river"
+  },
+  {
+    "id": "chhota-barid",
+    "name_bn": null,
+    "name_en": "Chhota Barid",
+    "qid": "Q21753095",
+    "type": "river"
+  },
+  {
+    "id": "cheutia",
+    "name_bn": null,
+    "name_en": "Cheutia",
+    "qid": "Q21753120",
+    "type": "river"
+  },
+  {
+    "id": "madar-gang",
+    "name_bn": null,
+    "name_en": "Madar Gang",
+    "qid": "Q21753138",
+    "type": "river"
+  },
+  {
+    "id": "labang-bati",
+    "name_bn": null,
+    "name_en": "Labang bati",
+    "qid": "Q21753151",
+    "type": "river"
+  },
+  {
+    "id": "botna",
+    "name_bn": null,
+    "name_en": "Botna",
+    "qid": "Q21753155",
+    "type": "river"
+  },
+  {
+    "id": "khotra-nadi",
+    "name_bn": null,
+    "name_en": "Khotra Nadi",
+    "qid": "Q21753173",
+    "type": "river"
+  },
+  {
+    "id": "margangin-nadi",
+    "name_bn": null,
+    "name_en": "Margangin Nadi",
+    "qid": "Q21753176",
+    "type": "river"
+  },
+  {
+    "id": "kaputakshi",
+    "name_bn": null,
+    "name_en": "Kaputakshi",
+    "qid": "Q21753185",
+    "type": "river"
+  },
+  {
+    "id": "kaite-nadi",
+    "name_bn": null,
+    "name_en": "Kaite Nadi",
+    "qid": "Q21753209",
+    "type": "river"
+  },
+  {
+    "id": "bhaimara-nadi",
+    "name_bn": null,
+    "name_en": "Bhaimara Nadi",
+    "qid": "Q21753234",
+    "type": "river"
+  },
+  {
+    "id": "darji-nadi",
+    "name_bn": null,
+    "name_en": "Darji Nadi",
+    "qid": "Q21753265",
+    "type": "river"
+  },
+  {
+    "id": "chhota-nadi",
+    "name_bn": null,
+    "name_en": "Chhota Nadi",
+    "qid": "Q21753269",
+    "type": "river"
+  },
+  {
+    "id": "singlmar-nadi",
+    "name_bn": null,
+    "name_en": "Singlmar Nadi",
+    "qid": "Q21753286",
+    "type": "river"
+  },
+  {
+    "id": "hisni-nadi",
+    "name_bn": null,
+    "name_en": "Hisni Nadi",
+    "qid": "Q21753289",
+    "type": "river"
+  },
+  {
+    "id": "chhota-padma-nadi",
+    "name_bn": null,
+    "name_en": "Chhota Padma Nadi",
+    "qid": "Q21753292",
+    "type": "river"
+  },
+  {
+    "id": "gur-nad",
+    "name_bn": null,
+    "name_en": "Gur Nad",
+    "qid": "Q21753305",
+    "type": "river"
+  },
+  {
+    "id": "qaimat-khali",
+    "name_bn": null,
+    "name_en": "Qaimat Khali",
+    "qid": "Q21753314",
+    "type": "river"
+  },
+  {
+    "id": "hira-nadi",
+    "name_bn": null,
+    "name_en": "Hira Nadi",
+    "qid": "Q21753323",
+    "type": "river"
+  },
+  {
+    "id": "mora-padma-q21753387",
+    "name_bn": null,
+    "name_en": "Mora Padma",
+    "qid": "Q21753387",
+    "type": "river"
+  },
+  {
+    "id": "mora-padma-q21753384",
+    "name_bn": null,
+    "name_en": "Mora Padma",
+    "qid": "Q21753384",
+    "type": "river"
+  },
+  {
+    "id": "ghukshir-nadi",
+    "name_bn": null,
+    "name_en": "Ghukshir Nadi",
+    "qid": "Q21753420",
+    "type": "river"
+  },
+  {
+    "id": "duddura-nadi",
+    "name_bn": null,
+    "name_en": "Duddura Nadi",
+    "qid": "Q21753426",
+    "type": "river"
+  },
+  {
+    "id": "sanarbandan-nadi",
+    "name_bn": null,
+    "name_en": "Sanarbandan Nadi",
+    "qid": "Q21753424",
+    "type": "river"
+  },
+  {
+    "id": "karatoa-nadi",
+    "name_bn": null,
+    "name_en": "Karatoa Nadi",
+    "qid": "Q21753425",
+    "type": "river"
+  },
+  {
+    "id": "mara-ichhamat-nadi",
+    "name_bn": null,
+    "name_en": "Mara Ichhamat Nadi",
+    "qid": "Q21753434",
+    "type": "river"
+  },
+  {
+    "id": "tilai-nadi",
+    "name_bn": null,
+    "name_en": "Tilai Nadi",
+    "qid": "Q21753433",
+    "type": "river"
+  },
+  {
+    "id": "takimaira",
+    "name_bn": null,
+    "name_en": "Takimaira",
+    "qid": "Q21753446",
+    "type": "river"
+  },
+  {
+    "id": "kucki-nadi",
+    "name_bn": null,
+    "name_en": "Kucki Nadi",
+    "qid": "Q21753447",
+    "type": "river"
+  },
+  {
+    "id": "chandana-nadi",
+    "name_bn": null,
+    "name_en": "Chandana Nadi",
+    "qid": "Q21753452",
+    "type": "river"
+  },
+  {
+    "id": "harai-nadi",
+    "name_bn": null,
+    "name_en": "Harai Nadi",
+    "qid": "Q21753453",
+    "type": "river"
+  },
+  {
+    "id": "maheswari-nadi",
+    "name_bn": null,
+    "name_en": "Maheswari Nadi",
+    "qid": "Q21753487",
+    "type": "river"
+  },
+  {
+    "id": "dakua-nadi",
+    "name_bn": null,
+    "name_en": "Dakua Nadi",
+    "qid": "Q21753488",
+    "type": "river"
+  },
+  {
+    "id": "burirchar",
+    "name_bn": null,
+    "name_en": "Burirchar",
+    "qid": "Q21754259",
+    "type": "river"
+  },
+  {
+    "id": "sinua-nadi",
+    "name_bn": null,
+    "name_en": "Sinua Nadi",
+    "qid": "Q21754262",
+    "type": "river"
+  },
+  {
+    "id": "dhum-nadi",
+    "name_bn": null,
+    "name_en": "Dhum Nadi",
+    "qid": "Q21754261",
+    "type": "river"
+  },
+  {
+    "id": "kharuabhani",
+    "name_bn": null,
+    "name_en": "Kharuabhani",
+    "qid": "Q21754307",
+    "type": "river"
+  },
+  {
+    "id": "dakni-nadi",
+    "name_bn": null,
+    "name_en": "Dakni Nadi",
+    "qid": "Q21754336",
+    "type": "river"
+  },
+  {
+    "id": "deodia-nadi",
+    "name_bn": null,
+    "name_en": "Deodia Nadi",
+    "qid": "Q21754390",
+    "type": "river"
+  },
+  {
+    "id": "baleshar-khal",
+    "name_bn": null,
+    "name_en": "Baleshar Khal",
+    "qid": "Q21754409",
+    "type": "river"
+  },
+  {
+    "id": "baitkamari",
+    "name_bn": null,
+    "name_en": "Baitkamari",
+    "qid": "Q21754420",
+    "type": "river"
+  },
+  {
+    "id": "darsai-nadi",
+    "name_bn": null,
+    "name_en": "Darsai Nadi",
+    "qid": "Q21754430",
+    "type": "river"
+  },
+  {
+    "id": "khaura-nadi",
+    "name_bn": null,
+    "name_en": "Khaura Nadi",
+    "qid": "Q21754434",
+    "type": "river"
+  },
+  {
+    "id": "madardaha-nadi",
+    "name_bn": null,
+    "name_en": "Madardaha Nadi",
+    "qid": "Q21754438",
+    "type": "river"
+  },
+  {
+    "id": "bailda-khal",
+    "name_bn": null,
+    "name_en": "Bailda Khal",
+    "qid": "Q21754440",
+    "type": "river"
+  },
+  {
+    "id": "murasoti-nadi",
+    "name_bn": null,
+    "name_en": "Murasoti Nadi",
+    "qid": "Q21754446",
+    "type": "river"
+  },
+  {
+    "id": "shialdaha-nadi",
+    "name_bn": null,
+    "name_en": "Shialdaha Nadi",
+    "qid": "Q21754445",
+    "type": "river"
+  },
+  {
+    "id": "kata-khali-khal",
+    "name_bn": null,
+    "name_en": "Kata Khali Khal",
+    "qid": "Q21754457",
+    "type": "river"
+  },
+  {
+    "id": "shildaha-nadi",
+    "name_bn": null,
+    "name_en": "Shildaha Nadi",
+    "qid": "Q21754467",
+    "type": "river"
+  },
+  {
+    "id": "bhutikhali-nadi",
+    "name_bn": null,
+    "name_en": "Bhutikhali Nadi",
+    "qid": "Q21754476",
+    "type": "river"
+  },
+  {
+    "id": "dud-kumar-nadi",
+    "name_bn": null,
+    "name_en": "Dud Kumar Nadi",
+    "qid": "Q21754564",
+    "type": "river"
+  },
+  {
+    "id": "mahila-nadi",
+    "name_bn": null,
+    "name_en": "Mahila Nadi",
+    "qid": "Q21754576",
+    "type": "river"
+  },
+  {
+    "id": "butinoda-nadi",
+    "name_bn": null,
+    "name_en": "Butinoda Nadi",
+    "qid": "Q21754603",
+    "type": "river"
+  },
+  {
+    "id": "dakatua",
+    "name_bn": null,
+    "name_en": "Dakatua",
+    "qid": "Q5209929",
+    "type": "river"
+  },
+  {
+    "id": "garai",
+    "name_bn": null,
+    "name_en": "Garai",
+    "qid": "Q5521891",
+    "type": "river"
+  },
+  {
+    "id": "gumani-q5618031",
+    "name_bn": null,
+    "name_en": "Gumani",
+    "qid": "Q5618031",
+    "type": "river"
+  },
+  {
+    "id": "karotoa",
+    "name_bn": null,
+    "name_en": "Karotoa",
+    "qid": "Q6373267",
+    "type": "river"
+  },
+  {
+    "id": "chandna",
+    "name_bn": null,
+    "name_en": "Chandna",
+    "qid": "Q11913596",
+    "type": "river"
+  },
+  {
+    "id": "khairabad",
+    "name_bn": null,
+    "name_en": "Khairabad",
+    "qid": "Q11929743",
+    "type": "river"
+  },
+  {
+    "id": "sree",
+    "name_bn": null,
+    "name_en": "Sree",
+    "qid": "Q17070874",
+    "type": "river"
+  },
+  {
+    "id": "rangakhali",
+    "name_bn": null,
+    "name_en": "Rangakhali",
+    "qid": "Q21503308",
+    "type": "river"
+  },
+  {
+    "id": "kukua",
+    "name_bn": null,
+    "name_en": "Kukua",
+    "qid": "Q21745630",
+    "type": "river"
+  },
+  {
+    "id": "koyra",
+    "name_bn": null,
+    "name_en": "Koyra",
+    "qid": "Q21745628",
+    "type": "river"
+  },
+  {
+    "id": "kurram-nadi",
+    "name_bn": null,
+    "name_en": "Kurram Nadi",
+    "qid": "Q21745642",
+    "type": "river"
+  },
+  {
+    "id": "kurcha",
+    "name_bn": null,
+    "name_en": "Kurcha",
+    "qid": "Q21745641",
+    "type": "river"
+  },
+  {
+    "id": "sitalakhya",
+    "name_bn": null,
+    "name_en": "Sitalakhya",
+    "qid": "Q21745651",
+    "type": "river"
+  },
+  {
+    "id": "lampho-khiang",
+    "name_bn": null,
+    "name_en": "Lampho Khiang",
+    "qid": "Q21745658",
+    "type": "river"
+  },
+  {
+    "id": "little-feni",
+    "name_bn": null,
+    "name_en": "Little Feni",
+    "qid": "Q21745667",
+    "type": "river"
+  },
+  {
+    "id": "lemu-chara",
+    "name_bn": null,
+    "name_en": "Lemu Chara",
+    "qid": "Q21745664",
+    "type": "river"
+  },
+  {
+    "id": "lohalia",
+    "name_bn": null,
+    "name_en": "Lohalia",
+    "qid": "Q21745668",
+    "type": "river"
+  },
+  {
+    "id": "lubha",
+    "name_bn": null,
+    "name_en": "Lubha",
+    "qid": "Q21745669",
+    "type": "river"
+  },
+  {
+    "id": "mohananda",
+    "name_bn": null,
+    "name_en": "Mohananda",
+    "qid": "Q21745684",
+    "type": "river"
+  },
+  {
+    "id": "mahari",
+    "name_bn": null,
+    "name_en": "Mahari",
+    "qid": "Q21745685",
+    "type": "river"
+  },
+  {
+    "id": "mainakata",
+    "name_bn": null,
+    "name_en": "Mainakata",
+    "qid": "Q21745689",
+    "type": "river"
+  },
+  {
+    "id": "mangichu",
+    "name_bn": null,
+    "name_en": "Mangichu",
+    "qid": "Q21745701",
+    "type": "river"
+  },
+  {
+    "id": "mara-baral",
+    "name_bn": null,
+    "name_en": "Mara Baral",
+    "qid": "Q21745710",
+    "type": "river"
+  },
+  {
+    "id": "marisi",
+    "name_bn": null,
+    "name_en": "Marisi",
+    "qid": "Q21745714",
+    "type": "river"
+  },
+  {
+    "id": "marjora",
+    "name_bn": null,
+    "name_en": "Marjora",
+    "qid": "Q21745715",
+    "type": "river"
+  },
+  {
+    "id": "marauni-chara",
+    "name_bn": null,
+    "name_en": "Marauni Chara",
+    "qid": "Q21745712",
+    "type": "river"
+  },
+  {
+    "id": "mashkata-channel",
+    "name_bn": null,
+    "name_en": "Mashkata Channel",
+    "qid": "Q21745718",
+    "type": "river"
+  },
+  {
+    "id": "marsunda",
+    "name_bn": null,
+    "name_en": "Marsunda",
+    "qid": "Q21745716",
+    "type": "river"
+  },
+  {
+    "id": "mehendiganj",
+    "name_bn": null,
+    "name_en": "Mehendiganj",
+    "qid": "Q21745731",
+    "type": "river"
+  },
+  {
+    "id": "mirgamari-gang",
+    "name_bn": null,
+    "name_en": "Mirgamari Gang",
+    "qid": "Q21745735",
+    "type": "river"
+  },
+  {
+    "id": "mela-chara",
+    "name_bn": null,
+    "name_en": "Mela Chara",
+    "qid": "Q21745732",
+    "type": "river"
+  },
+  {
+    "id": "monas",
+    "name_bn": null,
+    "name_en": "Monas",
+    "qid": "Q21745738",
+    "type": "river"
+  },
+  {
+    "id": "mungla-nadi",
+    "name_bn": null,
+    "name_en": "Mungla Nadi",
+    "qid": "Q21745739",
+    "type": "river"
+  },
+  {
+    "id": "muhari",
+    "name_bn": null,
+    "name_en": "Muhari",
+    "qid": "Q21745747",
+    "type": "river"
+  },
+  {
+    "id": "morirchap",
+    "name_bn": null,
+    "name_en": "Morirchap",
+    "qid": "Q21745744",
+    "type": "river"
+  },
+  {
+    "id": "nakunda",
+    "name_bn": null,
+    "name_en": "Nakunda",
+    "qid": "Q21745760",
+    "type": "river"
+  },
+  {
+    "id": "nandakuja",
+    "name_bn": null,
+    "name_en": "Nandakuja",
+    "qid": "Q21745767",
+    "type": "river"
+  },
+  {
+    "id": "namud-samudha",
+    "name_bn": null,
+    "name_en": "Namud Samudha",
+    "qid": "Q21745765",
+    "type": "river"
+  },
+  {
+    "id": "nanglai-nadi",
+    "name_bn": null,
+    "name_en": "Nanglai Nadi",
+    "qid": "Q21745768",
+    "type": "river"
+  },
+  {
+    "id": "nehalganj-n",
+    "name_bn": null,
+    "name_en": "Nehalganj N",
+    "qid": "Q21745779",
+    "type": "river"
+  },
+  {
+    "id": "nawa",
+    "name_bn": null,
+    "name_en": "Nawa",
+    "qid": "Q21745776",
+    "type": "river"
+  },
+  {
+    "id": "neura",
+    "name_bn": null,
+    "name_en": "Neura",
+    "qid": "Q21745780",
+    "type": "river"
+  },
+  {
+    "id": "pandab-nadi",
+    "name_bn": null,
+    "name_en": "Pandab Nadi",
+    "qid": "Q21745786",
+    "type": "river"
+  },
+  {
+    "id": "panguchhi",
+    "name_bn": null,
+    "name_en": "Panguchhi",
+    "qid": "Q21745790",
+    "type": "river"
+  },
+  {
+    "id": "parada-chhara",
+    "name_bn": null,
+    "name_en": "Parada Chhara",
+    "qid": "Q21745791",
+    "type": "river"
+  },
+  {
+    "id": "patkura",
+    "name_bn": null,
+    "name_en": "Patkura",
+    "qid": "Q21745798",
+    "type": "river"
+  },
+  {
+    "id": "noapatang-chari",
+    "name_bn": null,
+    "name_en": "Noapatang Chari",
+    "qid": "Q21745802",
+    "type": "river"
+  },
+  {
+    "id": "paturar-don",
+    "name_bn": null,
+    "name_en": "Paturar Don",
+    "qid": "Q21745800",
+    "type": "river"
+  },
+  {
+    "id": "old-bhairab",
+    "name_bn": null,
+    "name_en": "Old Bhairab",
+    "qid": "Q21745806",
+    "type": "river"
+  },
+  {
+    "id": "old-kumar",
+    "name_bn": null,
+    "name_en": "Old Kumar",
+    "qid": "Q21745807",
+    "type": "river"
+  },
+  {
+    "id": "old-bansi",
+    "name_bn": null,
+    "name_en": "Old Bansi",
+    "qid": "Q21745805",
+    "type": "river"
+  },
+  {
+    "id": "old-pussar",
+    "name_bn": null,
+    "name_en": "Old Pussar",
+    "qid": "Q21745808",
+    "type": "river"
+  },
+  {
+    "id": "pekua-khal",
+    "name_bn": null,
+    "name_en": "Pekua Khāl",
+    "qid": "Q21745821",
+    "type": "river"
+  },
+  {
+    "id": "pilak-chara",
+    "name_bn": null,
+    "name_en": "Pilak Chara",
+    "qid": "Q21745826",
+    "type": "river"
+  },
+  {
+    "id": "purnabhaba-nadi",
+    "name_bn": null,
+    "name_en": "Purnabhaba Nadi",
+    "qid": "Q21745832",
+    "type": "river"
+  },
+  {
+    "id": "rokti-nadi",
+    "name_bn": null,
+    "name_en": "Rokti Nadi",
+    "qid": "Q21745847",
+    "type": "river"
+  },
+  {
+    "id": "ruknai-nadi",
+    "name_bn": null,
+    "name_en": "Ruknai Nadi",
+    "qid": "Q21745859",
+    "type": "river"
+  },
+  {
+    "id": "rankhiang",
+    "name_bn": null,
+    "name_en": "Rankhiang",
+    "qid": "Q21745856",
+    "type": "river"
+  },
+  {
+    "id": "saigang-chara",
+    "name_bn": null,
+    "name_en": "Saigang Chara",
+    "qid": "Q21745878",
+    "type": "river"
+  },
+  {
+    "id": "saipo-khiang",
+    "name_bn": null,
+    "name_en": "Saipo Khiang",
+    "qid": "Q21745883",
+    "type": "river"
+  },
+  {
+    "id": "sakhati",
+    "name_bn": null,
+    "name_en": "Sakhati",
+    "qid": "Q21745907",
+    "type": "river"
+  },
+  {
+    "id": "selonia",
+    "name_bn": null,
+    "name_en": "Selonia",
+    "qid": "Q21745913",
+    "type": "river"
+  },
+  {
+    "id": "shishak-chara",
+    "name_bn": null,
+    "name_en": "Shishak Chara",
+    "qid": "Q21745919",
+    "type": "river"
+  },
+  {
+    "id": "sib-nadi",
+    "name_bn": null,
+    "name_en": "Sib Nadi",
+    "qid": "Q21745921",
+    "type": "river"
+  },
+  {
+    "id": "singua",
+    "name_bn": null,
+    "name_en": "Singua",
+    "qid": "Q21745926",
+    "type": "river"
+  },
+  {
+    "id": "someswari-q21745930",
+    "name_bn": null,
+    "name_en": "Someswari",
+    "qid": "Q21745930",
+    "type": "river"
+  },
+  {
+    "id": "someswari-q21745929",
+    "name_bn": null,
+    "name_en": "Someswari",
+    "qid": "Q21745929",
+    "type": "river"
+  },
+  {
+    "id": "sudebpur",
+    "name_bn": null,
+    "name_en": "Sudebpur",
+    "qid": "Q21745938",
+    "type": "river"
+  },
+  {
+    "id": "suin-khiang",
+    "name_bn": null,
+    "name_en": "Suin Khiang",
+    "qid": "Q21745939",
+    "type": "river"
+  },
+  {
+    "id": "subalong-chara",
+    "name_bn": null,
+    "name_en": "Subalong Chara",
+    "qid": "Q21745937",
+    "type": "river"
+  },
+  {
+    "id": "sutia",
+    "name_bn": null,
+    "name_en": "Sutia",
+    "qid": "Q21745947",
+    "type": "river"
+  },
+  {
+    "id": "tarasa-chari",
+    "name_bn": null,
+    "name_en": "Tarasa Chari",
+    "qid": "Q21745966",
+    "type": "river"
+  },
+  {
+    "id": "tarki",
+    "name_bn": null,
+    "name_en": "Tarki",
+    "qid": "Q21745967",
+    "type": "river"
+  },
+  {
+    "id": "to-chari",
+    "name_bn": null,
+    "name_en": "To Chari",
+    "qid": "Q21745970",
+    "type": "river"
+  },
+  {
+    "id": "tetulia",
+    "name_bn": null,
+    "name_en": "Tetulia",
+    "qid": "Q21745974",
+    "type": "river"
+  },
+  {
+    "id": "tuilianpui",
+    "name_bn": null,
+    "name_en": "Tuilianpui",
+    "qid": "Q21745994",
+    "type": "river"
+  },
+  {
+    "id": "tuisen-lui",
+    "name_bn": null,
+    "name_en": "Tuisen Lui",
+    "qid": "Q21745996",
+    "type": "river"
+  },
+  {
+    "id": "tulsi-ganga",
+    "name_bn": null,
+    "name_en": "Tulsi Ganga",
+    "qid": "Q21745997",
+    "type": "river"
+  },
+  {
+    "id": "umiew",
+    "name_bn": null,
+    "name_en": "Umiew",
+    "qid": "Q21746002",
+    "type": "river"
+  },
+  {
+    "id": "zulfiquar-channel",
+    "name_bn": null,
+    "name_en": "Zulfiquar Channel",
+    "qid": "Q21746011",
+    "type": "river"
+  },
+  {
+    "id": "ayla",
+    "name_bn": null,
+    "name_en": "Ayla",
+    "qid": "Q21747550",
+    "type": "river"
+  },
+  {
+    "id": "auilkhan",
+    "name_bn": null,
+    "name_en": "Auilkhan",
+    "qid": "Q21747548",
+    "type": "river"
+  },
+  {
+    "id": "aura-sibsa",
+    "name_bn": null,
+    "name_en": "Aura Sibsa",
+    "qid": "Q21747549",
+    "type": "river"
+  },
+  {
+    "id": "baggar-dona",
+    "name_bn": null,
+    "name_en": "Baggar Dona",
+    "qid": "Q21747555",
+    "type": "river"
+  },
+  {
+    "id": "bagali-chara",
+    "name_bn": null,
+    "name_en": "Bagali Chara",
+    "qid": "Q21747553",
+    "type": "river"
+  },
+  {
+    "id": "bagi-don",
+    "name_bn": null,
+    "name_en": "Bagi Don",
+    "qid": "Q21747559",
+    "type": "river"
+  },
+  {
+    "id": "bal",
+    "name_bn": null,
+    "name_en": "Bal",
+    "qid": "Q21747576",
+    "type": "river"
+  },
+  {
+    "id": "bansi",
+    "name_bn": null,
+    "name_en": "Bansi",
+    "qid": "Q21747585",
+    "type": "river"
+  },
+  {
+    "id": "bara-harina-chara",
+    "name_bn": null,
+    "name_en": "Bara Harina Chara",
+    "qid": "Q21747595",
+    "type": "river"
+  },
+  {
+    "id": "barai",
+    "name_bn": null,
+    "name_en": "Barai",
+    "qid": "Q21747596",
+    "type": "river"
+  },
+  {
+    "id": "baral-nadi",
+    "name_bn": null,
+    "name_en": "Baral Nadi",
+    "qid": "Q21747601",
+    "type": "river"
+  },
+  {
+    "id": "barisal",
+    "name_bn": null,
+    "name_en": "Barisal",
+    "qid": "Q21747607",
+    "type": "river"
+  },
+  {
+    "id": "baruni",
+    "name_bn": null,
+    "name_en": "Baruni",
+    "qid": "Q21747609",
+    "type": "river"
+  },
+  {
+    "id": "bathail",
+    "name_bn": null,
+    "name_en": "Bathail",
+    "qid": "Q21747614",
+    "type": "river"
+  },
+  {
+    "id": "beti-chara",
+    "name_bn": null,
+    "name_en": "Beti Chara",
+    "qid": "Q21747623",
+    "type": "river"
+  },
+  {
+    "id": "betua",
+    "name_bn": null,
+    "name_en": "Betua",
+    "qid": "Q21747627",
+    "type": "river"
+  },
+  {
+    "id": "bhelamati-nadi",
+    "name_bn": null,
+    "name_en": "Bhelamati Nadi",
+    "qid": "Q21747635",
+    "type": "river"
+  },
+  {
+    "id": "bhola",
+    "name_bn": null,
+    "name_en": "Bhola",
+    "qid": "Q21747639",
+    "type": "river"
+  },
+  {
+    "id": "bhugai",
+    "name_bn": null,
+    "name_en": "Bhugai",
+    "qid": "Q21747642",
+    "type": "river"
+  },
+  {
+    "id": "bhuban-chara",
+    "name_bn": null,
+    "name_en": "Bhuban Chara",
+    "qid": "Q21747641",
+    "type": "river"
+  },
+  {
+    "id": "sapang-chaung",
+    "name_bn": null,
+    "name_en": "Sapang Chaung",
+    "qid": "Q21749327",
+    "type": "river"
+  },
+  {
+    "id": "wangnyo-chara",
+    "name_bn": null,
+    "name_en": "Wangnyo Chara",
+    "qid": "Q21749324",
+    "type": "river"
+  },
+  {
+    "id": "thawo-chara",
+    "name_bn": null,
+    "name_en": "Thawo Chara",
+    "qid": "Q21749325",
+    "type": "river"
+  },
+  {
+    "id": "lakha-chaung",
+    "name_bn": null,
+    "name_en": "Lakha Chaung",
+    "qid": "Q21749328",
+    "type": "river"
+  },
+  {
+    "id": "anam-chaung",
+    "name_bn": null,
+    "name_en": "Anam Chaung",
+    "qid": "Q21749329",
+    "type": "river"
+  },
+  {
+    "id": "tailang-nge",
+    "name_bn": null,
+    "name_en": "Tailang Nge",
+    "qid": "Q21749335",
+    "type": "river"
+  },
+  {
+    "id": "langi-chara",
+    "name_bn": null,
+    "name_en": "Langi Chara",
+    "qid": "Q21749338",
+    "type": "river"
+  },
+  {
+    "id": "parada-chara",
+    "name_bn": null,
+    "name_en": "Parada Chara",
+    "qid": "Q21749342",
+    "type": "river"
+  },
+  {
+    "id": "kiaupung-chara",
+    "name_bn": null,
+    "name_en": "Kiaupung Chara",
+    "qid": "Q21749343",
+    "type": "river"
+  },
+  {
+    "id": "chingong-chara",
+    "name_bn": null,
+    "name_en": "Chingong Chara",
+    "qid": "Q21749341",
+    "type": "river"
+  },
+  {
+    "id": "kengu-chara",
+    "name_bn": null,
+    "name_en": "Kengu Chara",
+    "qid": "Q21749345",
+    "type": "river"
+  },
+  {
+    "id": "bhela-nadi",
+    "name_bn": null,
+    "name_en": "Bhela Nadi",
+    "qid": "Q21749349",
+    "type": "river"
+  },
+  {
+    "id": "tista-nadi",
+    "name_bn": null,
+    "name_en": "Tista Nadi",
+    "qid": "Q21749355",
+    "type": "river"
+  },
+  {
+    "id": "chhota-dhepa-nadi",
+    "name_bn": null,
+    "name_en": "Chhota Dhepa Nadi",
+    "qid": "Q21749353",
+    "type": "river"
+  },
+  {
+    "id": "duajian-nadi",
+    "name_bn": null,
+    "name_en": "Duajian Nadi",
+    "qid": "Q21749370",
+    "type": "river"
+  },
+  {
+    "id": "narto-nadi",
+    "name_bn": null,
+    "name_en": "Narto Nadi",
+    "qid": "Q21749368",
+    "type": "river"
+  },
+  {
+    "id": "punarbhaba-nadi",
+    "name_bn": null,
+    "name_en": "Punarbhaba Nadi",
+    "qid": "Q21749369",
+    "type": "river"
+  },
+  {
+    "id": "buri-tista-nadi",
+    "name_bn": null,
+    "name_en": "Buri Tista Nadi",
+    "qid": "Q21749375",
+    "type": "river"
+  },
+  {
+    "id": "kumlal",
+    "name_bn": null,
+    "name_en": "Kumlal",
+    "qid": "Q21749379",
+    "type": "river"
+  },
+  {
+    "id": "dhodhar-nadi",
+    "name_bn": null,
+    "name_en": "Dhodhar Nadi",
+    "qid": "Q21749376",
+    "type": "river"
+  },
+  {
+    "id": "singhara-nadi",
+    "name_bn": null,
+    "name_en": "Singhara Nadi",
+    "qid": "Q21749382",
+    "type": "river"
+  },
+  {
+    "id": "srikuru-nadi",
+    "name_bn": null,
+    "name_en": "Srikuru Nadi",
+    "qid": "Q21749383",
+    "type": "river"
+  },
+  {
+    "id": "khora-nadi",
+    "name_bn": null,
+    "name_en": "Khora Nadi",
+    "qid": "Q21749380",
+    "type": "river"
+  },
+  {
+    "id": "buri-khola-nadi",
+    "name_bn": null,
+    "name_en": "Buri Khola Nadi",
+    "qid": "Q21749386",
+    "type": "river"
+  },
+  {
+    "id": "dhabalsati-nadi",
+    "name_bn": null,
+    "name_en": "Dhabalsati Nadi",
+    "qid": "Q21749390",
+    "type": "river"
+  },
+  {
+    "id": "chungabhanga-nadi",
+    "name_bn": null,
+    "name_en": "Chungabhanga Nadi",
+    "qid": "Q21749388",
+    "type": "river"
+  },
+  {
+    "id": "bura-nadi",
+    "name_bn": null,
+    "name_en": "Bura Nadi",
+    "qid": "Q21749393",
+    "type": "river"
+  },
+  {
+    "id": "kurum-nadi",
+    "name_bn": null,
+    "name_en": "Kurum Nadi",
+    "qid": "Q21749397",
+    "type": "river"
+  },
+  {
+    "id": "tupamari-nadi",
+    "name_bn": null,
+    "name_en": "Tupamari Nadi",
+    "qid": "Q21749402",
+    "type": "river"
+  },
+  {
+    "id": "chhora-sinua-nadi",
+    "name_bn": null,
+    "name_en": "Chhora Sinua Nadi",
+    "qid": "Q21749403",
+    "type": "river"
+  },
+  {
+    "id": "pui-chari",
+    "name_bn": null,
+    "name_en": "Pui Chari",
+    "qid": "Q21749414",
+    "type": "river"
+  },
+  {
+    "id": "haimara-chhara",
+    "name_bn": null,
+    "name_en": "Haimara Chhara",
+    "qid": "Q21749420",
+    "type": "river"
+  },
+  {
+    "id": "harwal-chari",
+    "name_bn": null,
+    "name_en": "Harwal Chari",
+    "qid": "Q21749435",
+    "type": "river"
+  },
+  {
+    "id": "dholya-jhiri",
+    "name_bn": null,
+    "name_en": "Dholya Jhiri",
+    "qid": "Q21749446",
+    "type": "river"
+  },
+  {
+    "id": "charamba-jhiri",
+    "name_bn": null,
+    "name_en": "Charamba Jhiri",
+    "qid": "Q21749447",
+    "type": "river"
+  },
+  {
+    "id": "mon-jhiri",
+    "name_bn": null,
+    "name_en": "Mon Jhiri",
+    "qid": "Q21749464",
+    "type": "river"
+  },
+  {
+    "id": "ghgbro-chaung",
+    "name_bn": null,
+    "name_en": "Ghgbro Chaung",
+    "qid": "Q21749465",
+    "type": "river"
+  },
+  {
+    "id": "fuitta-chari",
+    "name_bn": null,
+    "name_en": "Fuitta Chari",
+    "qid": "Q21749474",
+    "type": "river"
+  },
+  {
+    "id": "dochari-chara",
+    "name_bn": null,
+    "name_en": "Dochari Chara",
+    "qid": "Q21749497",
+    "type": "river"
+  },
+  {
+    "id": "khurela-chara",
+    "name_bn": null,
+    "name_en": "Khurela Chara",
+    "qid": "Q21749526",
+    "type": "river"
+  },
+  {
+    "id": "jamil-chari",
+    "name_bn": null,
+    "name_en": "Jamil Chari",
+    "qid": "Q21749524",
+    "type": "river"
+  },
+  {
+    "id": "gwa-chari",
+    "name_bn": null,
+    "name_en": "Gwa Chari",
+    "qid": "Q21749538",
+    "type": "river"
+  },
+  {
+    "id": "jang-chara",
+    "name_bn": null,
+    "name_en": "Jang Chara",
+    "qid": "Q21749541",
+    "type": "river"
+  },
+  {
+    "id": "kodala-khal",
+    "name_bn": null,
+    "name_en": "Kodala Khāl",
+    "qid": "Q21749568",
+    "type": "river"
+  },
+  {
+    "id": "kohelia",
+    "name_bn": null,
+    "name_en": "Kohelia",
+    "qid": "Q21749583",
+    "type": "river"
+  },
+  {
+    "id": "silalia",
+    "name_bn": null,
+    "name_en": "Silalia",
+    "qid": "Q21749637",
+    "type": "river"
+  },
+  {
+    "id": "lapiong-khiang",
+    "name_bn": null,
+    "name_en": "Lapiong Khiang",
+    "qid": "Q21749658",
+    "type": "river"
+  },
+  {
+    "id": "mora-khiang",
+    "name_bn": null,
+    "name_en": "Mora Khiang",
+    "qid": "Q21749674",
+    "type": "river"
+  },
+  {
+    "id": "chandrajhiri",
+    "name_bn": null,
+    "name_en": "Chandrajhiri",
+    "qid": "Q21749688",
+    "type": "river"
+  },
+  {
+    "id": "mui-chara",
+    "name_bn": null,
+    "name_en": "Mui Chāra",
+    "qid": "Q21749698",
+    "type": "river"
+  },
+  {
+    "id": "nga-khiang",
+    "name_bn": null,
+    "name_en": "Nga Khiang",
+    "qid": "Q21749696",
+    "type": "river"
+  },
+  {
+    "id": "dolu-char",
+    "name_bn": null,
+    "name_en": "Dolu Char",
+    "qid": "Q21749746",
+    "type": "river"
+  },
+  {
+    "id": "sonai-char",
+    "name_bn": null,
+    "name_en": "Sonai Char",
+    "qid": "Q21749810",
+    "type": "river"
+  },
+  {
+    "id": "rangapani-chara",
+    "name_bn": null,
+    "name_en": "Rangapani Chara",
+    "qid": "Q21749826",
+    "type": "river"
+  },
+  {
+    "id": "sobhan-chari",
+    "name_bn": null,
+    "name_en": "Sobhan Chari",
+    "qid": "Q21749824",
+    "type": "river"
+  },
+  {
+    "id": "laizemi-lui",
+    "name_bn": null,
+    "name_en": "Laizemi Lui",
+    "qid": "Q21750322",
+    "type": "river"
+  },
+  {
+    "id": "tuizong-lui",
+    "name_bn": null,
+    "name_en": "Tuizong Lui",
+    "qid": "Q21750323",
+    "type": "river"
+  },
+  {
+    "id": "lungpul-lui",
+    "name_bn": null,
+    "name_en": "Lungpul Lui",
+    "qid": "Q21750327",
+    "type": "river"
+  },
+  {
+    "id": "chihmui-lui",
+    "name_bn": null,
+    "name_en": "Chihmui Lui",
+    "qid": "Q21750324",
+    "type": "river"
+  },
+  {
+    "id": "siropui-lui",
+    "name_bn": null,
+    "name_en": "Siropui Lui",
+    "qid": "Q21750328",
+    "type": "river"
+  },
+  {
+    "id": "dolu-charl",
+    "name_bn": null,
+    "name_en": "Dolu Charl",
+    "qid": "Q21750347",
+    "type": "river"
+  },
+  {
+    "id": "kirmari",
+    "name_bn": null,
+    "name_en": "Kirmari",
+    "qid": "Q21750375",
+    "type": "river"
+  },
+  {
+    "id": "kamapara",
+    "name_bn": null,
+    "name_en": "Kamapara",
+    "qid": "Q21750392",
+    "type": "river"
+  },
+  {
+    "id": "bhuria-don",
+    "name_bn": null,
+    "name_en": "Bhuria Don",
+    "qid": "Q21750393",
+    "type": "river"
+  },
+  {
+    "id": "srimanta-nadi",
+    "name_bn": null,
+    "name_en": "Srimanta Nadi",
+    "qid": "Q21750398",
+    "type": "river"
+  },
+  {
+    "id": "chaora",
+    "name_bn": null,
+    "name_en": "Chaora",
+    "qid": "Q21750399",
+    "type": "river"
+  },
+  {
+    "id": "kanakdiha-nadi",
+    "name_bn": null,
+    "name_en": "Kanakdiha Nadi",
+    "qid": "Q21750401",
+    "type": "river"
+  },
+  {
+    "id": "muradia-don",
+    "name_bn": null,
+    "name_en": "Muradia Don",
+    "qid": "Q21750413",
+    "type": "river"
+  },
+  {
+    "id": "nalbunia-nadi",
+    "name_bn": null,
+    "name_en": "Nalbunia Nadi",
+    "qid": "Q21750438",
+    "type": "river"
+  },
+  {
+    "id": "chhota-chikal",
+    "name_bn": null,
+    "name_en": "Chhota Chikal",
+    "qid": "Q21750440",
+    "type": "river"
+  },
+  {
+    "id": "arkaja",
+    "name_bn": null,
+    "name_en": "Arkaja",
+    "qid": "Q21750441",
+    "type": "river"
+  },
+  {
+    "id": "vathuampul-lui",
+    "name_bn": null,
+    "name_en": "Vathuampul Lui",
+    "qid": "Q21750450",
+    "type": "river"
+  },
+  {
+    "id": "sansoania-nadi",
+    "name_bn": null,
+    "name_en": "Sansoania Nadi",
+    "qid": "Q21750455",
+    "type": "river"
+  },
+  {
+    "id": "kukua-nadi",
+    "name_bn": null,
+    "name_en": "Kukua Nadi",
+    "qid": "Q21750453",
+    "type": "river"
+  },
+  {
+    "id": "mi-khiang",
+    "name_bn": null,
+    "name_en": "Mi Khiang",
+    "qid": "Q21750456",
+    "type": "river"
+  },
+  {
+    "id": "bhutumlai-don",
+    "name_bn": null,
+    "name_en": "Bhutumlai Don",
+    "qid": "Q21750469",
+    "type": "river"
+  },
+  {
+    "id": "arpangashia-don",
+    "name_bn": null,
+    "name_en": "Arpangashia Don",
+    "qid": "Q21750489",
+    "type": "river"
+  },
+  {
+    "id": "amtali-don",
+    "name_bn": null,
+    "name_en": "Amtali Don",
+    "qid": "Q21750494",
+    "type": "river"
+  },
+  {
+    "id": "auliapur-nadi",
+    "name_bn": null,
+    "name_en": "Auliapur Nadi",
+    "qid": "Q21750500",
+    "type": "river"
+  },
+  {
+    "id": "pulak-khali-khal",
+    "name_bn": null,
+    "name_en": "Pulak Khali Khal",
+    "qid": "Q21752091",
+    "type": "river"
+  },
+  {
+    "id": "siba-nadi",
+    "name_bn": null,
+    "name_en": "Siba Nadi",
+    "qid": "Q21752131",
+    "type": "river"
+  },
+  {
+    "id": "rammagar-nadi",
+    "name_bn": null,
+    "name_en": "Rammagar Nadi",
+    "qid": "Q21752163",
+    "type": "river"
+  },
+  {
+    "id": "hauder-bharani",
+    "name_bn": null,
+    "name_en": "Hauder Bharani",
+    "qid": "Q21752197",
+    "type": "river"
+  },
+  {
+    "id": "chala-char",
+    "name_bn": null,
+    "name_en": "Chala Char",
+    "qid": "Q21752232",
+    "type": "river"
+  },
+  {
+    "id": "changra-char",
+    "name_bn": null,
+    "name_en": "Changra Char",
+    "qid": "Q21752266",
+    "type": "river"
+  },
+  {
+    "id": "palda-chara",
+    "name_bn": null,
+    "name_en": "Palda Chara",
+    "qid": "Q21752281",
+    "type": "river"
+  },
+  {
+    "id": "do-chari",
+    "name_bn": null,
+    "name_en": "Do Chari",
+    "qid": "Q21752284",
+    "type": "river"
+  },
+  {
+    "id": "gainda-chari",
+    "name_bn": null,
+    "name_en": "Gainda Chari",
+    "qid": "Q21752298",
+    "type": "river"
+  },
+  {
+    "id": "tai-chari",
+    "name_bn": null,
+    "name_en": "Tai Chari",
+    "qid": "Q21752302",
+    "type": "river"
+  },
+  {
+    "id": "sabakhiang-chara",
+    "name_bn": null,
+    "name_en": "Sabakhiang Chara",
+    "qid": "Q21752300",
+    "type": "river"
+  },
+  {
+    "id": "kangel-chari",
+    "name_bn": null,
+    "name_en": "Kangel Chari",
+    "qid": "Q21752304",
+    "type": "river"
+  },
+  {
+    "id": "mahal-chari",
+    "name_bn": null,
+    "name_en": "Mahal Chari",
+    "qid": "Q21752305",
+    "type": "river"
+  },
+  {
+    "id": "pera-chari",
+    "name_bn": null,
+    "name_en": "Pera Chari",
+    "qid": "Q21752310",
+    "type": "river"
+  },
+  {
+    "id": "arpangashia-nadi",
+    "name_bn": null,
+    "name_en": "Arpangashia Nadi",
+    "qid": "Q21752309",
+    "type": "river"
+  },
+  {
+    "id": "amua-don",
+    "name_bn": null,
+    "name_en": "Amua Don",
+    "qid": "Q21752312",
+    "type": "river"
+  },
+  {
+    "id": "ghagra-chara",
+    "name_bn": null,
+    "name_en": "Ghagra Chara",
+    "qid": "Q21752317",
+    "type": "river"
+  },
+  {
+    "id": "katampact-chara",
+    "name_bn": null,
+    "name_en": "Katampact Chara",
+    "qid": "Q21752320",
+    "type": "river"
+  },
+  {
+    "id": "tiakhali-khal",
+    "name_bn": null,
+    "name_en": "Tiakhali Khal",
+    "qid": "Q21752762",
+    "type": "river"
+  },
+  {
+    "id": "rangabali-khal",
+    "name_bn": null,
+    "name_en": "Rangabali Khal",
+    "qid": "Q21752767",
+    "type": "river"
+  },
+  {
+    "id": "char-kachapia",
+    "name_bn": null,
+    "name_en": "Char Kachapia",
+    "qid": "Q21752778",
+    "type": "river"
+  },
+  {
+    "id": "jamuna",
+    "name_bn": "যমুনা",
+    "name_en": "Jamuna",
+    "qid": "Q150062",
+    "type": "river"
+  },
+  {
+    "id": "naf",
+    "name_bn": "নাফ",
+    "name_en": "Naf",
+    "qid": "Q496952",
+    "type": "river"
+  },
+  {
+    "id": "karnaphuli",
+    "name_bn": "কর্ণফুলী",
+    "name_en": "Karnaphuli",
+    "qid": "Q766956",
+    "type": "river"
+  },
+  {
+    "id": "teesta",
+    "name_bn": "তিস্তা",
+    "name_en": "Teesta",
+    "qid": "Q907883",
+    "type": "river"
+  },
+  {
+    "id": "padma",
+    "name_bn": "পদ্মা",
+    "name_en": "Padma",
+    "qid": "Q930773",
+    "type": "river"
+  },
+  {
+    "id": "nagar-river-rangpur",
+    "name_bn": "নাগর",
+    "name_en": "Nagar River (Rangpur)",
+    "qid": "Q21745758",
+    "type": "river"
+  },
+  {
+    "id": "meghna",
+    "name_bn": "মেঘনা",
+    "name_en": "Meghna",
+    "qid": "Q1125242",
+    "type": "river"
+  },
+  {
+    "id": "khowai",
+    "name_bn": "খোয়াই",
+    "name_en": "Khowai",
+    "qid": "Q1709086",
+    "type": "river"
+  },
+  {
+    "id": "dhalai",
+    "name_bn": "ধলাই",
+    "name_en": "Dhalai",
+    "qid": "Q1709102",
+    "type": "river"
+  },
+  {
+    "id": "bara-singhra-nadi",
+    "name_bn": "তরকা মনি",
+    "name_en": "Bara Singhra Nadi",
+    "qid": "Q21752898",
+    "type": "river"
+  },
+  {
+    "id": "barak",
+    "name_bn": "বরাক",
+    "name_en": "Barak",
+    "qid": "Q1709169",
+    "type": "river"
+  },
+  {
+    "id": "torsa",
+    "name_bn": "তোর্ষা",
+    "name_en": "Torsa",
+    "qid": "Q2066287",
+    "type": "river"
+  },
+  {
+    "id": "mahananda",
+    "name_bn": "মহানন্দা",
+    "name_en": "Mahananda",
+    "qid": "Q2428539",
+    "type": "river"
+  },
+  {
+    "id": "manu",
+    "name_bn": "মনু",
+    "name_en": "Manu",
+    "qid": "Q2603142",
+    "type": "river"
+  },
+  {
+    "id": "narsunda",
+    "name_bn": "নরসুন্দা",
+    "name_en": "Narsunda",
+    "qid": "Q21745773",
+    "type": "river"
+  },
+  {
+    "id": "pagla-q21745811",
+    "name_bn": "পাগলা",
+    "name_en": "Pāgla",
+    "qid": "Q21745811",
+    "type": "river"
+  },
+  {
+    "id": "saiduli",
+    "name_bn": "সাইদুলি",
+    "name_en": "Saiduli",
+    "qid": "Q21745877",
+    "type": "river"
+  },
+  {
+    "id": "surulia-khal",
+    "name_bn": "সুরুলিয়া খাল",
+    "name_en": "Surulia Khal",
+    "qid": "Q21753032",
+    "type": "river"
+  },
+  {
+    "id": "karatoya",
+    "name_bn": "করতোয়া",
+    "name_en": "Karatoya",
+    "qid": "Q3346500",
+    "type": "river"
+  },
+  {
+    "id": "dhaleshwari",
+    "name_bn": "ধলেশ্বরী",
+    "name_en": "Dhaleshwari",
+    "qid": "Q3346543",
+    "type": "river"
+  },
+  {
+    "id": "kushiyara",
+    "name_bn": "কুশিয়ারা",
+    "name_en": "Kushiyara",
+    "qid": "Q3347200",
+    "type": "river"
+  },
+  {
+    "id": "punarbhaba",
+    "name_bn": "পুনর্ভবা",
+    "name_en": "Punarbhaba",
+    "qid": "Q3349842",
+    "type": "river"
+  },
+  {
+    "id": "ichamati",
+    "name_bn": "ইছামতি",
+    "name_en": "Ichamati",
+    "qid": "Q3350166",
+    "type": "river"
+  },
+  {
+    "id": "bangali",
+    "name_bn": "বাঙালি",
+    "name_en": "Bangali",
+    "qid": "Q3350668",
+    "type": "river"
+  },
+  {
+    "id": "titas",
+    "name_bn": "তিতাস",
+    "name_en": "Titas",
+    "qid": "Q3351604",
+    "type": "river"
+  },
+  {
+    "id": "sakwa-nadi",
+    "name_bn": "সাকোয়া",
+    "name_en": "Sakwa Nadi",
+    "qid": "Q21749389",
+    "type": "river"
+  },
+  {
+    "id": "halda",
+    "name_bn": "হালদা",
+    "name_en": "Halda",
+    "qid": "Q2606655",
+    "type": "river"
+  },
+  {
+    "id": "atrai",
+    "name_bn": "আত্রাই",
+    "name_en": "Atrai",
+    "qid": "Q2621444",
+    "type": "river"
+  },
+  {
+    "id": "feni",
+    "name_bn": "ফেনী",
+    "name_en": "Feni",
+    "qid": "Q2982759",
+    "type": "river"
+  },
+  {
+    "id": "surma",
+    "name_bn": "সুরমা",
+    "name_en": "Surma",
+    "qid": "Q2985860",
+    "type": "river"
+  },
+  {
+    "id": "buriganga",
+    "name_bn": "বুড়িগঙ্গা",
+    "name_en": "Buriganga",
+    "qid": "Q2991464",
+    "type": "river"
+  },
+  {
+    "id": "sangu",
+    "name_bn": "সাঙ্গু",
+    "name_en": "Sangu",
+    "qid": "Q3472247",
+    "type": "river"
+  },
+  {
+    "id": "raidak",
+    "name_bn": "রায়ডাক",
+    "name_en": "Raidāk",
+    "qid": "Q3647339",
+    "type": "river"
+  },
+  {
+    "id": "kangsha",
+    "name_bn": "কংস",
+    "name_en": "Kangsha",
+    "qid": "Q3695636",
+    "type": "river"
+  },
+  {
+    "id": "dakatia",
+    "name_bn": "ডাকাতিয়া",
+    "name_en": "Dakatia",
+    "qid": "Q3802793",
+    "type": "river"
+  },
+  {
+    "id": "balu",
+    "name_bn": "বালু",
+    "name_en": "Balu",
+    "qid": "Q4076981",
+    "type": "river"
+  },
+  {
+    "id": "dhepa",
+    "name_bn": "ঢেপা",
+    "name_en": "Dhepa",
+    "qid": "Q4171489",
+    "type": "river"
+  },
+  {
+    "id": "someshwari",
+    "name_bn": "সোমেশ্বরী",
+    "name_en": "Someshwari",
+    "qid": "Q4428672",
+    "type": "river"
+  },
+  {
+    "id": "shitalakshya",
+    "name_bn": "শীতলক্ষ্যা",
+    "name_en": "Shitalakshya",
+    "qid": "Q4524549",
+    "type": "river"
+  },
+  {
+    "id": "baleshwar",
+    "name_bn": "বলেশ্বর",
+    "name_en": "Baleshwar",
+    "qid": "Q4850723",
+    "type": "river"
+  },
+  {
+    "id": "bangshi",
+    "name_bn": "বংশী",
+    "name_en": "Bangshi",
+    "qid": "Q4855627",
+    "type": "river"
+  },
+  {
+    "id": "banar",
+    "name_bn": "বানার",
+    "name_en": "Banar",
+    "qid": "Q21747579",
+    "type": "river"
+  },
+  {
+    "id": "gulisakhali",
+    "name_bn": "গুলিশাখালী",
+    "name_en": "Gulisakhali",
+    "qid": "Q21750404",
+    "type": "river"
+  },
+  {
+    "id": "manikchari-khal",
+    "name_bn": "মানিকছড়ি খাল",
+    "name_en": "Manikchari Khal",
+    "qid": "Q21752295",
+    "type": "river"
+  },
+  {
+    "id": "kumar",
+    "name_bn": "কুমার নদ",
+    "name_en": "Kumar",
+    "qid": "Q21753489",
+    "type": "river"
+  },
+  {
+    "id": "atharobanki",
+    "name_bn": "আঠারবাঁকি",
+    "name_en": "Atharobanki",
+    "qid": "Q21757014",
+    "type": "river"
+  },
+  {
+    "id": "hurasagar",
+    "name_bn": "হুরাসাগর",
+    "name_en": "Hurasagar",
+    "qid": "Q24050460",
+    "type": "river"
+  },
+  {
+    "id": "rahmat-khali-canal",
+    "name_bn": "রহমতখালি",
+    "name_en": "Rahmat Khali Canal",
+    "qid": "Q24569358",
+    "type": "river"
+  },
+  {
+    "id": "gorai",
+    "name_bn": "গড়াই",
+    "name_en": "Gorai",
+    "qid": "Q24764786",
+    "type": "river"
+  },
+  {
+    "id": "jinai",
+    "name_bn": "ঝিনাই",
+    "name_en": "Jinai",
+    "qid": "Q6201987",
+    "type": "river"
+  },
+  {
+    "id": "kaliganga",
+    "name_bn": "কালীগঙ্গা",
+    "name_en": "Kaliganga",
+    "qid": "Q6352580",
+    "type": "river"
+  },
+  {
+    "id": "kalindi",
+    "name_bn": "কালিন্দী",
+    "name_en": "Kalindi",
+    "qid": "Q6352845",
+    "type": "river"
+  },
+  {
+    "id": "kazipur",
+    "name_bn": "কাজীপুর",
+    "name_en": "Kazipur",
+    "qid": "Q6381324",
+    "type": "river"
+  },
+  {
+    "id": "kirtankhola",
+    "name_bn": "কীর্তনখোলা",
+    "name_en": "Kirtankhola",
+    "qid": "Q6416202",
+    "type": "river"
+  },
+  {
+    "id": "longai",
+    "name_bn": "লঙ্গাই",
+    "name_en": "Longai",
+    "qid": "Q6673582",
+    "type": "river"
+  },
+  {
+    "id": "louhajang",
+    "name_bn": "লৌহজং",
+    "name_en": "Louhajang",
+    "qid": "Q6686253",
+    "type": "river"
+  },
+  {
+    "id": "mathabhanga",
+    "name_bn": "মাথাভাঙ্গা",
+    "name_en": "Mathabhanga",
+    "qid": "Q6786788",
+    "type": "river"
+  },
+  {
+    "id": "nabaganga",
+    "name_bn": "নবগঙ্গা",
+    "name_en": "Nabaganga",
+    "qid": "Q6956717",
+    "type": "river"
+  },
+  {
+    "id": "nagar",
+    "name_bn": "নাগর নদ",
+    "name_en": "Nagar",
+    "qid": "Q6958511",
+    "type": "river"
+  },
+  {
+    "id": "raimangal",
+    "name_bn": "রায়মঙ্গল",
+    "name_en": "Raimangal",
+    "qid": "Q7284358",
+    "type": "river"
+  },
+  {
+    "id": "yangra-chaung",
+    "name_bn": "ইয়াংরা চৌং",
+    "name_en": "Yangra Chaung",
+    "qid": "Q21749322",
+    "type": "river"
+  },
+  {
+    "id": "rupsha",
+    "name_bn": "রূপসা",
+    "name_en": "Rupsha",
+    "qid": "Q7380443",
+    "type": "river"
+  },
+  {
+    "id": "sonai",
+    "name_bn": "হাওড়া",
+    "name_en": "Sonai",
+    "qid": "Q7560747",
+    "type": "river"
+  },
+  {
+    "id": "tangon",
+    "name_bn": "টাঙ্গন",
+    "name_en": "Tangon",
+    "qid": "Q7683123",
+    "type": "river"
+  },
+  {
+    "id": "thega",
+    "name_bn": "ঠেগা",
+    "name_en": "Thega",
+    "qid": "Q7777770",
+    "type": "river"
+  },
+  {
+    "id": "turag",
+    "name_bn": "তুরাগ",
+    "name_en": "Turag",
+    "qid": "Q7853649",
+    "type": "river"
+  },
+  {
+    "id": "gumti",
+    "name_bn": "গোমতী",
+    "name_en": "Gumti",
+    "qid": "Q11296635",
+    "type": "river"
+  },
+  {
+    "id": "panchabeni",
+    "name_bn": "পঞ্চবেণী",
+    "name_en": "Panchabeni",
+    "qid": "Q13058464",
+    "type": "river"
+  },
+  {
+    "id": "juri",
+    "name_bn": "জুরি",
+    "name_en": "Juri",
+    "qid": "Q15229877",
+    "type": "river"
+  },
+  {
+    "id": "pasur",
+    "name_bn": "পশুর",
+    "name_en": "Pasur",
+    "qid": "Q15265629",
+    "type": "river"
+  },
+  {
+    "id": "andharmanik",
+    "name_bn": "আন্ধারমানিক",
+    "name_en": "Andharmanik",
+    "qid": "Q16251186",
+    "type": "river"
+  },
+  {
+    "id": "chitra",
+    "name_bn": "চিত্রা",
+    "name_en": "Chitra",
+    "qid": "Q16258157",
+    "type": "river"
+  },
+  {
+    "id": "old-brahmaputra-q21747664",
+    "name_bn": "পুরাতন ব্রহ্মপুত্র নদ",
+    "name_en": "Old Brahmaputra",
+    "qid": "Q21747664",
+    "type": "river"
+  },
+  {
+    "id": "bankkhali",
+    "name_bn": "বাঁকখালী",
+    "name_en": "Bankkhali",
+    "qid": "Q24764791",
+    "type": "river"
+  },
+  {
+    "id": "kulik",
+    "name_bn": "কুলিক",
+    "name_en": "Kulik",
+    "qid": "Q24764836",
+    "type": "river"
+  },
+  {
+    "id": "shuk",
+    "name_bn": "শুক",
+    "name_en": "Shuk",
+    "qid": "Q24764841",
+    "type": "river"
+  },
+  {
+    "id": "ghagat",
+    "name_bn": "ঘাঘট",
+    "name_en": "Ghagat",
+    "qid": "Q24764848",
+    "type": "river"
+  },
+  {
+    "id": "pagla-q24764853",
+    "name_bn": "পাগলা",
+    "name_en": "Pagla",
+    "qid": "Q24764853",
+    "type": "river"
+  },
+  {
+    "id": "dahuk",
+    "name_bn": "ডাহুক",
+    "name_en": "Dahuk",
+    "qid": "Q24764860",
+    "type": "river"
+  },
+  {
+    "id": "ghoramara",
+    "name_bn": "ঘোড়ামারা",
+    "name_en": "Ghoramara",
+    "qid": "Q24764867",
+    "type": "river"
+  },
+  {
+    "id": "brahmaputra",
+    "name_bn": "ব্রহ্মপুত্র নদ",
+    "name_en": "Brahmaputra",
+    "qid": "Q45403",
+    "type": "river"
+  },
+  {
+    "id": "baral",
+    "name_bn": "বড়াল",
+    "name_en": "Baral",
+    "qid": "Q4858294",
+    "type": "river"
+  },
+  {
+    "id": "bhairab",
+    "name_bn": "ভৈরব নদ",
+    "name_en": "Bhairab",
+    "qid": "Q4900787",
+    "type": "river"
+  },
+  {
+    "id": "biskhali",
+    "name_bn": "বিশখালী",
+    "name_en": "Biskhali",
+    "qid": "Q4918184",
+    "type": "river"
+  },
+  {
+    "id": "bura-gauranga",
+    "name_bn": "বুড়ো গৌরাঙ্গ",
+    "name_en": "Bura Gauranga",
+    "qid": "Q4998066",
+    "type": "river"
+  },
+  {
+    "id": "chiknai",
+    "name_bn": "চিকনাই",
+    "name_en": "Chiknai",
+    "qid": "Q5097474",
+    "type": "river"
+  },
+  {
+    "id": "dhanu",
+    "name_bn": "ধনু",
+    "name_en": "Dhanu",
+    "qid": "Q5269029",
+    "type": "river"
+  },
+  {
+    "id": "dharla",
+    "name_bn": "ধরলা",
+    "name_en": "Dharla",
+    "qid": "Q5269201",
+    "type": "river"
+  },
+  {
+    "id": "gorai-madhumati",
+    "name_bn": "মধুমতি",
+    "name_en": "Gorai-Madhumati",
+    "qid": "Q5584370",
+    "type": "river"
+  },
+  {
+    "id": "haora",
+    "name_bn": "হাওড়া",
+    "name_en": "Haora",
+    "qid": "Q5651515",
+    "type": "river"
+  },
+  {
+    "id": "hariabhanga",
+    "name_bn": "হাড়িয়াভাঙা",
+    "name_en": "Hariabhanga",
+    "qid": "Q5657265",
+    "type": "river"
+  },
+  {
+    "id": "jaldhaka",
+    "name_bn": "জলঢাকা",
+    "name_en": "Jaldhaka",
+    "qid": "Q6126710",
+    "type": "river"
+  },
+  {
+    "id": "lathimara-khal",
+    "name_bn": "লাঠিমারা খাল",
+    "name_en": "Lathimara Khal",
+    "qid": "Q21749109",
+    "type": "river"
+  },
+  {
+    "id": "piyain",
+    "name_bn": "পিয়াইন",
+    "name_en": "Piyain",
+    "qid": "Q21570223",
+    "type": "river"
+  }
+]
