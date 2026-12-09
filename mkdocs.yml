@@ -10,6 +10,13 @@ nav:
       - SDK: packages/sdk.md
       - Catalog: packages/catalog.md
       - API: packages/api.md
+  - Cookbook:
+      - Overview: cookbooks/overview.md
+      - Writing recipes: cookbooks/writing-recipes.md
+      - Notebook development: cookbooks/notebook-development.md
+      - Dataset generation: cookbooks/dataset-generation.md
+      - Quality standards: cookbooks/quality-standards.md
+      - Contributing: cookbooks/contributing.md
   - Governance: data-governance/licensing.md
   - Bengali: localization/bengali.md
   - Operations:

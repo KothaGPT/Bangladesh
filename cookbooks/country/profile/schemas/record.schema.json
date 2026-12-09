@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Country profile record",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "name_en"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "const": "country"
+    },
+    "name_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_bn": {
+      "type": "string"
+    },
+    "official_name_en": {
+      "type": "string"
+    },
+    "official_name_bn": {
+      "type": "string"
+    },
+    "capital": {
+      "type": "string"
+    },
+    "capital_bn": {
+      "type": "string"
+    },
+    "iso_a2": {
+      "type": "string"
+    },
+    "iso_a3": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

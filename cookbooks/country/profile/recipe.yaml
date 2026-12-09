@@ -1,0 +1,38 @@
+api_version: cookbook/v1
+id: bd.country.profile
+version: 0.1.0
+dataset:
+  id: bd.country.profile
+  name:
+    en: Bangladesh country profile
+    bn: "বাংলাদেশের দেশের প্রোফাইল"
+  domain: country
+  output_version: 1.0.0
+source:
+  id: national-portal
+  access: fixture
+  format: json
+  fixture: fixtures/profile.json
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+  normalize_unicode:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: generic
+output:
+  directory: build/cookbooks/bd.country.profile
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

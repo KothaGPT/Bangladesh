@@ -1,0 +1,43 @@
+api_version: cookbook/v1
+id: bd.geography.divisions
+version: 0.1.0
+dataset:
+  id: bd.geography.divisions
+  name:
+    en: Bangladesh Administrative Divisions
+    bn: "বাংলাদেশের প্রশাসনিক বিভাগসমূহ"
+  domain: geography
+  output_version: 1.0.0
+source:
+  id: bbs
+  access: fixture
+  format: csv
+  fixture: fixtures/divisions.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+    description: Which localized name fields to require and emit.
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: administrative_geography
+  context:
+    record_type: division
+output:
+  directory: build/cookbooks/bd.geography.divisions
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

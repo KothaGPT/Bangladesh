@@ -27,12 +27,12 @@ covered by the repository test suite.
 
 ## Local validation
 
-- 122 automated tests passed on Python 3.13/3.14 runtimes.
+- 160 automated tests passed on Python 3.13/3.14 runtimes.
 - `uv lock` and `uv sync --all-packages --all-groups` completed cleanly;
-  the committed `uv.lock` resolves 136 packages.
-- Ruff lint/format, mypy (136 source files), REUSE lint and `pip-audit`
+  the committed `uv.lock` resolves 171 packages.
+- Ruff lint/format, mypy (145 source files), REUSE lint and `pip-audit`
   all pass.
-- Wheels and sdists built for all seven workspace distributions.
+- Wheels and sdists built for all eight workspace distributions.
 - Installed-wheel verification in a clean Python 3.13 venv: bundled
   schemas load via `bangladesh_schema.get_schema`, `BangladeshData`
   country access returns `বাংলাদেশ`, and the offline

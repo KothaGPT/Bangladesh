@@ -15,3 +15,7 @@ License: MIT
 Files: LICENSE LICENSES/MIT.txt uv.lock
 Copyright: 2026 Bangladesh Contributors
 License: MIT
+
+Files: cookbooks/**
+Copyright: 2026 Bangladesh Contributors
+License: MIT

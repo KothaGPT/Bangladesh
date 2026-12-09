@@ -1,0 +1,44 @@
+api_version: cookbook/v1
+id: bd.geography.upazilas
+version: 0.1.0
+dataset:
+  id: bd.geography.upazilas
+  name:
+    en: Bangladesh Upazilas
+    bn: "বাংলাদেশের উপজেলা"
+  domain: geography
+  output_version: 1.0.0
+source:
+  id: national-portal
+  access: fixture
+  format: csv
+  fixture: fixtures/upazilas.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+    description: Which localized name fields to require and emit.
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: administrative_geography
+  context:
+    record_type: upazila
+    parent_dataset: geography/districts
+output:
+  directory: build/cookbooks/bd.geography.upazilas
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

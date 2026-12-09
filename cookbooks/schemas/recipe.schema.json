@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:cookbook:recipe:1.0.0",
+  "title": "Bangladesh dataset cookbook recipe",
+  "type": "object",
+  "required": ["api_version", "id", "version", "dataset", "source", "transform", "output"],
+  "properties": {
+    "api_version": { "const": "cookbook/v1" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*(\\.[a-z][a-z0-9_-]*)+$" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "dataset": {
+      "type": "object",
+      "required": ["id", "name", "domain"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^bd\\.[a-z][a-z0-9_-]*(\\.[a-z][a-z0-9_-]*)+$" },
+        "name": {
+          "type": "object",
+          "required": ["en"],
+          "properties": {
+            "en": { "type": "string", "minLength": 1 },
+            "bn": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "domain": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$" },
+        "output_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "access"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "access": { "enum": ["fixture", "manual", "download"] },
+        "format": { "enum": ["json", "csv", "geojson", "yaml", "yml", "parquet"] },
+        "fixture": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "minLength": 1 },
+        "expected_sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+        "max_bytes": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "parameters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["default"],
+        "properties": {
+          "default": {},
+          "choices": { "type": "array", "minItems": 1 },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "transform": {
+      "type": "object",
+      "required": ["module", "entrypoint"],
+      "properties": {
+        "module": { "type": "string", "minLength": 1 },
+        "entrypoint": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "record_schema": { "type": "string", "minLength": 1 },
+        "quality_profile": { "type": "string", "minLength": 1 },
+        "context": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "output": {
+      "type": "object",
+      "required": ["directory", "format", "filename"],
+      "properties": {
+        "directory": { "type": "string", "pattern": "^build/cookbooks/" },
+        "format": { "enum": ["json", "csv", "geojson", "parquet", "yaml"] },
+        "filename": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "execution": {
+      "type": "object",
+      "properties": {
+        "timeout_seconds": { "type": "integer", "minimum": 1 },
+        "allow_errors": { "type": "boolean" },
+        "network_access": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "publication": {
+      "type": "object",
+      "properties": {
+        "initial_status": { "enum": ["development", "unverified", "reviewed"] },
+        "require_human_review": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

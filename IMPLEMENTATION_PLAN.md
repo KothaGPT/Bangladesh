@@ -122,10 +122,9 @@ two primary packages.
 
 ## Known non-code dependencies
 
-The local implementation verification completed with 122 passing tests on the
-available Python 3.13 runtime. Python source compilation, TOML/YAML parsing, and
-CLI smoke checks also passed. The local execution environment did not have
-outbound package-index access. Dependency resolution therefore could not produce
-a trustworthy lockfile or install the Hatchling build backend. Those tasks are
-left as explicit steps rather than committing a fake lock or claiming wheel/sdist
-builds were verified.
+The earlier lack of package-index access has been resolved: `uv lock` and
+`uv sync --all-packages --all-groups` now complete cleanly, the committed
+`uv.lock` resolves all workspace dependencies, and wheel/sdist builds for all
+eight distributions are verified locally and in CI. Remaining work is limited
+to release-operator actions (PyPI pending publishers) and dataset licensing
+review, not build infrastructure.

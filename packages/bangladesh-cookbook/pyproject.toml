@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bangladesh-cookbook"
+version = "0.1.0"
+description = "Recipe-driven dataset generation engine for the Bangladesh data ecosystem."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Bangladesh Contributors" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+dependencies = [
+  "jsonschema>=4.23",
+  "PyYAML>=6",
+  "bangladesh-data>=0.1.0",
+  "bangladesh-catalog>=0.1.0",
+  "bangladesh-schema>=0.1.0"
+]
+
+[project.optional-dependencies]
+notebook = [
+  "nbclient>=0.10",
+  "nbformat>=5.10",
+  "ipykernel>=6.29",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bangladesh_cookbook"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.uv.sources]
+bangladesh-data = { workspace = true }
+bangladesh-catalog = { workspace = true }
+bangladesh-schema = { workspace = true }

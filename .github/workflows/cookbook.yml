@@ -1,0 +1,43 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
+name: Cookbook
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Weekly offline smoke run; external source refreshes require approved
+    # sources and should use a separate, explicitly reviewed workflow.
+    - cron: "17 3 * * 1"
+permissions:
+  contents: read
+jobs:
+  cookbook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with: { enable-cache: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: uv sync --all-packages --all-groups
+      - name: Validate recipes
+        run: uv run bangladesh cookbook validate --all
+      - name: Test cookbook code
+        run: uv run pytest packages/bangladesh-cookbook/tests cookbooks tests/cookbook
+      - name: Execute fixture recipes offline
+        run: uv run bangladesh cookbook run --all --offline
+      - name: Validate staged datasets
+        run: |
+          uv run bangladesh data validate \
+            --root build/cookbooks \
+            --sources sources/registry.yaml
+      - name: Build catalog from published datasets
+        run: |
+          uv run bangladesh catalog build \
+            --source datasets \
+            --sources sources/registry.yaml \
+            --output build/catalog

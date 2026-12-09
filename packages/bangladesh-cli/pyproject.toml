@@ -28,7 +28,8 @@ dependencies = [
   "bangladesh-data>=0.1.0",
   "bangladesh-catalog>=0.1.0",
   "bangladesh-search>=0.1.0",
-  "bangladesh-api>=0.1.0"
+  "bangladesh-api>=0.1.0",
+  "bangladesh-cookbook>=0.1.0"
 ]
 
 [project.scripts]
@@ -46,3 +47,4 @@ bangladesh-data = { workspace = true }
 bangladesh-catalog = { workspace = true }
 bangladesh-search = { workspace = true }
 bangladesh-api = { workspace = true }
+bangladesh-cookbook = { workspace = true }

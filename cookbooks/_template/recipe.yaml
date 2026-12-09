@@ -1,0 +1,40 @@
+api_version: cookbook/v1
+id: bd.domain.dataset
+version: 0.1.0
+dataset:
+  id: bd.domain.dataset
+  name:
+    en: Dataset Name
+    bn: "ডেটাসেটের নাম"
+  domain: domain
+  output_version: 1.0.0
+source:
+  id: source-id-from-sources-registry
+  access: fixture
+  format: csv
+  fixture: fixtures/source.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: generic
+output:
+  directory: build/cookbooks/bd.domain.dataset
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

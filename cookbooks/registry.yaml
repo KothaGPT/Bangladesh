@@ -1,0 +1,16 @@
+version: 1
+# Cookbook recipe registry. Discovery scans cookbooks/**/recipe.yaml;
+# this file documents the intended set and keeps IDs stable for review.
+recipes:
+  - id: bd.geography.divisions
+    path: geography/divisions
+  - id: bd.geography.districts
+    path: geography/districts
+  - id: bd.geography.upazilas
+    path: geography/upazilas
+  - id: bd.geography.unions
+    path: geography/unions
+  - id: bd.environment.rivers
+    path: environment/rivers
+  - id: bd.country.profile
+    path: country/profile

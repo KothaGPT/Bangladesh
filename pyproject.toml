@@ -8,14 +8,14 @@ package = false
 extend = ".config/ruff.toml"
 
 [tool.pytest.ini_options]
-testpaths = ["packages", "tests"]
+testpaths = ["packages", "tests", "cookbooks"]
 addopts = "-ra --strict-markers --import-mode=importlib"
 pythonpath = ["."]
 asyncio_mode = "auto"
 
 [tool.coverage.run]
 branch = true
-source = ["bangladesh_schema", "bangladesh_data", "bangladesh_sdk", "bangladesh_catalog", "bangladesh_search", "bangladesh_cli", "bangladesh_api"]
+source = ["bangladesh_schema", "bangladesh_data", "bangladesh_sdk", "bangladesh_catalog", "bangladesh_search", "bangladesh_cli", "bangladesh_api", "bangladesh_cookbook"]
 
 [tool.coverage.report]
 show_missing = true
@@ -35,3 +35,7 @@ dev = [
   "types-jsonschema>=4.26.0.20261006",
 ]
 docs = ["mkdocs-material>=9", "mkdocstrings[python]>=0.27"]
+cookbook = ["bangladesh-cookbook[notebook]>=0.1.0"]
+
+[tool.uv.sources]
+bangladesh-cookbook = { workspace = true }

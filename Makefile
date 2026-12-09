@@ -23,6 +23,7 @@ build:
 	uv build --package bangladesh-search
 	uv build --package bangladesh-cli
 	uv build --package bangladesh-api
+	uv build --package bangladesh-cookbook
 docs:
 	uv run mkdocs build --strict
 clean:
