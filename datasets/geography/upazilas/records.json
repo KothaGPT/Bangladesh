@@ -1,0 +1,4026 @@
+[
+  {
+    "district": "narail",
+    "id": "narail-sadar",
+    "name_bn": "নড়াইল সদর",
+    "name_en": "Narail Sadar",
+    "qid": "Q3346708",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "gournadi",
+    "name_bn": "গৌরনদী",
+    "name_en": "Gournadi",
+    "qid": "Q3346713",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "hakimpur",
+    "name_bn": "হাকিমপুর",
+    "name_en": "Hakimpur",
+    "qid": "Q3346722",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "dumuria",
+    "name_bn": "ডুমুরিয়া",
+    "name_en": "Dumuria",
+    "qid": "Q3346736",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "mathbaria",
+    "name_bn": "মঠবাড়িয়া",
+    "name_en": "Mathbaria",
+    "qid": "Q3346745",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "banshkhali",
+    "name_bn": "বাঁশখালী",
+    "name_en": "Banshkhali",
+    "qid": "Q3346753",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "kalapara",
+    "name_bn": "কলাপাড়া",
+    "name_en": "Kalapara",
+    "qid": "Q3346759",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "bandarban-sadar",
+    "name_bn": "বান্দরবান সদর",
+    "name_en": "Bandarban Sadar",
+    "qid": "Q3349016",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "chaugachha",
+    "name_bn": "চৌগাছা",
+    "name_en": "Chaugachha",
+    "qid": "Q3349024",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "rony",
+    "name_bn": "সুন্দরগঞ্জ",
+    "name_en": "Rony",
+    "qid": "Q3349044",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "sharsha",
+    "name_bn": "শার্শা",
+    "name_en": "Sharsha",
+    "qid": "Q3349054",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "phulchhari",
+    "name_bn": "ফুলছড়ি",
+    "name_en": "Phulchhari",
+    "qid": "Q3349061",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "mahalchhari",
+    "name_bn": "মহালছড়ি",
+    "name_en": "Mahalchhari",
+    "qid": "Q3349069",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "khoksa",
+    "name_bn": "খোকসা",
+    "name_en": "Khoksa",
+    "qid": "Q3349079",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "chhagalnaiya",
+    "name_bn": "ছাগলনাইয়া",
+    "name_en": "Chhagalnaiya",
+    "qid": "Q3349088",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "manirampur",
+    "name_bn": "মণিরামপুর",
+    "name_en": "Manirampur",
+    "qid": "Q3349096",
+    "type": "upazila"
+  },
+  {
+    "district": "meherpur",
+    "id": "meherpur-sadar",
+    "name_bn": "মেহেরপুর সদর",
+    "name_en": "Meherpur Sadar",
+    "qid": "Q3349102",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "thanchi",
+    "name_bn": "থানচি",
+    "name_en": "Thanchi",
+    "qid": "Q3349108",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "golapganj",
+    "name_bn": "গোলাপগঞ্জ",
+    "name_en": "Golapganj",
+    "qid": "Q3349114",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "rowangchhari",
+    "name_bn": "রোয়াংছড়ি",
+    "name_en": "Rowangchhari",
+    "qid": "Q3349124",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "kalihati",
+    "name_bn": "কালিহাতী",
+    "name_en": "Kalihati",
+    "qid": "Q4210017",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "kalmakanda",
+    "name_bn": "কলমাকান্দা",
+    "name_en": "Kalmakanda",
+    "qid": "Q4210144",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "katiadi",
+    "name_bn": "কটিয়াদী",
+    "name_en": "Katiadi",
+    "qid": "Q4217375",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "kulaura",
+    "name_bn": "কুলাউড়া",
+    "name_en": "Kulaura",
+    "qid": "Q4246039",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "khaliajuri",
+    "name_bn": "খালিয়াজুড়ি",
+    "name_en": "Khaliajuri",
+    "qid": "Q4250489",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "lalpur",
+    "name_bn": "লালপুর",
+    "name_en": "Lalpur",
+    "qid": "Q4253431",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "lohajang",
+    "name_bn": "লৌহজং",
+    "name_en": "Lohajang",
+    "qid": "Q4267514",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "madan",
+    "name_bn": "মদন",
+    "name_en": "Madan",
+    "qid": "Q4274256",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "madhupur",
+    "name_bn": "মধুপুর",
+    "name_en": "Madhupur",
+    "qid": "Q4274372",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "manda",
+    "name_bn": "মান্দা",
+    "name_en": "Manda",
+    "qid": "Q4280268",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "mymensingh-sadar",
+    "name_bn": "ময়মনসিংহ সদর",
+    "name_en": "Mymensingh Sadar",
+    "qid": "Q4293913",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "monohardi",
+    "name_bn": "মনোহরদী",
+    "name_en": "Monohardi",
+    "qid": "Q4301880",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "mohanganj",
+    "name_bn": "মোহনগঞ্জ",
+    "name_en": "Mohanganj",
+    "qid": "Q4305037",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "mohanpur",
+    "name_bn": "মোহনপুর",
+    "name_en": "Mohanpur",
+    "qid": "Q4305039",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "munshiganj-sadar",
+    "name_bn": "মুন্সীগঞ্জ সদর",
+    "name_en": "Munshiganj Sadar",
+    "qid": "Q4307576",
+    "type": "upazila"
+  },
+  {
+    "district": "chapainawabganj",
+    "id": "chapai-nawabganj-sadar",
+    "name_bn": "চাঁপাইনবাবগঞ্জ সদর",
+    "name_en": "Chapai Nawabganj Sadar",
+    "qid": "Q4311291",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "nagarpur",
+    "name_bn": "নাগরপুর",
+    "name_en": "Nagarpur",
+    "qid": "Q4311499",
+    "type": "upazila"
+  },
+  {
+    "district": "sherpur",
+    "id": "nakla",
+    "name_bn": "নকলা",
+    "name_en": "Nakla",
+    "qid": "Q4312538",
+    "type": "upazila"
+  },
+  {
+    "district": "sherpur",
+    "id": "nalitabari",
+    "name_bn": "নালিতাবাড়ী",
+    "name_en": "Nalitabari",
+    "qid": "Q4312648",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "naogaon-sadar",
+    "name_bn": "নওগাঁ সদর",
+    "name_en": "Naogaon Sadar",
+    "qid": "Q4312929",
+    "type": "upazila"
+  },
+  {
+    "district": "narayanganj",
+    "id": "narayanganj-sadar",
+    "name_bn": "নারায়ণগঞ্জ সদর",
+    "name_en": "Narayanganj Sadar",
+    "qid": "Q4313079",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "narsingdi-sadar",
+    "name_bn": "নরসিংদী সদর",
+    "name_en": "Narsingdi Sadar",
+    "qid": "Q4313456",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "natore-sadar",
+    "name_bn": "নাটোর সদর",
+    "name_en": "Natore Sadar",
+    "qid": "Q4314189",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "paba",
+    "name_bn": "পবা",
+    "name_en": "Paba",
+    "qid": "Q4341186",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "pabna-sadar",
+    "name_bn": "পাবনা সদর",
+    "name_en": "Pabna Sadar",
+    "qid": "Q4341198",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "palash",
+    "name_bn": "পলাশ",
+    "name_en": "Palash",
+    "qid": "Q4342499",
+    "type": "upazila"
+  },
+  {
+    "district": "rajbari",
+    "id": "pangsha",
+    "name_bn": "পাংশা",
+    "name_en": "Pangsha",
+    "qid": "Q4343904",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "purbadhala",
+    "name_bn": "পূর্বধলা",
+    "name_en": "Purbadhala",
+    "qid": "Q4383841",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "puthia",
+    "name_bn": "পুঠিয়া",
+    "name_en": "Puthia",
+    "qid": "Q4384409",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "haripur",
+    "name_bn": "হরিপুর",
+    "name_en": "Haripur",
+    "qid": "Q5286638",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "domar",
+    "name_bn": "ডোমার",
+    "name_en": "Domar",
+    "qid": "Q5289921",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "satkhira-sadar",
+    "name_bn": "সাতক্ষীরা সদর",
+    "name_en": "Satkhira Sadar",
+    "qid": "Q5300138",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "dowarabazar",
+    "name_bn": "দোয়ারাবাজার",
+    "name_en": "Dowarabazar",
+    "qid": "Q5302652",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "gangachara",
+    "name_bn": "গংগাচড়া",
+    "name_en": "Gangachara",
+    "qid": "Q5521012",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "habiganj-sadar",
+    "name_bn": "হবিগঞ্জ সদর",
+    "name_en": "Habiganj Sadar",
+    "qid": "Q5636856",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "homna",
+    "name_bn": "হোমনা",
+    "name_en": "Homna",
+    "qid": "Q5890971",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "manikchhari",
+    "name_bn": "মানিকছড়ি",
+    "name_en": "Manikchhari",
+    "qid": "Q266188",
+    "type": "upazila"
+  },
+  {
+    "district": "chapainawabganj",
+    "id": "shibganj-upazila-nawabganj-district",
+    "name_bn": "শিবগঞ্জ",
+    "name_en": "Shibganj Upazila, Nawabganj District",
+    "qid": "Q281551",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "bhairab",
+    "name_bn": "ভৈরব",
+    "name_en": "Bhairab",
+    "qid": "Q854705",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "matlab-dakshin",
+    "name_bn": "মতলব দক্ষিণ",
+    "name_en": "Matlab Dakshin",
+    "qid": "Q983065",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "sreemangal",
+    "name_bn": "শ্রীমঙ্গল",
+    "name_en": "Sreemangal",
+    "qid": "Q1025629",
+    "type": "upazila"
+  },
+  {
+    "district": "dhaka",
+    "id": "savar",
+    "name_bn": "সাভার",
+    "name_en": "Savar",
+    "qid": "Q1027100",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "ghior",
+    "name_bn": "ঘিওর",
+    "name_en": "Ghior",
+    "qid": "Q1138618",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "anwara",
+    "name_bn": "আনোয়ারা",
+    "name_en": "Anwara",
+    "qid": "Q2365272",
+    "type": "upazila"
+  },
+  {
+    "district": "gopalganj",
+    "id": "tungipara",
+    "name_bn": "টুঙ্গিপাড়া",
+    "name_en": "Tungipara",
+    "qid": "Q2397239",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "bagerhat-sadar",
+    "name_bn": "বাগেরহাট সদর",
+    "name_en": "Bagerhat Sadar",
+    "qid": "Q2605671",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "shahjadpur-sirajganj",
+    "name_bn": "শাহজাদপুর",
+    "name_en": "Shahjadpur",
+    "qid": "Q2605676",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "manpura",
+    "name_bn": "মনপুরা",
+    "name_en": "Manpura",
+    "qid": "Q3346265",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "mirzaganj",
+    "name_bn": "মির্জাগঞ্জ",
+    "name_en": "Mirzaganj",
+    "qid": "Q3346272",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "dacope",
+    "name_bn": "দাকোপ",
+    "name_en": "Dacope",
+    "qid": "Q3346279",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "jashore-sadar",
+    "name_bn": "যশোর সদর",
+    "name_en": "Jashore Sadar",
+    "qid": "Q3346331",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "chandpur-sadar",
+    "name_bn": "চাঁদপুর সদর",
+    "name_en": "Chandpur Sadar",
+    "qid": "Q3346357",
+    "type": "upazila"
+  },
+  {
+    "district": "chuadanga",
+    "id": "alamdanga",
+    "name_bn": "আলমডাঙ্গা",
+    "name_en": "Alamdanga",
+    "qid": "Q3346376",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "nilphamari-sadar",
+    "name_bn": "নীলফামারী সদর",
+    "name_en": "Nilphamari Sadar",
+    "qid": "Q7037176",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "noakhali-sadar",
+    "name_bn": "নোয়াখালী সদর",
+    "name_en": "Noakhali Sadar",
+    "qid": "Q7045493",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "panchagarh-sadar",
+    "name_bn": "পঞ্চগড় সদর",
+    "name_en": "Panchagarh Sadar",
+    "qid": "Q7130246",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "pirgachha",
+    "name_bn": "পীরগাছা",
+    "name_en": "Pirgachha",
+    "qid": "Q7197965",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "pirganj-rangpur",
+    "name_bn": "পীরগঞ্জ উপজেলা, রংপুর",
+    "name_en": "Pirganj",
+    "qid": "Q7197966",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "ishwardi",
+    "name_bn": "ঈশ্বরদী",
+    "name_en": "Ishwardi",
+    "qid": "Q7215022",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "rupsa",
+    "name_bn": "রূপসা",
+    "name_en": "Rupsa",
+    "qid": "Q3346602",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "bakerganj",
+    "name_bn": "বাকেরগঞ্জ",
+    "name_en": "Bakerganj",
+    "qid": "Q3346608",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "boalkhali",
+    "name_bn": "বোয়ালখালী",
+    "name_en": "Boalkhali",
+    "qid": "Q3346618",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "banaripara",
+    "name_bn": "বানারীপাড়া",
+    "name_en": "Banaripara",
+    "qid": "Q3346626",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "patharghata",
+    "name_bn": "পাথরঘাটা",
+    "name_en": "Patharghata",
+    "qid": "Q3346638",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "nazirpur",
+    "name_bn": "নাজিরপুর",
+    "name_en": "Nazirpur",
+    "qid": "Q3346646",
+    "type": "upazila"
+  },
+  {
+    "district": "lalmonirhat",
+    "id": "hatibandha",
+    "name_bn": "হাতীবান্ধা",
+    "name_en": "Hatibandha",
+    "qid": "Q3346651",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "kawkhali-betbunia",
+    "name_bn": "কাউখালী উপজেলা, রাঙ্গামাটি",
+    "name_en": "Kawkhali (Betbunia)",
+    "qid": "Q6380021",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "name_en": "Kishoreganj",
+    "qid": "Q6416647",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "laksam",
+    "name_bn": "লাকসাম",
+    "name_en": "Laksam",
+    "qid": "Q6479771",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "lakshmipur-sadar",
+    "name_bn": "লক্ষ্মীপুর সদর",
+    "name_en": "Lakshmipur Sadar",
+    "qid": "Q6479958",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "langadu",
+    "name_bn": "লংগদু",
+    "name_en": "Langadu",
+    "qid": "Q6485661",
+    "type": "upazila"
+  },
+  {
+    "district": "narail",
+    "id": "lohagara-narail",
+    "name_bn": "লোহাগড়া",
+    "name_en": "Lohagara",
+    "qid": "Q6667942",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "teknaf",
+    "name_bn": "টেকনাফ",
+    "name_en": "Teknaf",
+    "qid": "Q3348523",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "kotchandpur",
+    "name_bn": "কোটচাঁদপুর",
+    "name_en": "Kotchandpur",
+    "qid": "Q3348532",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "kanaighat",
+    "name_bn": "কানাইঘাট",
+    "name_en": "Kanaighat",
+    "qid": "Q3348537",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "daulatkhan",
+    "name_bn": "দৌলতখান",
+    "name_en": "Daulatkhan",
+    "qid": "Q3348543",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "nageshwari",
+    "name_bn": "নাগেশ্বরী",
+    "name_en": "Nageshwari",
+    "qid": "Q3348551",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "kalaroa",
+    "name_bn": "কলারোয়া",
+    "name_en": "Kalaroa",
+    "qid": "Q3348558",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "shailkupa",
+    "name_bn": "শৈলকুপা",
+    "name_en": "Shailkupa",
+    "qid": "Q3348563",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "chakaria",
+    "name_bn": "চকরিয়া",
+    "name_en": "Chakaria",
+    "qid": "Q3348568",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "naikhongchhari",
+    "name_bn": "নাইক্ষ্যংছড়ি",
+    "name_en": "Naikhongchhari",
+    "qid": "Q3348575",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "bagherpara",
+    "name_bn": "বাঘারপাড়া",
+    "name_en": "Bagherpara",
+    "qid": "Q3348581",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "jhenaidah-sadar",
+    "name_bn": "ঝিনাইদহ সদর",
+    "name_en": "Jhenaidah Sadar",
+    "qid": "Q3348589",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "gaibandha-sadar",
+    "name_bn": "গাইবান্ধা সদর",
+    "name_en": "Gaibandha Sadar",
+    "qid": "Q3348596",
+    "type": "upazila"
+  },
+  {
+    "district": "meherpur",
+    "id": "gangni",
+    "name_bn": "গাংনী",
+    "name_en": "Gangni",
+    "qid": "Q3348599",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "lama",
+    "name_bn": "লামা",
+    "name_en": "Lama",
+    "qid": "Q3346656",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "fatikchhari",
+    "name_bn": "ফটিকছড়ি",
+    "name_en": "Fatikchhari",
+    "qid": "Q3346665",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "kawkhali",
+    "name_bn": "কাউখালী উপজেলা, পিরোজপুর",
+    "name_en": "Kawkhali",
+    "qid": "Q3346673",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "ruma",
+    "name_bn": "রুমা",
+    "name_en": "Ruma",
+    "qid": "Q3346682",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "sonagazi",
+    "name_bn": "সোনাগাজী",
+    "name_en": "Sonagazi",
+    "qid": "Q3346694",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "akhaura",
+    "name_bn": "আখাউড়া",
+    "name_en": "Akhaura",
+    "qid": "Q3346701",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "naniarchar",
+    "name_bn": "নানিয়ারচর",
+    "name_en": "Naniarchar",
+    "qid": "Q6750806",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "maulvibazar-sadar",
+    "name_bn": "মৌলভীবাজার সদর",
+    "name_en": "Maulvibazar Sadar",
+    "qid": "Q6792479",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "mithapukur",
+    "name_bn": "মিঠাপুকুর",
+    "name_en": "Mithapukur",
+    "qid": "Q6881592",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "nangalkot",
+    "name_bn": "নাঙ্গলকোট",
+    "name_en": "Nangalkot",
+    "qid": "Q6963473",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "nawabganj-dinajpur",
+    "name_bn": "নবাবগঞ্জ উপজেলা, দিনাজপুর",
+    "name_en": "Nawabganj",
+    "qid": "Q6982797",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "nesarabad",
+    "name_bn": "নেছারাবাদ",
+    "name_en": "Nesarabad",
+    "qid": "Q6997147",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "niamatpur",
+    "name_bn": "নিয়ামতপুর",
+    "name_en": "Niamatpur",
+    "qid": "Q7023989",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "jagannathpur",
+    "name_bn": "জগন্নাথপুর",
+    "name_en": "Jagannathpur",
+    "qid": "Q3346168",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "bamna",
+    "name_bn": "বামনা",
+    "name_en": "Bamna",
+    "qid": "Q3346189",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "burhanuddin",
+    "name_bn": "বোরহানউদ্দিন",
+    "name_en": "Burhanuddin",
+    "qid": "Q3346199",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "bhola-sadar",
+    "name_bn": "ভোলা সদর",
+    "name_en": "Bhola Sadar",
+    "qid": "Q3346209",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "batiaghata",
+    "name_bn": "বটিয়াঘাটা",
+    "name_en": "Batiaghata",
+    "qid": "Q3346217",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "khansama",
+    "name_bn": "খানসামা",
+    "name_en": "Khansama",
+    "qid": "Q3346225",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "terokhada",
+    "name_bn": "তেরখাদা",
+    "name_en": "Terokhada",
+    "qid": "Q3346245",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "jaintiapur",
+    "name_bn": "জৈন্তাপুর",
+    "name_en": "Jaintiapur",
+    "qid": "Q6124105",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "jaldhaka",
+    "name_bn": "জলঢাকা",
+    "name_en": "Jaldhaka",
+    "qid": "Q6126712",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "juraichhari",
+    "name_bn": "জুরাছড়ি",
+    "name_en": "Juraichhari",
+    "qid": "Q6314767",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "juri",
+    "name_bn": "জুড়ী",
+    "name_en": "Juri",
+    "qid": "Q6315117",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "kaliganj-jhenaidah",
+    "name_bn": "কালীগঞ্জ উপজেলা, ঝিনাইদহ",
+    "name_en": "Kaliganj",
+    "qid": "Q6352588",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "kamarkhanda",
+    "name_bn": "কামারখন্দ",
+    "name_en": "Kamarkhanda",
+    "qid": "Q6356058",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "kaunia",
+    "name_bn": "কাউনিয়া",
+    "name_en": "Kaunia",
+    "qid": "Q6378832",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "durgapur-rajshahi",
+    "name_bn": "দুর্গাপুর উপজেলা, রাজশাহী",
+    "name_en": "Durgapur",
+    "qid": "Q4170999",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "dhamoirhat",
+    "name_bn": "ধামইরহাট",
+    "name_en": "Dhamoirhat",
+    "qid": "Q4171478",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "dharamapasha",
+    "name_bn": "ধর্মপাশা",
+    "name_en": "Dharamapasha",
+    "qid": "Q4171485",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "dhobaura",
+    "name_bn": "ধোবাউড়া",
+    "name_en": "Dhobaura",
+    "qid": "Q4171493",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "ishwarganj",
+    "name_bn": "ঈশ্বরগঞ্জ",
+    "name_en": "Ishwarganj",
+    "qid": "Q4205545",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "kazipur",
+    "name_bn": "কাজিপুর",
+    "name_en": "Kazipur",
+    "qid": "Q4208371",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "gopalpur",
+    "name_bn": "গোপালপুর",
+    "name_en": "Gopalpur",
+    "qid": "Q4143340",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "gosairhat",
+    "name_bn": "গোসাইরহাট",
+    "name_en": "Gosairhat",
+    "qid": "Q4146357",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "gurudaspur",
+    "name_bn": "গুরুদাসপুর",
+    "name_en": "Gurudaspur",
+    "qid": "Q4152506",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "ghatail",
+    "name_bn": "ঘাটাইল",
+    "name_en": "Ghatail",
+    "qid": "Q4153174",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "damudya",
+    "name_bn": "ডামুড্যা",
+    "name_en": "Damudya",
+    "qid": "Q4154449",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "delduar",
+    "name_bn": "দেলদুয়ার",
+    "name_en": "Delduar",
+    "qid": "Q4157040",
+    "type": "upazila"
+  },
+  {
+    "district": "sherpur",
+    "id": "jhenaigati",
+    "name_bn": "ঝিনাইগাতী",
+    "name_en": "Jhenaigati",
+    "qid": "Q4160682",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "bancharampur",
+    "name_bn": "বাঞ্ছারামপুর",
+    "name_en": "Bancharampur",
+    "qid": "Q3348423",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "chilmari",
+    "name_bn": "চিলমারী",
+    "name_en": "Chilmari",
+    "qid": "Q3348451",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "chatkhil",
+    "name_bn": "চাটখিল",
+    "name_en": "Chatkhil",
+    "qid": "Q3348460",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "mirpur",
+    "name_bn": "মিরপুর",
+    "name_en": "Mirpur",
+    "qid": "Q3348470",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "pirojpur-sadar",
+    "name_bn": "পিরোজপুর সদর",
+    "name_en": "Pirojpur Sadar",
+    "qid": "Q3348479",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "kasba",
+    "name_bn": "কসবা",
+    "name_en": "Kasba",
+    "qid": "Q3348484",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "balaganj",
+    "name_bn": "বালাগঞ্জ",
+    "name_en": "Balaganj",
+    "qid": "Q3348495",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "ulipur",
+    "name_bn": "উলিপুর",
+    "name_en": "Ulipur",
+    "qid": "Q3348513",
+    "type": "upazila"
+  },
+  {
+    "district": "dhaka",
+    "id": "dohar",
+    "name_bn": "দোহার",
+    "name_en": "Dohar",
+    "qid": "Q2606634",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "shibganj",
+    "name_bn": "শিবগঞ্জ উপজেলা, বগুড়া",
+    "name_en": "Shibganj",
+    "qid": "Q2606645",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "adamdighi",
+    "name_bn": "আদমদীঘি",
+    "name_en": "Adamdighi",
+    "qid": "Q2608027",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "netrokona-sadar",
+    "name_bn": "নেত্রকোণা সদর",
+    "name_en": "Netrokona Sadar",
+    "qid": "Q2748751",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "char-fasson",
+    "name_bn": "চরফ্যাশন",
+    "name_en": "Char Fasson",
+    "qid": "Q2957730",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "kutubdia",
+    "name_bn": "কুতুবদিয়া",
+    "name_en": "Kutubdia",
+    "qid": "Q3181093",
+    "type": "upazila"
+  },
+  {
+    "district": "magura",
+    "id": "shalikha",
+    "name_bn": "শালিখা",
+    "name_en": "Shalikha",
+    "qid": "Q3348603",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "panchhari",
+    "name_bn": "পানছড়ি",
+    "name_en": "Panchhari",
+    "qid": "Q3348608",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "sarail",
+    "name_bn": "সরাইল",
+    "name_en": "Sarail",
+    "qid": "Q3348614",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "ukhia",
+    "name_bn": "উখিয়া",
+    "name_en": "Ukhia",
+    "qid": "Q3348622",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "lakshmichhari",
+    "name_bn": "লক্ষ্মীছড়ি",
+    "name_en": "Lakshmichhari",
+    "qid": "Q3348987",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "daulatpur-kushtia",
+    "name_bn": "দৌলতপুর উপজেলা, কুষ্টিয়া",
+    "name_en": "Daulatpur",
+    "qid": "Q3348993",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "kurigram-sadar",
+    "name_bn": "কুড়িগ্রাম সদর",
+    "name_en": "Kurigram Sadar",
+    "qid": "Q3349000",
+    "type": "upazila"
+  },
+  {
+    "district": "rajbari",
+    "id": "rajbari-sadar",
+    "name_bn": "রাজবাড়ী সদর",
+    "name_en": "Rajbari Sadar",
+    "qid": "Q7215036",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "raozan",
+    "name_bn": "রাউজান",
+    "name_en": "Raozan",
+    "qid": "Q7215298",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "rajnagar",
+    "name_bn": "রাজনগর",
+    "name_en": "Rajnagar",
+    "qid": "Q7215363",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "saidpur",
+    "name_bn": "সৈয়দপুর",
+    "name_en": "Saidpur",
+    "qid": "Q7215367",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "singra",
+    "name_bn": "সিংড়া",
+    "name_en": "Singra",
+    "qid": "Q7215385",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "rajasthali",
+    "name_bn": "রাজস্থলী",
+    "name_en": "Rajasthali",
+    "qid": "Q7285815",
+    "type": "upazila"
+  },
+  {
+    "district": "gopalganj",
+    "id": "muksudpur",
+    "name_bn": "মুকসুদপুর",
+    "name_en": "Muksudpur",
+    "qid": "Q3345221",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "jamalpur-sadar",
+    "name_bn": "জামালপুর সদর",
+    "name_en": "Jamalpur Sadar",
+    "qid": "Q3345230",
+    "type": "upazila"
+  },
+  {
+    "district": "gopalganj",
+    "id": "kashiani",
+    "name_bn": "কাশিয়ানী",
+    "name_en": "Kashiani",
+    "qid": "Q3345239",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "karimganj",
+    "name_bn": "করিমগঞ্জ",
+    "name_en": "Karimganj",
+    "qid": "Q3345250",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "kuliarchar",
+    "name_bn": "কুলিয়ারচর",
+    "name_en": "Kuliarchar",
+    "qid": "Q3345260",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "sarishabari",
+    "name_bn": "সরিষাবাড়ী",
+    "name_en": "Sarishabari",
+    "qid": "Q3345271",
+    "type": "upazila"
+  },
+  {
+    "district": "gazipur",
+    "id": "kaliakair",
+    "name_bn": "কালিয়াকৈর",
+    "name_en": "Kaliakair",
+    "qid": "Q3347172",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "fulbari",
+    "name_bn": "ফুলবাড়ী উপজেলা, দিনাজপুর",
+    "name_en": "Fulbari",
+    "qid": "Q3347210",
+    "type": "upazila"
+  },
+  {
+    "district": "madaripur",
+    "id": "madaripur-sadar",
+    "name_bn": "মাদারীপুর সদর",
+    "name_en": "Madaripur Sadar",
+    "qid": "Q3347222",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "shivalaya",
+    "name_bn": "শিবালয়",
+    "name_en": "Shivalaya",
+    "qid": "Q3347262",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "abhaynagar",
+    "name_bn": "অভয়নগর",
+    "name_en": "Abhaynagar",
+    "qid": "Q3347415",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "hathazari",
+    "name_bn": "হাটহাজারী",
+    "name_en": "Hathazari",
+    "qid": "Q3347430",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "rajarhat",
+    "name_bn": "রাজারহাট",
+    "name_en": "Rajarhat",
+    "qid": "Q3347458",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "shahrasti",
+    "name_bn": "শাহরাস্তি",
+    "name_en": "Shahrasti",
+    "qid": "Q3349131",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "bheramara",
+    "name_bn": "ভেড়ামারা",
+    "name_en": "Bheramara",
+    "qid": "Q3349136",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "saghata",
+    "name_bn": "সাঘাটা",
+    "name_en": "Saghata",
+    "qid": "Q3349141",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "jhikargacha",
+    "name_bn": "ঝিকরগাছা",
+    "name_en": "Jhikargacha",
+    "qid": "Q3349148",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "kumarkhali",
+    "name_bn": "কুমারখালী",
+    "name_en": "Kumarkhali",
+    "qid": "Q3349152",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "cox-s-bazar-sadar",
+    "name_bn": "কক্সবাজার সদর",
+    "name_en": "Cox's Bazar Sadar",
+    "qid": "Q3349158",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "char-rajibpur",
+    "name_bn": "চর রাজিবপুর",
+    "name_en": "Char Rajibpur",
+    "qid": "Q3349162",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "rampal",
+    "name_bn": "রামপাল",
+    "name_en": "Rampal",
+    "qid": "Q3347680",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "gobindaganj",
+    "name_bn": "গোবিন্দগঞ্জ",
+    "name_en": "Gobindaganj",
+    "qid": "Q3347691",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "tarail",
+    "name_bn": "তাড়াইল",
+    "name_en": "Tarail",
+    "qid": "Q3347718",
+    "type": "upazila"
+  },
+  {
+    "district": "narail",
+    "id": "kalia",
+    "name_bn": "কালিয়া",
+    "name_en": "Kalia",
+    "qid": "Q3347725",
+    "type": "upazila"
+  },
+  {
+    "district": "dhaka",
+    "id": "nawabganj-dhaka",
+    "name_bn": "নবাবগঞ্জ উপজেলা, ঢাকা",
+    "name_en": "Nawabganj",
+    "qid": "Q3347736",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "sonatala",
+    "name_bn": "সোনাতলা",
+    "name_en": "Sonatala",
+    "qid": "Q3347743",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "ramganj",
+    "name_bn": "রামগঞ্জ",
+    "name_en": "Ramganj",
+    "qid": "Q7289493",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "ramgati",
+    "name_bn": "রামগতি",
+    "name_en": "Ramgati",
+    "qid": "Q7289513",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "rangamati-sadar",
+    "name_bn": "রাঙ্গামাটি সদর",
+    "name_en": "Rangamati Sadar",
+    "qid": "Q7292613",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "rangpur-sadar",
+    "name_bn": "রংপুর সদর",
+    "name_en": "Rangpur Sadar",
+    "qid": "Q7292912",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "rangunia",
+    "name_bn": "রাঙ্গুনিয়া",
+    "name_en": "Rangunia",
+    "qid": "Q7292932",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "ranisankail",
+    "name_bn": "রাণীশংকৈল",
+    "name_en": "Ranisankail",
+    "qid": "Q7293075",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "satkania",
+    "name_bn": "সাতকানিয়া",
+    "name_en": "Satkania",
+    "qid": "Q7342161",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "lalmohan",
+    "name_bn": "লালমোহন",
+    "name_en": "Lalmohan",
+    "qid": "Q3346823",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "barguna-sadar",
+    "name_bn": "বরগুনা সদর",
+    "name_en": "Barguna Sadar",
+    "qid": "Q3346837",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "fenchuganj",
+    "name_bn": "ফেঞ্চুগঞ্জ",
+    "name_en": "Fenchuganj",
+    "qid": "Q3346846",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "beanibazar",
+    "name_bn": "বিয়ানীবাজার",
+    "name_en": "Beanibazar",
+    "qid": "Q3346855",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "saturia",
+    "name_bn": "সাটুরিয়া",
+    "name_en": "Saturia",
+    "qid": "Q3347088",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "shajahanpur",
+    "name_bn": "শাজাহানপুর",
+    "name_en": "Shajahanpur",
+    "qid": "Q3347099",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "muktagachha",
+    "name_bn": "মুক্তাগাছা",
+    "name_en": "Muktagachha",
+    "qid": "Q3347128",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "kaliganj-upazila-satkhira-district",
+    "name_bn": "কালীগঞ্জ উপজেলা, সাতক্ষীরা",
+    "name_en": "Kaliganj Upazila, Satkhira District",
+    "qid": "Q3351214",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "wazirpur",
+    "name_bn": "উজিরপুর",
+    "name_en": "Wazirpur",
+    "qid": "Q3351221",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "bauphal",
+    "name_bn": "বাউফল",
+    "name_en": "Bauphal",
+    "qid": "Q3352133",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "khagrachhari-sadar",
+    "name_bn": "খাগড়াছড়ি সদর",
+    "name_en": "Khagrachhari Sadar",
+    "qid": "Q3352156",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "hatiya",
+    "name_bn": "হাতিয়া",
+    "name_en": "Hatiya",
+    "qid": "Q3418052",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "hossainpur",
+    "name_bn": "হোসেনপুর",
+    "name_en": "Hossainpur",
+    "qid": "Q3423880",
+    "type": "upazila"
+  },
+  {
+    "district": "madaripur",
+    "id": "rajoir",
+    "name_bn": "রাজৈর",
+    "name_en": "Rajoir",
+    "qid": "Q3423888",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "morrelganj",
+    "name_bn": "মোড়েলগঞ্জ",
+    "name_en": "Morrelganj",
+    "qid": "Q3423897",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "phulpur",
+    "name_bn": "ফুলপুর",
+    "name_en": "Phulpur",
+    "qid": "Q4385002",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "raiganj",
+    "name_bn": "রায়গঞ্জ",
+    "name_en": "Raiganj",
+    "qid": "Q4388915",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "raipura",
+    "name_bn": "রায়পুরা",
+    "name_en": "Raipura",
+    "qid": "Q4389168",
+    "type": "upazila"
+  },
+  {
+    "district": "narayanganj",
+    "id": "rupganj",
+    "name_bn": "রূপগঞ্জ",
+    "name_en": "Rupganj",
+    "qid": "Q4400172",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "sakhipur",
+    "name_bn": "সখিপুর",
+    "name_en": "Sakhipur",
+    "qid": "Q4405561",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "santhia",
+    "name_bn": "সাঁথিয়া",
+    "name_en": "Santhia",
+    "qid": "Q4407943",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "sapahar",
+    "name_bn": "সাপাহার",
+    "name_en": "Sapahar",
+    "qid": "Q4408049",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "chandraganj",
+    "name_bn": "চন্দ্রগন্জ",
+    "name_en": "Chandraganj",
+    "qid": "Q139711024",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "fatikchhari-north",
+    "name_bn": "ফটিকছড়ি উত্তর",
+    "name_en": "Fatikchhari North",
+    "qid": "Q140605772",
+    "type": "upazila"
+  },
+  {
+    "district": "dhaka",
+    "id": "keraniganj",
+    "name_bn": "কেরানীগঞ্জ",
+    "name_en": "Keraniganj",
+    "qid": "Q3345695",
+    "type": "upazila"
+  },
+  {
+    "district": "joypurhat",
+    "id": "kalai",
+    "name_bn": "কালাই",
+    "name_en": "Kalai",
+    "qid": "Q3345706",
+    "type": "upazila"
+  },
+  {
+    "district": "narayanganj",
+    "id": "sonargaon",
+    "name_bn": "সোনারগাঁও",
+    "name_en": "Sonargaon",
+    "qid": "Q3345715",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "bogura-sadar",
+    "name_bn": "বগুড়া সদর",
+    "name_en": "Bogura Sadar",
+    "qid": "Q3345724",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "mohadevpur",
+    "name_bn": "মহাদেবপুর",
+    "name_en": "Mohadevpur",
+    "qid": "Q3345733",
+    "type": "upazila"
+  },
+  {
+    "district": "rajbari",
+    "id": "baliakandi",
+    "name_bn": "বালিয়াকান্দি",
+    "name_en": "Baliakandi",
+    "qid": "Q3211544",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "patnitala",
+    "name_bn": "পত্নীতলা",
+    "name_en": "Patnitala",
+    "qid": "Q3344922",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "chitalmari",
+    "name_bn": "চিতলমারী",
+    "name_en": "Chitalmari",
+    "qid": "Q3344934",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "madarganj",
+    "name_bn": "মাদারগঞ্জ",
+    "name_en": "Madarganj",
+    "qid": "Q3344942",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "barlekha",
+    "name_bn": "বড়লেখা",
+    "name_en": "Barlekha",
+    "qid": "Q3344950",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "bakshiganj",
+    "name_bn": "বকশীগঞ্জ",
+    "name_en": "Bakshiganj",
+    "qid": "Q3344961",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "haziganj",
+    "name_bn": "হাজীগঞ্জ",
+    "name_en": "Haziganj",
+    "qid": "Q3347752",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "mirzapur",
+    "name_bn": "মির্জাপুর",
+    "name_en": "Mirzapur",
+    "qid": "Q3347758",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "muradnagar",
+    "name_bn": "মুরাদনগর",
+    "name_en": "Muradnagar",
+    "qid": "Q3347783",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "nandigram",
+    "name_bn": "নন্দীগ্রাম",
+    "name_en": "Nandigram",
+    "qid": "Q3347789",
+    "type": "upazila"
+  },
+  {
+    "district": "gazipur",
+    "id": "kaliganj-gazipur",
+    "name_bn": "কালীগঞ্জ উপজেলা, গাজীপুর",
+    "name_en": "Kaliganj",
+    "qid": "Q3347798",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "islampur",
+    "name_bn": "ইসলামপুর",
+    "name_en": "Islampur",
+    "qid": "Q3347805",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "daulatpur-manikganj",
+    "name_bn": "দৌলতপুর উপজেলা, মানিকগঞ্জ",
+    "name_en": "Daulatpur",
+    "qid": "Q3347814",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "raninagar",
+    "name_bn": "রাণীনগর",
+    "name_en": "Raninagar",
+    "qid": "Q3347821",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "nagarkanda",
+    "name_bn": "নগরকান্দা",
+    "name_en": "Nagarkanda",
+    "qid": "Q3347829",
+    "type": "upazila"
+  },
+  {
+    "district": "jhalokati",
+    "id": "kathalia",
+    "name_bn": "কাঠালিয়া",
+    "name_en": "Kathalia",
+    "qid": "Q3347838",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "maheshpur",
+    "name_bn": "মহেশপুর",
+    "name_en": "Maheshpur",
+    "qid": "Q3347845",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "feni-sadar",
+    "name_bn": "ফেনী সদর",
+    "name_en": "Feni Sadar",
+    "qid": "Q3348338",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "sadullapur",
+    "name_bn": "সাদুল্লাপুর",
+    "name_en": "Sadullapur",
+    "qid": "Q3348344",
+    "type": "upazila"
+  },
+  {
+    "district": "kushtia",
+    "id": "kushtia-sadar",
+    "name_bn": "কুষ্টিয়া সদর",
+    "name_en": "Kushtia Sadar",
+    "qid": "Q3349595",
+    "type": "upazila"
+  },
+  {
+    "district": "jhenaidah",
+    "id": "harinakunda",
+    "name_bn": "হরিণাকুণ্ডু",
+    "name_en": "Harinakunda",
+    "qid": "Q3349605",
+    "type": "upazila"
+  },
+  {
+    "district": "jashore",
+    "id": "keshabpur",
+    "name_bn": "কেশবপুর",
+    "name_en": "Keshabpur",
+    "qid": "Q3349613",
+    "type": "upazila"
+  },
+  {
+    "district": "lalmonirhat",
+    "id": "patgram",
+    "name_bn": "পাটগ্রাম",
+    "name_en": "Patgram",
+    "qid": "Q3349619",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "maheshkhali",
+    "name_bn": "মহেশখালী",
+    "name_en": "Maheshkhali",
+    "qid": "Q3349629",
+    "type": "upazila"
+  },
+  {
+    "district": "lalmonirhat",
+    "id": "kaliganj-lalmonirhat",
+    "name_bn": "কালীগঞ্জ উপজেলা, লালমনিরহাট",
+    "name_en": "Kaliganj",
+    "qid": "Q3349638",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "ramgarh",
+    "name_bn": "রামগড়",
+    "name_en": "Ramgarh",
+    "qid": "Q3349654",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "haimchar",
+    "name_bn": "হাইমচর",
+    "name_en": "Haimchar",
+    "qid": "Q3423900",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "sadarpur",
+    "name_bn": "সদরপুর",
+    "name_en": "Sadarpur",
+    "qid": "Q3423934",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "parshuram",
+    "name_bn": "পরশুরাম",
+    "name_en": "Parshuram",
+    "qid": "Q3635824",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "q3826226",
+    "name_bn": "লাখাই",
+    "name_en": "হোসেনপুর",
+    "qid": "Q3826226",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "nabiganj",
+    "name_bn": "নবীগঞ্জ",
+    "name_en": "Nabiganj",
+    "qid": "Q3869779",
+    "type": "upazila"
+  },
+  {
+    "district": "narayanganj",
+    "id": "araihazar",
+    "name_bn": "আড়াইহাজার",
+    "name_en": "Araihazar",
+    "qid": "Q4068438",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "atwari-panchagarh",
+    "name_bn": "আটোয়ারি",
+    "name_en": "Atwari",
+    "qid": "Q4072040",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "atgharia",
+    "name_bn": "আটঘরিয়া",
+    "name_en": "Atgharia",
+    "qid": "Q4072051",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "bhangura",
+    "name_bn": "ভাঙ্গুড়া",
+    "name_en": "Bhangura",
+    "qid": "Q4100801",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "bhedarganj",
+    "name_bn": "ভেদরগঞ্জ",
+    "name_en": "Bhedarganj",
+    "qid": "Q4100812",
+    "type": "upazila"
+  },
+  {
+    "district": "chapainawabganj",
+    "id": "bholahat",
+    "name_bn": "ভোলাহাট",
+    "name_en": "Bholahat",
+    "qid": "Q4100822",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "bhuapur",
+    "name_bn": "ভূঞাপুর",
+    "name_en": "Bhuapur",
+    "qid": "Q4100824",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "dinajpur-sadar",
+    "name_bn": "দিনাজপুর সদর",
+    "name_en": "Dinajpur Sadar",
+    "qid": "Q4122002",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "gazaria",
+    "name_bn": "গজারিয়া",
+    "name_en": "Gazaria",
+    "qid": "Q4131643",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "gauripur",
+    "name_bn": "গৌরীপুর",
+    "name_en": "Gauripur",
+    "qid": "Q4134245",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "badarganj",
+    "name_bn": "বদরগঞ্জ",
+    "name_en": "Badarganj",
+    "qid": "Q4840618",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "bagaichhari",
+    "name_bn": "বাঘাইছড়ি",
+    "name_en": "Bagaichhari",
+    "qid": "Q4841414",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "bahubal",
+    "name_bn": "বাহুবল",
+    "name_en": "Bahubal",
+    "qid": "Q4842917",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "baliadangi",
+    "name_bn": "বালিয়াডাঙ্গী",
+    "name_en": "Baliadangi",
+    "qid": "Q4850862",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "baniachang",
+    "name_bn": "বানিয়াচং",
+    "name_en": "Baniachang",
+    "qid": "Q4855744",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "barkal",
+    "name_bn": "বরকল",
+    "name_en": "Barkal",
+    "qid": "Q4860893",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "barura",
+    "name_bn": "বরুড়া",
+    "name_en": "Barura",
+    "qid": "Q4865923",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "dighinala",
+    "name_bn": "দীঘিনালা",
+    "name_en": "Dighinala",
+    "qid": "Q3349662",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "phulbari",
+    "name_bn": "ফুলবাড়ী",
+    "name_en": "Phulbari",
+    "qid": "Q3349924",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "parbatipur",
+    "name_bn": "পার্বতীপুর",
+    "name_en": "Parbatipur",
+    "qid": "Q3350511",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "mongla",
+    "name_bn": "মোংলা",
+    "name_en": "Mongla",
+    "qid": "Q3351177",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "tala",
+    "name_bn": "তালা",
+    "name_en": "Tala",
+    "qid": "Q3351184",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "nabinagar",
+    "name_bn": "নবীনগর",
+    "name_en": "Nabinagar",
+    "qid": "Q3351205",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "atpara",
+    "name_bn": "আটপাড়া",
+    "name_en": "Atpara",
+    "qid": "Q4072242",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "bagatipara",
+    "name_bn": "বাগাতিপাড়া",
+    "name_en": "Bagatipara",
+    "qid": "Q4074709",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "bagha",
+    "name_bn": "বাঘা",
+    "name_en": "Bagha",
+    "qid": "Q4074890",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "badalgachhi",
+    "name_bn": "বদলগাছী",
+    "name_en": "Badalgachhi",
+    "qid": "Q4074907",
+    "type": "upazila"
+  },
+  {
+    "district": "narayanganj",
+    "id": "bandar",
+    "name_bn": "বন্দর",
+    "name_en": "Bandar",
+    "qid": "Q4077244",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "baraigram",
+    "name_bn": "বড়াইগ্রাম",
+    "name_en": "Baraigram",
+    "qid": "Q4077643",
+    "type": "upazila"
+  },
+  {
+    "district": "sherpur",
+    "id": "sreebardi",
+    "name_bn": "শ্রীবরদী",
+    "name_en": "Sreebardi",
+    "qid": "Q4526616",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "sreenagar",
+    "name_bn": "শ্রীনগর",
+    "name_en": "Sreenagar",
+    "qid": "Q4526622",
+    "type": "upazila"
+  },
+  {
+    "district": "gazipur",
+    "id": "sreepur-gazipur",
+    "name_bn": "শ্রীপুর",
+    "name_en": "Sreepur",
+    "qid": "Q4526629",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "ajmiriganj",
+    "name_bn": "আজমিরীগঞ্জ",
+    "name_en": "Ajmiriganj",
+    "qid": "Q4699915",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "dhanbari",
+    "name_bn": "ধনবাড়ী",
+    "name_en": "Dhanbari",
+    "qid": "Q4710790",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "amtali",
+    "name_bn": "আমতলী",
+    "name_en": "Amtali",
+    "qid": "Q4748884",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "atwari-panchagarh-q4818824",
+    "name_bn": "আটোয়ারী",
+    "name_en": "Atwari",
+    "qid": "Q4818824",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "charghat",
+    "name_bn": "চারঘাট",
+    "name_en": "Charghat",
+    "qid": "Q4507356",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "chatmohar",
+    "name_bn": "চাটমোহর",
+    "name_en": "Chatmohar",
+    "qid": "Q4507771",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "chunarughat",
+    "name_bn": "চুনারুঘাট",
+    "name_en": "Chunarughat",
+    "qid": "Q4518073",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "shariatpur-sadar",
+    "name_bn": "শরীয়তপুর সদর",
+    "name_en": "Shariatpur Sadar",
+    "qid": "Q4520508",
+    "type": "upazila"
+  },
+  {
+    "district": "sherpur",
+    "id": "sherpur-sadar",
+    "name_bn": "শেরপুর সদর",
+    "name_en": "Sherpur Sadar",
+    "qid": "Q4523194",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "shibpur",
+    "name_bn": "শিবপুর",
+    "name_en": "Shibpur",
+    "qid": "Q4523610",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "belaichhari",
+    "name_bn": "বিলাইছড়ি",
+    "name_en": "Belaichhari",
+    "qid": "Q4881865",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "bishwanath",
+    "name_bn": "বিশ্বনাথ",
+    "name_en": "Bishwanath",
+    "qid": "Q4918161",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "boda",
+    "name_bn": "বোদা",
+    "name_en": "Boda",
+    "qid": "Q4936371",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "brahmanbaria-sadar",
+    "name_bn": "ব্রাহ্মণবাড়িয়া সদর",
+    "name_en": "Brahmanbaria Sadar",
+    "qid": "Q4955557",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "brahmanpara",
+    "name_bn": "ব্রাহ্মণপাড়া",
+    "name_en": "Brahmanpara",
+    "qid": "Q4955569",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "burichong",
+    "name_bn": "বুড়িচং",
+    "name_en": "Burichong",
+    "qid": "Q4998815",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "kachua-bagerhat",
+    "name_bn": "কচুয়া উপজেলা, বাগেরহাট",
+    "name_en": "Kachua",
+    "qid": "Q3345743",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "fakirhat",
+    "name_bn": "ফকিরহাট",
+    "name_en": "Fakirhat",
+    "qid": "Q3345751",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "sherpur",
+    "name_bn": "শেরপুর",
+    "name_en": "Sherpur",
+    "qid": "Q3345755",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "durgapur-netrokona",
+    "name_bn": "দুর্গাপুর উপজেলা, নেত্রকোণা",
+    "name_en": "Durgapur",
+    "qid": "Q3345764",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "manikgonj-sadar",
+    "name_bn": "মানিকগঞ্জ সদর",
+    "name_en": "Manikgonj Sadar",
+    "qid": "Q3345771",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "madhukhali",
+    "name_bn": "মধুখালী",
+    "name_en": "Madhukhali",
+    "qid": "Q3345778",
+    "type": "upazila"
+  },
+  {
+    "district": "gopalganj",
+    "id": "gopalganj-sadar",
+    "name_bn": "গোপালগঞ্জ সদর",
+    "name_en": "Gopalganj Sadar",
+    "qid": "Q3345789",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "dhunat",
+    "name_bn": "ধুনট",
+    "name_en": "Dhunat",
+    "qid": "Q3345802",
+    "type": "upazila"
+  },
+  {
+    "district": "madaripur",
+    "id": "kalkini",
+    "name_bn": "কালকিনি",
+    "name_en": "Kalkini",
+    "qid": "Q3345811",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "gabtali",
+    "name_bn": "গাবতলী",
+    "name_en": "Gabtali",
+    "qid": "Q3345822",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "naria",
+    "name_bn": "নড়িয়া",
+    "name_en": "Naria",
+    "qid": "Q3345832",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "faridpur-sadar",
+    "name_bn": "ফরিদপুর সদর",
+    "name_en": "Faridpur Sadar",
+    "qid": "Q3345842",
+    "type": "upazila"
+  },
+  {
+    "district": "moulvibazar",
+    "id": "kamalganj",
+    "name_bn": "কমলগঞ্জ",
+    "name_en": "Kamalganj",
+    "qid": "Q3346021",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "kaharole",
+    "name_bn": "কাহারোল",
+    "name_en": "Kaharole",
+    "qid": "Q3346045",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "dashmina",
+    "name_bn": "দশমিনা",
+    "name_en": "Dashmina",
+    "qid": "Q3346050",
+    "type": "upazila"
+  },
+  {
+    "district": "rangamati",
+    "id": "kaptai",
+    "name_bn": "কাপ্তাই",
+    "name_en": "Kaptai",
+    "qid": "Q3346052",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "chandanaish",
+    "name_bn": "চন্দনাইশ",
+    "name_en": "Chandanaish",
+    "qid": "Q3346057",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "bhandaria",
+    "name_bn": "ভান্ডারিয়া",
+    "name_en": "Bhandaria",
+    "qid": "Q3346062",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "sitakunda",
+    "name_bn": "সীতাকুণ্ড",
+    "name_en": "Sitakunda",
+    "qid": "Q3346765",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "debhata",
+    "name_bn": "দেবহাটা",
+    "name_en": "Debhata",
+    "qid": "Q3346770",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "lohagara-chattogram",
+    "name_bn": "লোহাগাড়া",
+    "name_en": "Lohagara",
+    "qid": "Q3346777",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "phultala",
+    "name_bn": "ফুলতলা",
+    "name_en": "Phultala",
+    "qid": "Q3346791",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "hizla",
+    "name_bn": "হিজলা",
+    "name_en": "Hizla",
+    "qid": "Q3346800",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "galachipa",
+    "name_bn": "গলাচিপা",
+    "name_en": "Galachipa",
+    "qid": "Q3346818",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "matiranga",
+    "name_bn": "মাটিরাঙ্গা",
+    "name_en": "Matiranga",
+    "qid": "Q3348351",
+    "type": "upazila"
+  },
+  {
+    "district": "lalmonirhat",
+    "id": "lalmonirhat-sadar",
+    "name_bn": "লালমনিরহাট সদর",
+    "name_en": "Lalmonirhat Sadar",
+    "qid": "Q3348360",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "ramu",
+    "name_bn": "রামু",
+    "name_en": "Ramu",
+    "qid": "Q3348367",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "rowmari",
+    "name_bn": "রৌমারী",
+    "name_en": "Rowmari",
+    "qid": "Q3348378",
+    "type": "upazila"
+  },
+  {
+    "district": "kurigram",
+    "id": "bhurungamari",
+    "name_bn": "ভূরুঙ্গামারী",
+    "name_en": "Bhurungamari",
+    "qid": "Q3348389",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "nasirnagar",
+    "name_bn": "নাসিরনগর",
+    "name_en": "Nasirnagar",
+    "qid": "Q3348400",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "mirsharai",
+    "name_bn": "মীরসরাই",
+    "name_en": "Mirsharai",
+    "qid": "Q3348412",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "barhatta",
+    "name_bn": "বারহাট্টা",
+    "name_en": "Barhatta",
+    "qid": "Q4078769",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "basail",
+    "name_bn": "বাসাইল",
+    "name_en": "Basail",
+    "qid": "Q4078955",
+    "type": "upazila"
+  },
+  {
+    "district": "narsingdi",
+    "id": "belabo",
+    "name_bn": "বেলাবো",
+    "name_en": "Belabo",
+    "qid": "Q4081483",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "belkuchi",
+    "name_bn": "বেলকুচি",
+    "name_en": "Belkuchi",
+    "qid": "Q4082077",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "bera",
+    "name_bn": "বেড়া",
+    "name_en": "Bera",
+    "qid": "Q4083933",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "bhaluka",
+    "name_bn": "ভালুকা",
+    "name_en": "Bhaluka",
+    "qid": "Q4100798",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "chandina",
+    "name_bn": "চান্দিনা",
+    "name_en": "Chandina",
+    "qid": "Q5071095",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "chouddagram",
+    "name_bn": "চৌদ্দগ্রাম",
+    "name_en": "Chouddagram",
+    "qid": "Q5088055",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "chauhali",
+    "name_bn": "চৌহালী",
+    "name_en": "Chauhali",
+    "qid": "Q5088147",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "chhatak",
+    "name_bn": "ছাতক",
+    "name_en": "Chhatak",
+    "qid": "Q5094794",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "cumilla-adarsha-sadar",
+    "name_bn": "কুমিল্লা আদর্শ সদর",
+    "name_en": "Cumilla Adarsha Sadar",
+    "qid": "Q5151841",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "companiganj-noakhali",
+    "name_bn": "কোম্পানীগঞ্জ উপজেলা, নোয়াখালী",
+    "name_en": "Companiganj",
+    "qid": "Q5155470",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "patiya",
+    "name_bn": "পটিয়া",
+    "name_en": "Patiya",
+    "qid": "Q3346134",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "ghoraghat",
+    "name_bn": "ঘোড়াঘাট",
+    "name_en": "Ghoraghat",
+    "qid": "Q3346144",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "betagi",
+    "name_bn": "বেতাগী",
+    "name_en": "Betagi",
+    "qid": "Q3346158",
+    "type": "upazila"
+  },
+  {
+    "district": "chuadanga",
+    "id": "chuadanga-sadar",
+    "name_bn": "চুয়াডাঙ্গা সদর",
+    "name_en": "Chuadanga Sadar",
+    "qid": "Q3347479",
+    "type": "upazila"
+  },
+  {
+    "district": "magura",
+    "id": "magura-sadar",
+    "name_bn": "মাগুরা সদর",
+    "name_en": "Magura Sadar",
+    "qid": "Q3347485",
+    "type": "upazila"
+  },
+  {
+    "district": "jhalokati",
+    "id": "jhalokathi-sadar",
+    "name_bn": "ঝালকাঠি সদর",
+    "name_en": "Jhalokathi Sadar",
+    "qid": "Q3347490",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "chirirbandar",
+    "name_bn": "চিরিরবন্দর",
+    "name_en": "Chirirbandar",
+    "qid": "Q3347497",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "gowainghat",
+    "name_bn": "গোয়াইনঘাট",
+    "name_en": "Gowainghat",
+    "qid": "Q3347504",
+    "type": "upazila"
+  },
+  {
+    "district": "bandarban",
+    "id": "ali-kadam",
+    "name_bn": "আলীকদম",
+    "name_en": "Ali Kadam",
+    "qid": "Q3347518",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "faridganj",
+    "name_bn": "ফরিদগঞ্জ",
+    "name_en": "Faridganj",
+    "qid": "Q3347521",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "singair",
+    "name_bn": "সিঙ্গাইর",
+    "name_en": "Singair",
+    "qid": "Q3345281",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "mithamain",
+    "name_bn": "মিঠামইন",
+    "name_en": "Mithamain",
+    "qid": "Q3345291",
+    "type": "upazila"
+  },
+  {
+    "district": "gazipur",
+    "id": "kapasia",
+    "name_bn": "কাপাসিয়া",
+    "name_en": "Kapasia",
+    "qid": "Q3345300",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "melandaha",
+    "name_bn": "মেলান্দহ",
+    "name_en": "Melandaha",
+    "qid": "Q3345307",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "bhanga",
+    "name_bn": "ভাঙ্গা",
+    "name_en": "Bhanga",
+    "qid": "Q3345317",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "kahaloo",
+    "name_bn": "কাহালু",
+    "name_en": "Kahaloo",
+    "qid": "Q3345323",
+    "type": "upazila"
+  },
+  {
+    "district": "gazipur",
+    "id": "gazipur-sadar",
+    "name_bn": "গাজীপুর সদর",
+    "name_en": "Gazipur Sadar",
+    "qid": "Q3345331",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "sandwip",
+    "name_bn": "সন্দ্বীপ",
+    "name_en": "Sandwip",
+    "qid": "Q7417108",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "senbagh",
+    "name_bn": "সেনবাগ",
+    "name_en": "Senbagh",
+    "qid": "Q7450091",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "sonaimuri",
+    "name_bn": "সোনাইমুড়ি",
+    "name_en": "Sonaimuri",
+    "qid": "Q7560748",
+    "type": "upazila"
+  },
+  {
+    "district": "magura",
+    "id": "sreepur-magura",
+    "name_bn": "শ্রীপুর উপজেলা, মাগুরা",
+    "name_en": "Sreepur",
+    "qid": "Q7585734",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "sullah",
+    "name_bn": "শাল্লা",
+    "name_en": "Sullah",
+    "qid": "Q7636355",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "sunamganj-sadar",
+    "name_bn": "সুনামগঞ্জ সদর",
+    "name_en": "Sunamganj Sadar",
+    "qid": "Q7638781",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "sylhet-sadar",
+    "name_bn": "সিলেট সদর",
+    "name_en": "Sylhet Sadar",
+    "qid": "Q7660566",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "tahirpur",
+    "name_bn": "তাহিরপুর",
+    "name_en": "Tahirpur",
+    "qid": "Q7675540",
+    "type": "upazila"
+  },
+  {
+    "district": "rangpur",
+    "id": "taraganj",
+    "name_bn": "তারাগঞ্জ",
+    "name_en": "Taraganj",
+    "qid": "Q7685293",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "thakurgaon-sadar",
+    "name_bn": "ঠাকুরগাঁও সদর",
+    "name_en": "Thakurgaon Sadar",
+    "qid": "Q7709436",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "zakiganj",
+    "name_bn": "জকিগঞ্জ",
+    "name_en": "Zakiganj",
+    "qid": "Q8065098",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "begumganj",
+    "name_bn": "বেগমগঞ্জ",
+    "name_en": "Begumganj",
+    "qid": "Q10953143",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "bishwamvarpur",
+    "name_bn": "বিশ্বম্ভরপুর",
+    "name_en": "Bishwamvarpur",
+    "qid": "Q10954380",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "madhabpur",
+    "name_bn": "মাধবপুর",
+    "name_en": "Madhabpur",
+    "qid": "Q10960049",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "jamalganj",
+    "name_bn": "জামালগঞ্জ",
+    "name_en": "Jamalganj",
+    "qid": "Q10971583",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "kabirhat",
+    "name_bn": "কবিরহাট",
+    "name_en": "Kabirhat",
+    "qid": "Q13057397",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "pekua",
+    "name_bn": "পেকুয়া",
+    "name_en": "Pekua",
+    "qid": "Q13058605",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "fulgazi",
+    "name_bn": "ফুলগাজী",
+    "name_en": "Fulgazi",
+    "qid": "Q13058718",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "bijoynagar",
+    "name_bn": "বিজয়নগর",
+    "name_en": "Bijoynagar",
+    "qid": "Q13058966",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "meghna",
+    "name_bn": "মেঘনা",
+    "name_en": "Meghna",
+    "qid": "Q13059394",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "raipur",
+    "name_bn": "রায়পুর",
+    "name_en": "Raipur",
+    "qid": "Q13059607",
+    "type": "upazila"
+  },
+  {
+    "district": "khagrachhari",
+    "id": "guimara",
+    "name_bn": "গুইমারা",
+    "name_en": "Guimara",
+    "qid": "Q13150401",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "pirganj-thakurgaon",
+    "name_bn": "পীরগঞ্জ",
+    "name_en": "Pirganj",
+    "qid": "Q13419437",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "kachua-chandpur",
+    "name_bn": "কচুয়া উপজেলা, চাঁদপুর",
+    "name_en": "Kachua",
+    "qid": "Q13420029",
+    "type": "upazila"
+  },
+  {
+    "district": "chattogram",
+    "id": "karnaphuli",
+    "name_bn": "কর্ণফুলী",
+    "name_en": "Karnaphuli",
+    "qid": "Q13423629",
+    "type": "upazila"
+  },
+  {
+    "district": "shariatpur",
+    "id": "zajira",
+    "name_bn": "জাজিরা",
+    "name_en": "Zajira",
+    "qid": "Q15229190",
+    "type": "upazila"
+  },
+  {
+    "district": "brahmanbaria",
+    "id": "ashuganj",
+    "name_bn": "আশুগঞ্জ",
+    "name_en": "Ashuganj",
+    "qid": "Q15830553",
+    "type": "upazila"
+  },
+  {
+    "district": "noakhali",
+    "id": "suborno-char",
+    "name_bn": "সুবর্ণচর",
+    "name_en": "Suborno Char",
+    "qid": "Q16346883",
+    "type": "upazila"
+  },
+  {
+    "district": "chandpur",
+    "id": "matlab-uttar",
+    "name_bn": "মতলব উত্তর",
+    "name_en": "Matlab Uttar",
+    "qid": "Q16894758",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "rangabali",
+    "name_bn": "রাঙ্গাবালী",
+    "name_en": "Rangabali",
+    "qid": "Q16899141",
+    "type": "upazila"
+  },
+  {
+    "district": "natore",
+    "id": "naldanga",
+    "name_bn": "নলডাঙ্গা",
+    "name_en": "Naldanga",
+    "qid": "Q16909433",
+    "type": "upazila"
+  },
+  {
+    "district": "meherpur",
+    "id": "mujibnagar",
+    "name_bn": "মুজিবনগর",
+    "name_en": "Mujibnagar",
+    "qid": "Q16939878",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "dumki",
+    "name_bn": "দুমকি",
+    "name_en": "Dumki",
+    "qid": "Q16967435",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "osmani-nagar",
+    "name_bn": "ওসমানীনগর",
+    "name_en": "Osmani Nagar",
+    "qid": "Q18129033",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "dakshin-surma",
+    "name_bn": "দক্ষিণ সুরমা",
+    "name_en": "Dakshin Surma",
+    "qid": "Q18379786",
+    "type": "upazila"
+  },
+  {
+    "district": "rajbari",
+    "id": "kalukhali",
+    "name_bn": "কালুখালী",
+    "name_en": "Kalukhali",
+    "qid": "Q18987340",
+    "type": "upazila"
+  },
+  {
+    "district": "barguna",
+    "id": "taltali",
+    "name_bn": "তালতলী",
+    "name_en": "Taltali",
+    "qid": "Q18987550",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "shantiganj",
+    "name_bn": "শান্তিগঞ্জ",
+    "name_en": "Shantiganj",
+    "qid": "Q18987579",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "cumilla-sadar-dakshin",
+    "name_bn": "কুমিল্লা সদর দক্ষিণ",
+    "name_en": "Cumilla Sadar Dakshin",
+    "qid": "Q19457880",
+    "type": "upazila"
+  },
+  {
+    "district": "lakshmipur",
+    "id": "kamalnagar",
+    "name_bn": "কমলনগর",
+    "name_en": "Kamalnagar",
+    "qid": "Q19459368",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "ruhia",
+    "name_bn": "রুহিয়া",
+    "name_en": "Ruhia",
+    "qid": "Q139711007",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "bajitpur",
+    "name_bn": "বাজিতপুর",
+    "name_en": "Bajitpur",
+    "qid": "Q3345891",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "kishoreganj-sadar",
+    "name_bn": "কিশোরগঞ্জ সদর",
+    "name_en": "Kishoreganj Sadar",
+    "qid": "Q3345899",
+    "type": "upazila"
+  },
+  {
+    "district": "joypurhat",
+    "id": "panchbibi",
+    "name_bn": "পাঁচবিবি",
+    "name_en": "Panchbibi",
+    "qid": "Q3345907",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "birampur",
+    "name_bn": "বিরামপুর",
+    "name_en": "Birampur",
+    "qid": "Q3345928",
+    "type": "upazila"
+  },
+  {
+    "district": "bhola",
+    "id": "tazumuddin",
+    "name_bn": "তজুমদ্দিন",
+    "name_en": "Tazumuddin",
+    "qid": "Q3345937",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "agailjhara",
+    "name_bn": "আগৈলঝাড়া",
+    "name_en": "Agailjhara",
+    "qid": "Q3346000",
+    "type": "upazila"
+  },
+  {
+    "district": "lalmonirhat",
+    "id": "aditmari",
+    "name_bn": "আদিতমারী",
+    "name_en": "Aditmari",
+    "qid": "Q3346008",
+    "type": "upazila"
+  },
+  {
+    "district": "patuakhali",
+    "id": "patuakhali-sadar",
+    "name_bn": "পটুয়াখালী সদর",
+    "name_en": "Patuakhali Sadar",
+    "qid": "Q3346068",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "bochaganj",
+    "name_bn": "বোচাগঞ্জ",
+    "name_en": "Bochaganj",
+    "qid": "Q3346078",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "paikgachha",
+    "name_bn": "পাইকগাছা",
+    "name_en": "Paikgachha",
+    "qid": "Q3346084",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "koyra",
+    "name_bn": "কয়রা",
+    "name_en": "Koyra",
+    "qid": "Q3346095",
+    "type": "upazila"
+  },
+  {
+    "district": "madaripur",
+    "id": "shibchar",
+    "name_bn": "শিবচর",
+    "name_en": "Shibchar",
+    "qid": "Q3346102",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "babuganj",
+    "name_bn": "বাবুগঞ্জ",
+    "name_en": "Babuganj",
+    "qid": "Q3346112",
+    "type": "upazila"
+  },
+  {
+    "district": "khulna",
+    "id": "dighalia",
+    "name_bn": "দিঘলিয়া",
+    "name_en": "Dighalia",
+    "qid": "Q3346124",
+    "type": "upazila"
+  },
+  {
+    "district": "sylhet",
+    "id": "companiganj-sylhet",
+    "name_bn": "কোম্পানীগঞ্জ উপজেলা, সিলেট",
+    "name_en": "Companiganj",
+    "qid": "Q5155471",
+    "type": "upazila"
+  },
+  {
+    "district": "feni",
+    "id": "daganbhuiyan",
+    "name_bn": "দাগনভূঞা",
+    "name_en": "Daganbhuiyan",
+    "qid": "Q5208457",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "daudkandi",
+    "name_bn": "দাউদকান্দি",
+    "name_en": "Daudkandi",
+    "qid": "Q5227878",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "debidwar",
+    "name_bn": "দেবিদ্বার",
+    "name_en": "Debidwar",
+    "qid": "Q5248092",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "derai",
+    "name_bn": "দিরাই",
+    "name_en": "Derai",
+    "qid": "Q5261293",
+    "type": "upazila"
+  },
+  {
+    "district": "nilphamari",
+    "id": "dimla",
+    "name_bn": "ডিমলা",
+    "name_en": "Dimla",
+    "qid": "Q5277706",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "nikli",
+    "name_bn": "নিকলী",
+    "name_en": "Nikli",
+    "qid": "Q3345339",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "biral",
+    "name_bn": "বিরল",
+    "name_en": "Biral",
+    "qid": "Q3345353",
+    "type": "upazila"
+  },
+  {
+    "district": "manikganj",
+    "id": "harirampur",
+    "name_bn": "হরিরামপুর",
+    "name_en": "Harirampur",
+    "qid": "Q3345361",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "dupchanchia",
+    "name_bn": "দুপচাঁচিয়া",
+    "name_en": "Dupchanchia",
+    "qid": "Q3345368",
+    "type": "upazila"
+  },
+  {
+    "district": "dinajpur",
+    "id": "birganj",
+    "name_bn": "বীরগঞ্জ",
+    "name_en": "Birganj",
+    "qid": "Q3345378",
+    "type": "upazila"
+  },
+  {
+    "district": "joypurhat",
+    "id": "joypurhat-sadar",
+    "name_bn": "জয়পুরহাট সদর",
+    "name_en": "Joypurhat Sadar",
+    "qid": "Q3345644",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "gafargaon",
+    "name_bn": "গফরগাঁও",
+    "name_en": "Gafargaon",
+    "qid": "Q4134295",
+    "type": "upazila"
+  },
+  {
+    "district": "rajbari",
+    "id": "goalanda",
+    "name_bn": "গোয়ালন্দ",
+    "name_en": "Goalanda",
+    "qid": "Q4140832",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "godagari",
+    "name_bn": "গোদাগাড়ী",
+    "name_en": "Godagari",
+    "qid": "Q4141095",
+    "type": "upazila"
+  },
+  {
+    "district": "chapainawabganj",
+    "id": "gomastapur",
+    "name_bn": "গোমস্তাপুর",
+    "name_en": "Gomastapur",
+    "qid": "Q4142895",
+    "type": "upazila"
+  },
+  {
+    "district": "joypurhat",
+    "id": "akkelpur",
+    "name_bn": "আক্কেলপুর",
+    "name_en": "Akkelpur",
+    "qid": "Q3345171",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "itna",
+    "name_bn": "ইটনা",
+    "name_en": "Itna",
+    "qid": "Q3345179",
+    "type": "upazila"
+  },
+  {
+    "district": "joypurhat",
+    "id": "khetlal",
+    "name_bn": "ক্ষেতলাল",
+    "name_en": "Khetlal",
+    "qid": "Q3345189",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "nandail",
+    "name_bn": "নান্দাইল",
+    "name_en": "Nandail",
+    "qid": "Q3345198",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "porsha",
+    "name_bn": "পোরশা",
+    "name_en": "Porsha",
+    "qid": "Q3345211",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "sarankhola",
+    "name_bn": "শরণখোলা",
+    "name_en": "Sarankhola",
+    "qid": "Q3347529",
+    "type": "upazila"
+  },
+  {
+    "district": "chuadanga",
+    "id": "damurhuda",
+    "name_bn": "দামুড়হুদা",
+    "name_en": "Damurhuda",
+    "qid": "Q3347539",
+    "type": "upazila"
+  },
+  {
+    "district": "magura",
+    "id": "mohammadpur",
+    "name_bn": "মহম্মদপুর",
+    "name_en": "Mohammadpur",
+    "qid": "Q3347547",
+    "type": "upazila"
+  },
+  {
+    "district": "bagerhat",
+    "id": "mollahat",
+    "name_bn": "মোল্লাহাট",
+    "name_en": "Mollahat",
+    "qid": "Q3347551",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "muladi",
+    "name_bn": "মুলাদী",
+    "name_en": "Muladi",
+    "qid": "Q3347563",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "barisal-sadar",
+    "name_bn": "বরিশাল সদর",
+    "name_en": "Barisal Sadar",
+    "qid": "Q3347579",
+    "type": "upazila"
+  },
+  {
+    "district": "jhalokati",
+    "id": "nalchity",
+    "name_bn": "নলছিটি",
+    "name_en": "Nalchity",
+    "qid": "Q3347593",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "sariakandi",
+    "name_bn": "সারিয়াকান্দি",
+    "name_en": "Sariakandi",
+    "qid": "Q3345108",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "charbhadrasan",
+    "name_bn": "চরভদ্রাসন",
+    "name_en": "Charbhadrasan",
+    "qid": "Q3345117",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "pakundia",
+    "name_bn": "পাকুন্দিয়া",
+    "name_en": "Pakundia",
+    "qid": "Q3345133",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "alfadanga",
+    "name_bn": "আলফাডাঙ্গা",
+    "name_en": "Alfadanga",
+    "qid": "Q3345140",
+    "type": "upazila"
+  },
+  {
+    "district": "gopalganj",
+    "id": "kotalipara",
+    "name_bn": "কোটালীপাড়া",
+    "name_en": "Kotalipara",
+    "qid": "Q3345149",
+    "type": "upazila"
+  },
+  {
+    "district": "dhaka",
+    "id": "dhamrai",
+    "name_bn": "ধামরাই",
+    "name_en": "Dhamrai",
+    "qid": "Q3345155",
+    "type": "upazila"
+  },
+  {
+    "district": "chapainawabganj",
+    "id": "nachol",
+    "name_bn": "নাচোল",
+    "name_en": "Nachol",
+    "qid": "Q3345163",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "sirajdikhan",
+    "name_bn": "সিরাজদিখান",
+    "name_en": "Sirajdikhan",
+    "qid": "Q4416552",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "sirajganj-sadar",
+    "name_bn": "সিরাজগঞ্জ সদর",
+    "name_en": "Sirajganj Sadar",
+    "qid": "Q4420707",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "sujanagar",
+    "name_bn": "সুজানগর",
+    "name_en": "Sujanagar",
+    "qid": "Q4445416",
+    "type": "upazila"
+  },
+  {
+    "district": "tangail",
+    "id": "tangail-sadar",
+    "name_bn": "টাঙ্গাইল সদর",
+    "name_en": "Tangail Sadar",
+    "qid": "Q4451072",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "tanore",
+    "name_bn": "তানোর",
+    "name_en": "Tanore",
+    "qid": "Q4451283",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "tarash",
+    "name_bn": "তাড়াশ",
+    "name_en": "Tarash",
+    "qid": "Q4451915",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "tetulia",
+    "name_bn": "তেঁতুলিয়া",
+    "name_en": "Tetulia",
+    "qid": "Q4456718",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "tarakanda",
+    "name_bn": "তারাকান্দা",
+    "name_en": "Tarakanda",
+    "qid": "Q19739191",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "monohorgonj",
+    "name_bn": "মনোহরগঞ্জ",
+    "name_en": "Monohorgonj",
+    "qid": "Q19894113",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "titas",
+    "name_bn": "তিতাস",
+    "name_en": "Titas",
+    "qid": "Q19896628",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "shahjadpur-q21754848",
+    "name_bn": "শাহজাদপুর",
+    "name_en": "Shahjadpur",
+    "qid": "Q21754848",
+    "type": "upazila"
+  },
+  {
+    "district": "pirojpur",
+    "id": "zianagar",
+    "name_bn": "জিয়ানগর",
+    "name_en": "Zianagar",
+    "qid": "Q21757017",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "saltha",
+    "name_bn": "সালথা",
+    "name_en": "Saltha",
+    "qid": "Q21757105",
+    "type": "upazila"
+  },
+  {
+    "district": "cumilla",
+    "id": "sadar-dakshin",
+    "name_bn": "সদর দক্ষিণ",
+    "name_en": "Sadar Dakshin",
+    "qid": "Q29025955",
+    "type": "upazila"
+  },
+  {
+    "district": "habiganj",
+    "id": "sayestaganj",
+    "name_bn": "শায়েস্তাগঞ্জ",
+    "name_en": "Sayestaganj",
+    "qid": "Q43371504",
+    "type": "upazila"
+  },
+  {
+    "district": "coxsbazar",
+    "id": "eidgaon",
+    "name_bn": "ঈদগাঁও",
+    "name_en": "Eidgaon",
+    "qid": "Q107649155",
+    "type": "upazila"
+  },
+  {
+    "district": "madaripur",
+    "id": "dasar",
+    "name_bn": "ডাসার",
+    "name_en": "Dasar",
+    "qid": "Q107652745",
+    "type": "upazila"
+  },
+  {
+    "district": "sunamganj",
+    "id": "modhyanagar",
+    "name_bn": "মধ্যনগর",
+    "name_en": "Modhyanagar",
+    "qid": "Q107653482",
+    "type": "upazila"
+  },
+  {
+    "district": "bogura",
+    "id": "mokamtola",
+    "name_bn": "মোকামতলা",
+    "name_en": "Mokamtola",
+    "qid": "Q139493006",
+    "type": "upazila"
+  },
+  {
+    "district": "thakurgaon",
+    "id": "bhulli",
+    "name_bn": "ভূল্লী",
+    "name_en": "Bhulli",
+    "qid": "Q139705347",
+    "type": "upazila"
+  },
+  {
+    "district": "munshiganj",
+    "id": "tongibari",
+    "name_bn": "টংগিবাড়ী",
+    "name_en": "Tongibari",
+    "qid": "Q4460478",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "trishal",
+    "name_bn": "ত্রিশাল",
+    "name_en": "Trishal",
+    "qid": "Q4463323",
+    "type": "upazila"
+  },
+  {
+    "district": "sirajganj",
+    "id": "ullahpara",
+    "name_bn": "উল্লাপাড়া",
+    "name_en": "Ullahpara",
+    "qid": "Q4474784",
+    "type": "upazila"
+  },
+  {
+    "district": "pabna",
+    "id": "faridpur",
+    "name_bn": "ফরিদপুর",
+    "name_en": "Faridpur",
+    "qid": "Q4481240",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "fulbaria",
+    "name_bn": "ফুলবাড়ীয়া",
+    "name_en": "Fulbaria",
+    "qid": "Q4493336",
+    "type": "upazila"
+  },
+  {
+    "district": "mymensingh",
+    "id": "haluaghat",
+    "name_bn": "হালুয়াঘাট",
+    "name_en": "Haluaghat",
+    "qid": "Q4495149",
+    "type": "upazila"
+  },
+  {
+    "district": "kishoreganj",
+    "id": "austagram",
+    "name_bn": "অষ্টগ্রাম",
+    "name_en": "Austagram",
+    "qid": "Q3345651",
+    "type": "upazila"
+  },
+  {
+    "district": "faridpur",
+    "id": "boalmari",
+    "name_bn": "বোয়ালমারী",
+    "name_en": "Boalmari",
+    "qid": "Q3345658",
+    "type": "upazila"
+  },
+  {
+    "district": "jamalpur",
+    "id": "dewanganj",
+    "name_bn": "দেওয়ানগঞ্জ",
+    "name_en": "Dewanganj",
+    "qid": "Q3345663",
+    "type": "upazila"
+  },
+  {
+    "district": "naogaon",
+    "id": "atrai",
+    "name_bn": "আত্রাই",
+    "name_en": "Atrai",
+    "qid": "Q3345672",
+    "type": "upazila"
+  },
+  {
+    "district": "netrokona",
+    "id": "kendua",
+    "name_bn": "কেন্দুয়া",
+    "name_en": "Kendua",
+    "qid": "Q3345680",
+    "type": "upazila"
+  },
+  {
+    "district": "rajshahi",
+    "id": "bagmara-rajshahi",
+    "name_bn": "বাগমারা",
+    "name_en": "Bagmara",
+    "qid": "Q3345687",
+    "type": "upazila"
+  },
+  {
+    "district": null,
+    "id": "bagmara-q3345687",
+    "name_bn": "বাগমারা",
+    "name_en": "Bagmara",
+    "qid": "Q3345687",
+    "type": "upazila"
+  },
+  {
+    "district": "chuadanga",
+    "id": "jibannagar",
+    "name_bn": "জীবননগর",
+    "name_en": "Jibannagar",
+    "qid": "Q3347597",
+    "type": "upazila"
+  },
+  {
+    "district": "barishal",
+    "id": "mehendiganj",
+    "name_bn": "মেহেন্দিগঞ্জ",
+    "name_en": "Mehendiganj",
+    "qid": "Q3347614",
+    "type": "upazila"
+  },
+  {
+    "district": "jhalokati",
+    "id": "rajapur",
+    "name_bn": "রাজাপুর",
+    "name_en": "Rajapur",
+    "qid": "Q3347620",
+    "type": "upazila"
+  },
+  {
+    "district": "gaibandha",
+    "id": "palashbari",
+    "name_bn": "পলাশবাড়ী",
+    "name_en": "Palashbari",
+    "qid": "Q3347629",
+    "type": "upazila"
+  },
+  {
+    "district": "panchagarh",
+    "id": "debiganj",
+    "name_bn": "দেবীগঞ্জ",
+    "name_en": "Debiganj",
+    "qid": "Q3347654",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "assasuni",
+    "name_bn": "আশাশুনি",
+    "name_en": "Assasuni",
+    "qid": "Q3347663",
+    "type": "upazila"
+  },
+  {
+    "district": "satkhira",
+    "id": "shyamnagar",
+    "name_bn": "শ্যামনগর",
+    "name_en": "Shyamnagar",
+    "qid": "Q3347673",
+    "type": "upazila"
+  }
+]

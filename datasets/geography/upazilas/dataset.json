@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 503,
+      "sha256": "df1dd1a5c0c846a3bc067c984027d603b60a088dad7c275af874b10ab86d04a2"
+    }
+  ],
+  "id": "bd.geography.upazilas",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের উপজেলা ও পৌরসভাসমূহ",
+    "en": "Bangladesh upazilas and municipalities"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:33:09.881782Z",
+    "sources": [
+      {
+        "id": "wikidata",
+        "name": "Wikidata upazila items (Q620471), Bangladesh",
+        "retrieved_at": "2026-12-09T15:33:09.881782Z",
+        "url": "https://www.wikidata.org/wiki/Q620471"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}

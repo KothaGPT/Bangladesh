@@ -44,6 +44,11 @@ sources:
     url: https://www.iso.org/iso-3166-country-codes.html
     license:
       status: pending_review
+  - id: wikidata
+    name: Wikidata
+    url: https://www.wikidata.org/
+    license:
+      status: pending_review
   - id: geonames
     name: GeoNames geographical database
     url: https://www.geonames.org/
