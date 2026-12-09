@@ -28,7 +28,8 @@ two primary packages.
 | Shared schemas | Implemented | Versioned JSON Schema resources and validation helpers |
 | Dataset metadata and provenance | Implemented | Source registry, SPDX/license state and verified-data release gates |
 | Ingestion and catalog pipeline | Implemented | Bounded parsers, local import, checksums, validation, deterministic runtime manifest |
-| CLI | Implemented | Info, data list/show/import/validate, catalog build, search, export and API serve |
+| CLI | Implemented | Info, data list/show/import/validate, catalog build, search, export, API serve and cookbook recipe lifecycle commands |
+| Cookbook / dataset generation | Implemented | Recipe schema, discovery, staged notebook/pipeline execution, quality profiles, run manifests and gated promotion; six pilot recipes cover every published dataset |
 | REST API | Implemented | Health, country, datasets, domain resources, geography and search routes |
 | Search | Implemented | Bengali-aware Unicode tokenization and deterministic matching |
 | Automated tests | Implemented | Package and repository behavior covered by tests |
@@ -49,7 +50,7 @@ two primary packages.
 - [x] Define Bengali `bn-BD` and English `en-BD` locale behavior.
 - [x] Include typed package markers and typed domain models.
 - [x] Generate and review a committed `uv.lock` on a network-enabled maintainer machine.
-- [ ] Run distribution builds on the supported Python/platform matrix.
+- [x] Run distribution builds on the supported Python/platform matrix.
 
 ## Phase B — `bangladesh-data`
 
@@ -84,9 +85,10 @@ two primary packages.
 - [x] Validate dataset metadata, record schema, counts, duplicate record IDs, file paths and checksums.
 - [x] Require registered source IDs, review timestamp, record schema and approved redistribution status for `verified` datasets.
 - [x] Emit reproducible catalog and runtime manifest files.
+- [x] Provide a recipe-driven cookbook (`cookbooks/`, `bangladesh-cookbook`, `bangladesh cookbook`) that stages generated datasets with checksums, provenance and quality reports before explicit promotion.
 - [ ] Define per-domain source-of-truth and update frequency with maintainers.
 - [ ] Complete legal/license review for each imported dataset.
-- [ ] Add domain-specific hierarchy and geographic integrity rules alongside each real dataset.
+- [ ] Add domain-specific hierarchy and geographic integrity rules alongside each real dataset (administrative geography profile implemented for divisions/districts/upazilas/unions; extend as new domains land).
 
 ## Phase E — API, CLI and web platform
 
