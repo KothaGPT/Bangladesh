@@ -14,3 +14,37 @@ recipes:
     path: environment/rivers
   - id: bd.country.profile
     path: country/profile
+  - id: bd.government.ministries
+    path: government/ministries
+  - id: bd.education.universities
+    path: education/universities
+  - id: bd.healthcare.hospitals
+    path: healthcare/hospitals
+  - id: bd.finance.banks
+    path: finance/banks
+  - id: bd.transport.airports
+    path: transport/airports
+  - id: bd.tourism.attractions
+    path: tourism/attractions
+  - id: bd.energy.power-plants
+    path: energy/power-plants
+  - id: bd.culture.heritage-sites
+    path: culture/heritage-sites
+  - id: bd.historical.archaeological-sites
+    path: historical/archaeological-sites
+  - id: bd.economy.businesses
+    path: economy/businesses
+  - id: bd.agriculture.research-institutes
+    path: agriculture/research-institutes
+  - id: bd.address.embassies
+    path: address/embassies
+  - id: bd.weather.tropical-cyclones
+    path: weather/tropical-cyclones
+  - id: bd.postal.postal-codes
+    path: postal/postal-codes
+  - id: bd.census.district-population-history
+    path: census/district-population-history
+  - id: bd.demographics.admin-populations
+    path: demographics/admin-populations
+  - id: bd.utilities.bridges
+    path: utilities/bridges

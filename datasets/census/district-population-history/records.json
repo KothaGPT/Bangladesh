@@ -1,0 +1,872 @@
+[
+  {
+    "district": "noakhali-district",
+    "id": "noakhali-district-2022",
+    "name_bn": "নোয়াখালী জেলা",
+    "name_en": "Noakhali District",
+    "population": 3625442,
+    "qid": "Q68585",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "shariatpur-district",
+    "id": "shariatpur-district-2022",
+    "name_bn": "শরীয়তপুর জেলা",
+    "name_en": "Shariatpur District",
+    "population": 1294562,
+    "qid": "Q253007",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "chapai-nawabganj",
+    "id": "chapai-nawabganj-2022",
+    "name_bn": "চাঁপাইনবাবগঞ্জ জেলা",
+    "name_en": "Chapai Nawabganj",
+    "population": 1835528,
+    "qid": "Q46043",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "barguna-district",
+    "id": "barguna-district-2022",
+    "name_bn": "বরগুনা জেলা",
+    "name_en": "Barguna District",
+    "population": 1010531,
+    "qid": "Q808172",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "barguna-district",
+    "id": "barguna-district-2011",
+    "name_bn": "বরগুনা জেলা",
+    "name_en": "Barguna District",
+    "population": 892781,
+    "qid": "Q808172",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "barguna-district",
+    "id": "barguna-district-2001",
+    "name_bn": "বরগুনা জেলা",
+    "name_en": "Barguna District",
+    "population": 848554,
+    "qid": "Q808172",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "bhola-district",
+    "id": "bhola-district-2001",
+    "name_bn": "ভোলা জেলা",
+    "name_en": "Bhola District",
+    "population": 1703117,
+    "qid": "Q855042",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "bhola-district",
+    "id": "bhola-district-2011",
+    "name_bn": "ভোলা জেলা",
+    "name_en": "Bhola District",
+    "population": 1776795,
+    "qid": "Q855042",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "bhola-district",
+    "id": "bhola-district-2022",
+    "name_bn": "ভোলা জেলা",
+    "name_en": "Bhola District",
+    "population": 1932518,
+    "qid": "Q855042",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "patuakhali-district",
+    "id": "patuakhali-district-2022",
+    "name_bn": "পটুয়াখালী জেলা",
+    "name_en": "Patuakhali District",
+    "population": 1727254,
+    "qid": "Q1429761",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "patuakhali-district",
+    "id": "patuakhali-district-2001",
+    "name_bn": "পটুয়াখালী জেলা",
+    "name_en": "Patuakhali District",
+    "population": 1460781,
+    "qid": "Q1429761",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "patuakhali-district",
+    "id": "patuakhali-district-2011",
+    "name_bn": "পটুয়াখালী জেলা",
+    "name_en": "Patuakhali District",
+    "population": 1535854,
+    "qid": "Q1429761",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "mymensingh-district",
+    "id": "mymensingh-district-2022",
+    "name_bn": "ময়মনসিংহ জেলা",
+    "name_en": "Mymensingh District",
+    "population": 5899005,
+    "qid": "Q1429976",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "habiganj-district",
+    "id": "habiganj-district-2011",
+    "name_bn": "হবিগঞ্জ জেলা",
+    "name_en": "Habiganj District",
+    "population": 2089001,
+    "qid": "Q1438974",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "habiganj-district",
+    "id": "habiganj-district-2022",
+    "name_bn": "হবিগঞ্জ জেলা",
+    "name_en": "Habiganj District",
+    "population": 2358886,
+    "qid": "Q1438974",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "feni-district",
+    "id": "feni-district-2022",
+    "name_bn": "ফেনী জেলা",
+    "name_en": "Feni District",
+    "population": 1648896,
+    "qid": "Q1404741",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "khagrachari-district",
+    "id": "khagrachari-district-2022",
+    "name_bn": "খাগড়াছড়ি জেলা",
+    "name_en": "Khagrachari District",
+    "population": 714119,
+    "qid": "Q1429685",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "chandpur-district",
+    "id": "chandpur-district-2022",
+    "name_bn": "চাঁদপুর জেলা",
+    "name_en": "Chandpur District",
+    "population": 2635748,
+    "qid": "Q1429697",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "moulvibazar-district",
+    "id": "moulvibazar-district-2011",
+    "name_bn": "মৌলভীবাজার জেলা",
+    "name_en": "Moulvibazar District",
+    "population": 1919062,
+    "qid": "Q281435",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "moulvibazar-district",
+    "id": "moulvibazar-district-2022",
+    "name_bn": "মৌলভীবাজার জেলা",
+    "name_en": "Moulvibazar District",
+    "population": 2123447,
+    "qid": "Q281435",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "pirojpur-district",
+    "id": "pirojpur-district-2001",
+    "name_bn": "পিরোজপুর জেলা",
+    "name_en": "Pirojpur District",
+    "population": 1111068,
+    "qid": "Q609190",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "pirojpur-district",
+    "id": "pirojpur-district-2011",
+    "name_bn": "পিরোজপুর জেলা",
+    "name_en": "Pirojpur District",
+    "population": 1113257,
+    "qid": "Q609190",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "pirojpur-district",
+    "id": "pirojpur-district-2022",
+    "name_bn": "পিরোজপুর জেলা",
+    "name_en": "Pirojpur District",
+    "population": 1198195,
+    "qid": "Q609190",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "bandarban-district",
+    "id": "bandarban-district-2022",
+    "name_bn": "বান্দরবান জেলা",
+    "name_en": "Bandarban District",
+    "population": 481106,
+    "qid": "Q806273",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "kushtia-district",
+    "id": "kushtia-district-2022",
+    "name_bn": "কুষ্টিয়া জেলা",
+    "name_en": "Kushtia District",
+    "population": 2149692,
+    "qid": "Q956895",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "chattogram-district",
+    "id": "chattogram-district-2022",
+    "name_bn": "চট্টগ্রাম জেলা",
+    "name_en": "Chattogram District",
+    "population": 9169465,
+    "qid": "Q1074991",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "jashore-district",
+    "id": "jashore-district-2022",
+    "name_bn": "যশোর জেলা",
+    "name_en": "Jashore District",
+    "population": 3076144,
+    "qid": "Q1862981",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "dinajpur-district",
+    "id": "dinajpur-district-2022",
+    "name_bn": "দিনাজপুর জেলা",
+    "name_en": "Dinajpur District",
+    "population": 3315236,
+    "qid": "Q1985120",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "munshiganj-district",
+    "id": "munshiganj-district-2022",
+    "name_bn": "মুন্সীগঞ্জ জেলা",
+    "name_en": "Munshiganj District",
+    "population": 1625416,
+    "qid": "Q1990519",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "manikganj-district",
+    "id": "manikganj-district-2022",
+    "name_bn": "মানিকগঞ্জ জেলা",
+    "name_en": "Manikganj District",
+    "population": 1558025,
+    "qid": "Q2024719",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "bogura-district",
+    "id": "bogura-district-2022",
+    "name_bn": "বগুড়া জেলা",
+    "name_en": "Bogura District",
+    "population": 3734297,
+    "qid": "Q2039066",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "faridpur-district",
+    "id": "faridpur-district-2022",
+    "name_bn": "ফরিদপুর জেলা",
+    "name_en": "Faridpur District",
+    "population": 2162879,
+    "qid": "Q2093552",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "gazipur-district",
+    "id": "gazipur-district-2022",
+    "name_bn": "গাজীপুর জেলা",
+    "name_en": "Gazipur District",
+    "population": 5263450,
+    "qid": "Q2094101",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "naogaon-district",
+    "id": "naogaon-district-2022",
+    "name_bn": "নওগাঁ জেলা",
+    "name_en": "Naogaon District",
+    "population": 2784599,
+    "qid": "Q2094277",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "brahmanbaria-district",
+    "id": "brahmanbaria-district-2022",
+    "name_bn": "ব্রাহ্মণবাড়িয়া জেলা",
+    "name_en": "Brahmanbaria District",
+    "population": 3306563,
+    "qid": "Q897330",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "madaripur-district",
+    "id": "madaripur-district-2022",
+    "name_bn": "মাদারীপুর জেলা",
+    "name_en": "Madaripur District",
+    "population": 1293027,
+    "qid": "Q928836",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "tangail-district",
+    "id": "tangail-district-2022",
+    "name_bn": "টাঙ্গাইল জেলা",
+    "name_en": "Tangail District",
+    "population": 4037608,
+    "qid": "Q952184",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "chuadanga-district",
+    "id": "chuadanga-district-2022",
+    "name_bn": "চুয়াডাঙ্গা জেলা",
+    "name_en": "Chuadanga District",
+    "population": 1234054,
+    "qid": "Q2094570",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "rangamati-district",
+    "id": "rangamati-district-2022",
+    "name_bn": "রাঙ্গামাটি জেলা",
+    "name_en": "Rangamati District",
+    "population": 647586,
+    "qid": "Q2121686",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "nilphamari-district",
+    "id": "nilphamari-district-2001",
+    "name_bn": "নীলফামারী জেলা",
+    "name_en": "Nilphamari District",
+    "population": 1571690,
+    "qid": "Q2188627",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "nilphamari-district",
+    "id": "nilphamari-district-2022",
+    "name_bn": "নীলফামারী জেলা",
+    "name_en": "Nilphamari District",
+    "population": 2092568,
+    "qid": "Q2188627",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "nilphamari-district",
+    "id": "nilphamari-district-2011",
+    "name_bn": "নীলফামারী জেলা",
+    "name_en": "Nilphamari District",
+    "population": 1834231,
+    "qid": "Q2188627",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "meherpur-district",
+    "id": "meherpur-district-2022",
+    "name_bn": "মেহেরপুর জেলা",
+    "name_en": "Meherpur District",
+    "population": 705356,
+    "qid": "Q1474206",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "cumilla-district",
+    "id": "cumilla-district-2022",
+    "name_bn": "কুমিল্লা জেলা",
+    "name_en": "Cumilla District",
+    "population": 6212216,
+    "qid": "Q1480778",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "rangpur-district",
+    "id": "rangpur-district-2022",
+    "name_bn": "রংপুর জেলা",
+    "name_en": "Rangpur District",
+    "population": 3169614,
+    "qid": "Q2344570",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "gaibandha-district",
+    "id": "gaibandha-district-2022",
+    "name_bn": "গাইবান্ধা জেলা",
+    "name_en": "Gaibandha District",
+    "population": 2562233,
+    "qid": "Q2344595",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "rajshahi-district",
+    "id": "rajshahi-district-2022",
+    "name_bn": "রাজশাহী জেলা",
+    "name_en": "Rajshahi District",
+    "population": 2915009,
+    "qid": "Q2344697",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "kishoreganj-district",
+    "id": "kishoreganj-district-2022",
+    "name_bn": "কিশোরগঞ্জ জেলা",
+    "name_en": "Kishoreganj District",
+    "population": 3267626,
+    "qid": "Q2344833",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "kishoreganj-district",
+    "id": "kishoreganj-district-2011",
+    "name_bn": "কিশোরগঞ্জ জেলা",
+    "name_en": "Kishoreganj District",
+    "population": 3028706,
+    "qid": "Q2344833",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "bagerhat-district",
+    "id": "bagerhat-district-2022",
+    "name_bn": "বাগেরহাট জেলা",
+    "name_en": "Bagerhat District",
+    "population": 1613076,
+    "qid": "Q2344861",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "pabna-district",
+    "id": "pabna-district-2022",
+    "name_bn": "পাবনা জেলা",
+    "name_en": "Pabna District",
+    "population": 2909624,
+    "qid": "Q1083505",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "cox-s-bazar-district",
+    "id": "cox-s-bazar-district-2022",
+    "name_bn": "কক্সবাজার জেলা",
+    "name_en": "Cox's Bazar District",
+    "population": 2823268,
+    "qid": "Q1122278",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "satkhira-district",
+    "id": "satkhira-district-2001",
+    "name_bn": "সাতক্ষীরা জেলা",
+    "name_en": "Satkhira District",
+    "population": 1843194,
+    "qid": "Q1233680",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "satkhira-district",
+    "id": "satkhira-district-2022",
+    "name_bn": "সাতক্ষীরা জেলা",
+    "name_en": "Satkhira District",
+    "population": 2196582,
+    "qid": "Q1233680",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "khulna-district",
+    "id": "khulna-district-2022",
+    "name_bn": "খুলনা জেলা",
+    "name_en": "Khulna District",
+    "population": 2613385,
+    "qid": "Q2093344",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "sylhet-district",
+    "id": "sylhet-district-2011",
+    "name_bn": "সিলেট জেলা",
+    "name_en": "Sylhet District",
+    "population": 3434188,
+    "qid": "Q2093352",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "sylhet-district",
+    "id": "sylhet-district-2022",
+    "name_bn": "সিলেট জেলা",
+    "name_en": "Sylhet District",
+    "population": 3857123,
+    "qid": "Q2093352",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "gopalganj-district",
+    "id": "gopalganj-district-2022",
+    "name_bn": "গোপালগঞ্জ জেলা",
+    "name_en": "Gopalganj District",
+    "population": 1295057,
+    "qid": "Q1537813",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "lakshmipur-district",
+    "id": "lakshmipur-district-2022",
+    "name_bn": "লক্ষ্মীপুর জেলা",
+    "name_en": "Lakshmipur District",
+    "population": 1937948,
+    "qid": "Q1550252",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "narail-district",
+    "id": "narail-district-2022",
+    "name_bn": "নড়াইল জেলা",
+    "name_en": "Narail District",
+    "population": 788671,
+    "qid": "Q1550260",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "netrokona-district",
+    "id": "netrokona-district-2001",
+    "name_bn": "নেত্রকোণা জেলা",
+    "name_en": "Netrokona District",
+    "population": 1937794,
+    "qid": "Q2344966",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "netrokona-district",
+    "id": "netrokona-district-2022",
+    "name_bn": "নেত্রকোণা জেলা",
+    "name_en": "Netrokona District",
+    "population": 2324853,
+    "qid": "Q2344966",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "joypurhat-district",
+    "id": "joypurhat-district-2022",
+    "name_bn": "জয়পুরহাট জেলা",
+    "name_en": "Joypurhat District",
+    "population": 956431,
+    "qid": "Q2348146",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "natore-district",
+    "id": "natore-district-2022",
+    "name_bn": "নাটোর জেলা",
+    "name_en": "Natore District",
+    "population": 1859922,
+    "qid": "Q2093361",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "sunamganj-district",
+    "id": "sunamganj-district-2011",
+    "name_bn": "সুনামগঞ্জ জেলা",
+    "name_en": "Sunamganj District",
+    "population": 2467968,
+    "qid": "Q2093388",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "sunamganj-district",
+    "id": "sunamganj-district-2022",
+    "name_bn": "সুনামগঞ্জ জেলা",
+    "name_en": "Sunamganj District",
+    "population": 2695496,
+    "qid": "Q2093388",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "barishal-district",
+    "id": "barishal-district-2011",
+    "name_bn": "বরিশাল জেলা",
+    "name_en": "Barishal District",
+    "population": 2324310,
+    "qid": "Q1763301",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "barishal-district",
+    "id": "barishal-district-2022",
+    "name_bn": "বরিশাল জেলা",
+    "name_en": "Barishal District",
+    "population": 2570446,
+    "qid": "Q1763301",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "barishal-district",
+    "id": "barishal-district-2001",
+    "name_bn": "বরিশাল জেলা",
+    "name_en": "Barishal District",
+    "population": 2355967,
+    "qid": "Q1763301",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "dhaka-district",
+    "id": "dhaka-district-2022",
+    "name_bn": "ঢাকা জেলা",
+    "name_en": "Dhaka District",
+    "population": 14734701,
+    "qid": "Q1850485",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "magura-district",
+    "id": "magura-district-2022",
+    "name_bn": "মাগুরা জেলা",
+    "name_en": "Magura District",
+    "population": 1033115,
+    "qid": "Q2039085",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "jamalpur-district",
+    "id": "jamalpur-district-2022",
+    "name_bn": "জামালপুর জেলা",
+    "name_en": "Jamalpur District",
+    "population": 2499738,
+    "qid": "Q2039306",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "jhenaidah-district",
+    "id": "jhenaidah-district-2022",
+    "name_bn": "ঝিনাইদহ জেলা",
+    "name_en": "Jhenaidah District",
+    "population": 2005849,
+    "qid": "Q2188750",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "narayanganj-district",
+    "id": "narayanganj-district-2022",
+    "name_bn": "নারায়ণগঞ্জ জেলা",
+    "name_en": "Narayanganj District",
+    "population": 3909138,
+    "qid": "Q2208354",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "kurigram-district",
+    "id": "kurigram-district-2022",
+    "name_bn": "কুড়িগ্রাম জেলা",
+    "name_en": "Kurigram District",
+    "population": 2329160,
+    "qid": "Q2348751",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "kurigram-district",
+    "id": "kurigram-district-2001",
+    "name_bn": "কুড়িগ্রাম জেলা",
+    "name_en": "Kurigram District",
+    "population": 1792073,
+    "qid": "Q2348751",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "kurigram-district",
+    "id": "kurigram-district-2011",
+    "name_bn": "কুড়িগ্রাম জেলা",
+    "name_en": "Kurigram District",
+    "population": 2069273,
+    "qid": "Q2348751",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "rajbari-district",
+    "id": "rajbari-district-2022",
+    "name_bn": "রাজবাড়ী জেলা",
+    "name_en": "Rajbari District",
+    "population": 1189818,
+    "qid": "Q2348762",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "panchagarh-district",
+    "id": "panchagarh-district-2022",
+    "name_bn": "পঞ্চগড় জেলা",
+    "name_en": "Panchagarh District",
+    "population": 1179843,
+    "qid": "Q2367822",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "sherpur-district",
+    "id": "sherpur-district-2022",
+    "name_bn": "শেরপুর জেলা",
+    "name_en": "Sherpur District",
+    "population": 1501853,
+    "qid": "Q2039314",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "narsingdi-district",
+    "id": "narsingdi-district-2022",
+    "name_bn": "নরসিংদী জেলা",
+    "name_en": "Narsingdi District",
+    "population": 2584452,
+    "qid": "Q2042638",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "jhalokati-district",
+    "id": "jhalokati-district-2001",
+    "name_bn": "ঝালকাঠি জেলা",
+    "name_en": "Jhalokati District",
+    "population": 694231,
+    "qid": "Q2093327",
+    "type": "district_population",
+    "year": 2001
+  },
+  {
+    "district": "jhalokati-district",
+    "id": "jhalokati-district-2011",
+    "name_bn": "ঝালকাঠি জেলা",
+    "name_en": "Jhalokati District",
+    "population": 682669,
+    "qid": "Q2093327",
+    "type": "district_population",
+    "year": 2011
+  },
+  {
+    "district": "jhalokati-district",
+    "id": "jhalokati-district-2022",
+    "name_bn": "ঝালকাঠি জেলা",
+    "name_en": "Jhalokati District",
+    "population": 661160,
+    "qid": "Q2093327",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "sirajganj-district",
+    "id": "sirajganj-district-2022",
+    "name_bn": "সিরাজগঞ্জ জেলা",
+    "name_en": "Sirajganj District",
+    "population": 3357706,
+    "qid": "Q2429432",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "thakurgaon-district",
+    "id": "thakurgaon-district-2022",
+    "name_bn": "ঠাকুরগাঁও জেলা",
+    "name_en": "Thakurgaon District",
+    "population": 1533895,
+    "qid": "Q2367825",
+    "type": "district_population",
+    "year": 2022
+  },
+  {
+    "district": "lalmonirhat-district",
+    "id": "lalmonirhat-district-2022",
+    "name_bn": "লালমনিরহাট জেলা",
+    "name_en": "Lalmonirhat District",
+    "population": 1428406,
+    "qid": "Q2373734",
+    "type": "district_population",
+    "year": 2022
+  }
+]

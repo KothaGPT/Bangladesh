@@ -1,0 +1,193 @@
+[
+  {
+    "id": "padma-bridge",
+    "location": "Shariatpur District",
+    "name_bn": "পদ্মা সেতু",
+    "name_en": "Padma Bridge",
+    "qid": "Q7123825",
+    "type": "bridge"
+  },
+  {
+    "id": "keane-bridge",
+    "location": "Sylhet",
+    "name_bn": "ক্বীন ব্রীজ",
+    "name_en": "Keane bridge",
+    "qid": "Q484781",
+    "type": "bridge"
+  },
+  {
+    "id": "the-8th-bangladesh-china-friendship-bridge",
+    "location": "Pirojpur District",
+    "name_bn": "৮ম বাংলাদেশ চীন মৈত্রী সেতু",
+    "name_en": "The 8th Bangladesh-China Friendship Bridge",
+    "qid": "Q114796728",
+    "type": "bridge"
+  },
+  {
+    "id": "meghla-hanging-bridge-1",
+    "location": "Bandarban",
+    "name_bn": "মেঘলা ঝুলন্ত সেতু ১",
+    "name_en": "Meghla Hanging Bridge 1",
+    "qid": "Q122644019",
+    "type": "bridge"
+  },
+  {
+    "id": "anderson-bridge",
+    "location": "Bhairab Upazila",
+    "name_bn": "ভৈরব রেলওয়ে সেতু",
+    "name_en": "Anderson Bridge",
+    "qid": "Q105553020",
+    "type": "bridge"
+  },
+  {
+    "id": "bariura-old-bridge",
+    "location": "Brahmanbaria District",
+    "name_bn": "বাড়িউড়া প্রাচীন পুল",
+    "name_en": "Bariura Old Bridge",
+    "qid": "Q26971870",
+    "type": "bridge"
+  },
+  {
+    "id": "kalurghat-bridge",
+    "location": "Chittagong",
+    "name_bn": "কালুরঘাট সেতু",
+    "name_en": "Kalurghat Bridge",
+    "qid": "Q16345229",
+    "type": "bridge"
+  },
+  {
+    "id": "dewanhat-overpass",
+    "location": "Chittagong",
+    "name_bn": "দেওয়ানহাট সেতু",
+    "name_en": "Dewanhat overpass",
+    "qid": "Q135924511",
+    "type": "bridge"
+  },
+  {
+    "id": "hazrat-shahjalal-international-airport-pedestrian-underpass",
+    "location": "Dhaka",
+    "name_bn": "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর পথচারী আন্ডারপাস",
+    "name_en": "Hazrat Shahjalal International Airport Pedestrian Underpass",
+    "qid": "Q130253450",
+    "type": "bridge"
+  },
+  {
+    "id": "birulia-bridge",
+    "location": "Dhaka",
+    "name_bn": "বিরুলিয়া সেতু",
+    "name_en": "Birulia Bridge",
+    "qid": "Q130241384",
+    "type": "bridge"
+  },
+  {
+    "id": "gulistan-underpass",
+    "location": "Dhaka",
+    "name_bn": "গুলিস্তান আন্ডারপাস",
+    "name_en": "Gulistan Underpass",
+    "qid": "Q110584101",
+    "type": "bridge"
+  },
+  {
+    "id": "sursoptok-underpass",
+    "location": "Dhaka",
+    "name_bn": "সুরসপ্তক আন্ডারপাস",
+    "name_en": "Sursoptok Underpass",
+    "qid": "Q110573443",
+    "type": "bridge"
+  },
+  {
+    "id": "nirjhor-residential-area-connecting-bridge",
+    "location": "Dhaka",
+    "name_bn": "নির্ঝর আবাসিক এলাকার সংযোগ সেতু",
+    "name_en": "Nirjhor Residential Area Connecting Bridge",
+    "qid": "Q101847441",
+    "type": "bridge"
+  },
+  {
+    "id": "mohakhali-flyover",
+    "location": "Dhaka",
+    "name_bn": "মহাখালী উড়ালসেতু",
+    "name_en": "Mohakhali Flyover",
+    "qid": "Q64347473",
+    "type": "bridge"
+  },
+  {
+    "id": "beutha-bridge",
+    "location": "Manikganj District",
+    "name_en": "Beutha Bridge",
+    "qid": "Q133823748",
+    "type": "bridge"
+  },
+  {
+    "id": "ambikapur-railway-bridge",
+    "location": "Faridpur District",
+    "name_bn": "অম্বিকাপুর রেল সেতু",
+    "name_en": "Ambikapur Railway Bridge",
+    "qid": "Q130305588",
+    "type": "bridge"
+  },
+  {
+    "id": "jamuna-bridge",
+    "location": "Sirajganj District",
+    "name_bn": "যমুনা সেতু",
+    "name_en": "Jamuna Bridge",
+    "qid": "Q10729282",
+    "type": "bridge"
+  },
+  {
+    "id": "elliott-bridge",
+    "location": "Sirajganj",
+    "name_bn": "ইলিয়ট সেতু",
+    "name_en": "Elliott Bridge",
+    "qid": "Q112079485",
+    "type": "bridge"
+  },
+  {
+    "id": "category-alimuzzaman-bridge",
+    "location": "Faridpur Sadar Upazila",
+    "name_bn": "আলিমুজ্জামান সেতু",
+    "name_en": "Category:Alimuzzaman Bridge",
+    "qid": "Q132912313",
+    "type": "bridge"
+  },
+  {
+    "id": "shaheed-sheikh-russel-bridge",
+    "location": "Patuakhali District",
+    "name_bn": "শহীদ শেখ রাসেল সেতু",
+    "name_en": "Shaheed Sheikh Russel Bridge",
+    "qid": "Q119241662",
+    "type": "bridge"
+  },
+  {
+    "id": "shaheed-abdur-rab-serniabat-bridge",
+    "location": "Barishal District",
+    "name_bn": "শহীদ আবদুর রব সেরনিয়াবাত সেতু",
+    "name_en": "Shaheed Abdur Rab Serniabat Bridge",
+    "qid": "Q119228283",
+    "type": "bridge"
+  },
+  {
+    "id": "lohalia-bridge",
+    "location": "Patuakhali Sadar Upazila",
+    "name_bn": "লোহালিয়া সেতু",
+    "name_en": "Lohalia Bridge",
+    "qid": "Q132734549",
+    "type": "bridge"
+  },
+  {
+    "id": "bhola-bridge",
+    "location": "Bhola Sadar Upazila",
+    "name_bn": "ভোলা সেতু",
+    "name_en": "Bhola Bridge",
+    "qid": "Q134486093",
+    "type": "bridge"
+  },
+  {
+    "id": "demra-bridge",
+    "location": "Rupganj Upazila",
+    "name_bn": "ডেমরা সেতু",
+    "name_en": "Demra Bridge",
+    "qid": "Q134410518",
+    "type": "bridge"
+  }
+]

@@ -1,0 +1,41 @@
+api_version: cookbook/v1
+id: bd.government.ministries
+version: 0.1.0
+dataset:
+  id: bd.government.ministries
+  name:
+    en: Government Ministries of Bangladesh
+    bn: "বাংলাদেশের মন্ত্রণালয়সমূহ"
+  domain: government
+  output_version: 1.0.0
+source:
+  id: wikidata
+  access: fixture
+  format: csv
+  fixture: fixtures/ministries.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+    description: Which localized name fields to require and emit.
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: generic
+output:
+  directory: build/cookbooks/bd.government.ministries
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

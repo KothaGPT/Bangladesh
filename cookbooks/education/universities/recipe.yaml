@@ -1,0 +1,41 @@
+api_version: cookbook/v1
+id: bd.education.universities
+version: 0.1.0
+dataset:
+  id: bd.education.universities
+  name:
+    en: Universities of Bangladesh
+    bn: "বাংলাদেশের বিশ্ববিদ্যালয়সমূহ"
+  domain: education
+  output_version: 1.0.0
+source:
+  id: wikidata
+  access: fixture
+  format: csv
+  fixture: fixtures/universities.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+    description: Which localized name fields to require and emit.
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: generic
+output:
+  directory: build/cookbooks/bd.education.universities
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

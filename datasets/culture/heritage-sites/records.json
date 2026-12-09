@@ -1,0 +1,135 @@
+[
+  {
+    "city": "Dhaka",
+    "designation": "Tentative World Heritage Site",
+    "id": "lalbagh-fort",
+    "name_bn": "লালবাগের কেল্লা",
+    "name_en": "Lalbagh Fort",
+    "qid": "Q1801226",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Chittagong",
+    "designation": "Heritage of Portuguese Influence",
+    "id": "church-of-the-immaculate-conception",
+    "name_bn": "নির্মলা মারিয়ার গির্জা",
+    "name_en": "Church of the Immaculate Conception",
+    "qid": "Q42198694",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Sylhet Division",
+    "designation": "Important Bird Area",
+    "id": "rema-kalenga-wildlife-sanctuary",
+    "name_bn": "রেমা–কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য",
+    "name_en": "Rema-Kalenga Wildlife Sanctuary",
+    "qid": "Q13614508",
+    "type": "heritage_site"
+  },
+  {
+    "city": "English Bazar community development block",
+    "designation": "Monument of National Importance",
+    "id": "kotwali-gate",
+    "name_bn": "কোতয়ালী দরওয়াজা",
+    "name_en": "Kotwali Gate",
+    "qid": "Q31723953",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Sunamganj District",
+    "designation": "Ramsar site",
+    "id": "tanguar-haor",
+    "name_bn": "টাঙ্গুয়ার হাওর",
+    "name_en": "Tanguar haor",
+    "qid": "Q7683165",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Khulna District",
+    "designation": "World Heritage Site",
+    "id": "sundarbans-reserved-forest",
+    "name_bn": "সুন্দরবন সংরক্ষিত বন",
+    "name_en": "Sundarbans Reserved Forest",
+    "qid": "Q42725548",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Tentative World Heritage Site",
+    "id": "grand-trunk-road",
+    "name_bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "name_en": "Grand Trunk Road",
+    "qid": "Q300701",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "World Heritage Site",
+    "id": "mosque-city-of-bagerhat",
+    "name_bn": "মসজিদের শহর বাগেরহাট",
+    "name_en": "Mosque City of Bagerhat",
+    "qid": "Q799893",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "National Inventory of Intangible Cultural Heritage of Indonesia",
+    "id": "floating-market",
+    "name_en": "floating market",
+    "qid": "Q1945774",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Ramsar site",
+    "id": "hakaluki-haor",
+    "name_bn": "হাকালুকি হাওর",
+    "name_en": "Hakaluki Haor",
+    "qid": "Q3350278",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Tentative World Heritage Site",
+    "id": "halud-vihara",
+    "name_bn": "হলুদ বিহার",
+    "name_en": "Halud Vihara",
+    "qid": "Q5643687",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Tentative World Heritage Site",
+    "id": "jagaddala-mahavihara",
+    "name_bn": "জগদ্দল বিহার",
+    "name_en": "Jagaddala Mahavihara",
+    "qid": "Q6122067",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Memory of the World International Register",
+    "id": "the-historic-7th-march-speech-of-bangabandhu-sheikh-mujibur-rahman",
+    "name_en": "The Historic 7th March Speech of Bangabandhu Sheikh Mujibur Rahman",
+    "qid": "Q135028668",
+    "type": "heritage_site"
+  },
+  {
+    "designation": "Tentative World Heritage Site",
+    "id": "mughal-mosques-in-bangladesh",
+    "name_en": "Mughal Mosques in Bangladesh",
+    "qid": "Q135427610",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Bogura District",
+    "designation": "Tentative World Heritage Site",
+    "id": "mahasthangarh",
+    "name_bn": "মহাস্থানগড়",
+    "name_en": "Mahasthangarh",
+    "qid": "Q3085127",
+    "type": "heritage_site"
+  },
+  {
+    "city": "Cumilla District",
+    "designation": "Tentative World Heritage Site",
+    "id": "mainamati",
+    "name_bn": "ময়নামতি",
+    "name_en": "Mainamati",
+    "qid": "Q6736254",
+    "type": "heritage_site"
+  }
+]

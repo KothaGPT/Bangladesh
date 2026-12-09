@@ -1,0 +1,524 @@
+[
+  {
+    "id": "kaptai-dam",
+    "name_bn": "কাপ্তাই বাঁধ",
+    "name_en": "Kaptai Dam",
+    "qid": "Q1734089",
+    "type": "power_plant"
+  },
+  {
+    "id": "ghorashal-bpdb-power-plant",
+    "name_en": "Ghorashal BPDB power plant",
+    "qid": "Q11971935",
+    "type": "power_plant"
+  },
+  {
+    "id": "rampal-power-station",
+    "name_bn": "রামপাল তাপ বিদ্যুৎ প্রকল্প",
+    "name_en": "Rampal Power Station",
+    "qid": "Q15071638",
+    "type": "power_plant"
+  },
+  {
+    "id": "barapukuria-power-station",
+    "name_bn": "বড়পুকুরিয়া তাপবিদ্যুৎ কেন্দ্র",
+    "name_en": "Barapukuria Power Station",
+    "qid": "Q16253289",
+    "type": "power_plant"
+  },
+  {
+    "id": "haripur-360-mw-combined-cycle-power-plant",
+    "name_en": "Haripur 360 MW Combined Cycle Power Plant",
+    "qid": "Q19373655",
+    "type": "power_plant"
+  },
+  {
+    "id": "meghnaghat-450-mw-combined-cycle-power-plant",
+    "name_en": "Meghnaghat 450 MW combined cycle power plant",
+    "qid": "Q19381289",
+    "type": "power_plant"
+  },
+  {
+    "id": "siddhirganj-egcb-power-plant",
+    "name_en": "Siddhirganj EGCB power plant",
+    "qid": "Q25426569",
+    "type": "power_plant"
+  },
+  {
+    "id": "baghabari-power-plant",
+    "name_en": "Baghabari Power Plant",
+    "qid": "Q25426575",
+    "type": "power_plant"
+  },
+  {
+    "id": "khulna-power-plant",
+    "name_en": "Khulna power plant",
+    "qid": "Q25426572",
+    "type": "power_plant"
+  },
+  {
+    "id": "tongi-power-plant",
+    "name_en": "Tongi power plant",
+    "qid": "Q25426579",
+    "type": "power_plant"
+  },
+  {
+    "id": "shikalbaha-power-plant",
+    "name_en": "Shikalbaha power plant",
+    "qid": "Q25426577",
+    "type": "power_plant"
+  },
+  {
+    "id": "fenchuganj-combined-cycle-power-plant",
+    "name_bn": "ফেঞ্চুগঞ্জ কম্বাইন্ড সাইকেল বিদ্যুৎ কেন্দ্র",
+    "name_en": "Fenchuganj Combined Cycle Power Plant",
+    "qid": "Q25426580",
+    "type": "power_plant"
+  },
+  {
+    "id": "mymensingh-rpcl-combined-cycle-power-plant",
+    "name_bn": "ময়মনসিংহ বিদ্যুৎ কেন্দ্র",
+    "name_en": "Mymensingh RPCL Combined Cycle Power Plant",
+    "qid": "Q25426591",
+    "type": "power_plant"
+  },
+  {
+    "id": "khulna-power-company-limited-i-and-ii",
+    "name_en": "Khulna Power Company Limited I and II",
+    "qid": "Q25426594",
+    "type": "power_plant"
+  },
+  {
+    "id": "matarbari-power-plant",
+    "name_bn": "মাতারবাড়ি তাপবিদ্যুৎ কেন্দ্র",
+    "name_en": "Matarbari Power Plant",
+    "qid": "Q28225223",
+    "type": "power_plant"
+  },
+  {
+    "id": "payra-power-plant",
+    "name_bn": "পায়রা তাপ বিদ্যুৎ কেন্দ্র",
+    "name_en": "Payra Power Plant",
+    "qid": "Q28225221",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-power-stations",
+    "name_bn": "আশুগঞ্জ তাপ বিদ্যুৎ কেন্দ্র",
+    "name_en": "Ashuganj Power Stations",
+    "qid": "Q48735015",
+    "type": "power_plant"
+  },
+  {
+    "id": "sutiakhali-solar-power-plant",
+    "name_bn": "সুতিয়াখালী সৌরবিদ্যুৎ উৎপাদন কেন্দ্র",
+    "name_en": "Sutiakhali Solar Power Plant",
+    "qid": "Q102848366",
+    "type": "power_plant"
+  },
+  {
+    "id": "kumargaon-power-plant",
+    "name_bn": "কুমারগাঁও বিদ্যুৎকেন্দ্র",
+    "name_en": "Kumargaon Power Plant",
+    "qid": "Q105217066",
+    "type": "power_plant"
+  },
+  {
+    "id": "hathazari-peaking-power-plant",
+    "name_en": "Hathazari Peaking power plant",
+    "qid": "Q111265751",
+    "type": "power_plant"
+  },
+  {
+    "id": "powerpac-mutiara-keraniganj-power-plant",
+    "name_en": "PowerPac Mutiara Keraniganj Power Plant",
+    "qid": "Q111265749",
+    "type": "power_plant"
+  },
+  {
+    "id": "summit-meghnaghat-combined-cycle-power-plant",
+    "name_en": "Summit Meghnaghat combined cycle power plant",
+    "qid": "Q111265754",
+    "type": "power_plant"
+  },
+  {
+    "id": "orion-power-meghnaghat-power-plant-1",
+    "name_en": "Orion Power Meghnaghat Power Plant",
+    "qid": "Q111265755",
+    "type": "power_plant"
+  },
+  {
+    "id": "orion-power-meghnaghat-power-plant-2",
+    "name_en": "Orion Power Meghnaghat power plant",
+    "qid": "Q111265752",
+    "type": "power_plant"
+  },
+  {
+    "id": "energypac-power-venture-thakurgaon",
+    "name_en": "Energypac Power Venture Thakurgaon",
+    "qid": "Q111265758",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-bpdb-power-plant",
+    "name_en": "Ashuganj BPDB power plant",
+    "qid": "Q111265759",
+    "type": "power_plant"
+  },
+  {
+    "id": "siddhirganj-bpdb-power-plant",
+    "name_en": "Siddhirganj BPDB power plant",
+    "qid": "Q111265756",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-modular-power-plant",
+    "name_en": "Ashuganj Modular power plant",
+    "qid": "Q111265762",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-midland-power-station",
+    "name_en": "Ashuganj Midland Power Station",
+    "qid": "Q111265760",
+    "type": "power_plant"
+  },
+  {
+    "id": "paramount-baghabari-power-plant",
+    "name_en": "Paramount Baghabari Power Plant",
+    "qid": "Q111265767",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-apscl-power-plant",
+    "name_en": "Ashuganj APSCL Power Plant",
+    "qid": "Q111265764",
+    "type": "power_plant"
+  },
+  {
+    "id": "ashuganj-north-and-south-combined-cycle-power-plant",
+    "name_en": "Ashuganj North and South combined cycle power plant",
+    "qid": "Q111265765",
+    "type": "power_plant"
+  },
+  {
+    "id": "summit-barishal-power-plant",
+    "name_en": "Summit Barishal power plant",
+    "qid": "Q111265771",
+    "type": "power_plant"
+  },
+  {
+    "id": "banshkhali-power-plant",
+    "name_en": "Banshkhali power plant",
+    "qid": "Q111265768",
+    "type": "power_plant"
+  },
+  {
+    "id": "summit-bibiana-ii-combined-cycle-power-plant",
+    "name_en": "Summit Bibiana II combined cycle power plant",
+    "qid": "Q111265774",
+    "type": "power_plant"
+  },
+  {
+    "id": "bibiana-iii-combined-cycle-power-plant",
+    "name_en": "Bibiana III combined cycle power plant",
+    "qid": "Q111265775",
+    "type": "power_plant"
+  },
+  {
+    "id": "barisal-electric-power-company-limited",
+    "name_en": "Barisal Electric Power Company Limited",
+    "qid": "Q111265773",
+    "type": "power_plant"
+  },
+  {
+    "id": "confidence-power-bogura-power-plant",
+    "name_en": "Confidence Power Bogura power plant",
+    "qid": "Q111265778",
+    "type": "power_plant"
+  },
+  {
+    "id": "bosila-power-plant",
+    "name_en": "Bosila power plant",
+    "qid": "Q111265779",
+    "type": "power_plant"
+  },
+  {
+    "id": "bibiyana-south-combined-cycle-power-plant",
+    "name_en": "Bibiyana South Combined Cycle Power Plant",
+    "qid": "Q111265777",
+    "type": "power_plant"
+  },
+  {
+    "id": "bhola-bpdb-power-plant",
+    "name_en": "Bhola BPDB power plant",
+    "qid": "Q111265782",
+    "type": "power_plant"
+  },
+  {
+    "id": "nutan-bidyut-bangladesh-limited",
+    "name_en": "Nutan Bidyut Bangladesh Limited",
+    "qid": "Q111265783",
+    "type": "power_plant"
+  },
+  {
+    "id": "bramhangoan-power-plant",
+    "name_en": "Bramhangoan power plant",
+    "qid": "Q111265780",
+    "type": "power_plant"
+  },
+  {
+    "id": "bheramara-combined-cycle-power-plant",
+    "name_en": "Bheramara Combined Cycle Power Plant",
+    "qid": "Q111265781",
+    "type": "power_plant"
+  },
+  {
+    "id": "gopalganj-peaking-power-plant",
+    "name_en": "Gopalganj Peaking Power Plant",
+    "qid": "Q111265786",
+    "type": "power_plant"
+  },
+  {
+    "id": "gognagar-power-plant",
+    "name_en": "Gognagar power plant",
+    "qid": "Q111265785",
+    "type": "power_plant"
+  },
+  {
+    "id": "daudkandi-bangla-trac-power-plant",
+    "name_en": "Daudkandi Bangla Trac power plant",
+    "qid": "Q111265791",
+    "type": "power_plant"
+  },
+  {
+    "id": "ghorashal-regent-energy-power-plant",
+    "name_en": "Ghorashal Regent Energy power plant",
+    "qid": "Q111265789",
+    "type": "power_plant"
+  },
+  {
+    "id": "mymensingh-and-jamalpur-united-power-plant",
+    "name_en": "Mymensingh and Jamalpur United Power Plant",
+    "qid": "Q111265794",
+    "type": "power_plant"
+  },
+  {
+    "id": "powerpac-mutiara-jamalpur-power-plant",
+    "name_en": "PowerPac Mutiara Jamalpur Power Plant",
+    "qid": "Q111265792",
+    "type": "power_plant"
+  },
+  {
+    "id": "kodda-bpdb-rpcl-power-plant",
+    "name_en": "Kodda BPDB-RPCL power plant",
+    "qid": "Q111265798",
+    "type": "power_plant"
+  },
+  {
+    "id": "dohazari-kalaish-power-plant",
+    "name_bn": "দোহাজারী তাপবিদ্যুৎ কেন্দ্র",
+    "name_en": "Dohazari Kalaish power plant",
+    "qid": "Q111265796",
+    "type": "power_plant"
+  },
+  {
+    "id": "summit-gazipur-i-ii-power-plant",
+    "name_en": "Summit Gazipur I & II Power Plant",
+    "qid": "Q111265802",
+    "type": "power_plant"
+  },
+  {
+    "id": "katakhali-power-plant",
+    "name_en": "Katakhali power plant",
+    "qid": "Q111265803",
+    "type": "power_plant"
+  },
+  {
+    "id": "kodda-rpcl-power-plant",
+    "name_en": "Kodda RPCL power plant",
+    "qid": "Q111265800",
+    "type": "power_plant"
+  },
+  {
+    "id": "kushiara-combined-cycle-power-plant",
+    "name_en": "Kushiara Combined Cycle Power Plant",
+    "qid": "Q111265805",
+    "type": "power_plant"
+  },
+  {
+    "id": "narayanganj-power-plant",
+    "name_en": "Narayanganj Power Plant",
+    "qid": "Q111265810",
+    "type": "power_plant"
+  },
+  {
+    "id": "manikganj-power-plant",
+    "name_en": "Manikganj power plant",
+    "qid": "Q111265813",
+    "type": "power_plant"
+  },
+  {
+    "id": "bangla-trac-noapara-power-plant",
+    "name_en": "Bangla Trac Noapara power plant",
+    "qid": "Q111265818",
+    "type": "power_plant"
+  },
+  {
+    "id": "noapara-power-plant",
+    "name_en": "Noapara power plant",
+    "qid": "Q111265819",
+    "type": "power_plant"
+  },
+  {
+    "id": "madhumati-power-plant",
+    "name_en": "Madhumati Power Plant",
+    "qid": "Q111265816",
+    "type": "power_plant"
+  },
+  {
+    "id": "rangpur-confidence-power-plant",
+    "name_en": "Rangpur Confidence power plant",
+    "qid": "Q111265822",
+    "type": "power_plant"
+  },
+  {
+    "id": "orion-power-rupsha-power-plant",
+    "name_en": "Orion Power Rupsha power plant",
+    "qid": "Q111265823",
+    "type": "power_plant"
+  },
+  {
+    "id": "apr-energy-power-plant",
+    "name_en": "APR Energy power plant",
+    "qid": "Q111265820",
+    "type": "power_plant"
+  },
+  {
+    "id": "patuakhali-power-plant",
+    "name_en": "Patuakhali power plant",
+    "qid": "Q111265821",
+    "type": "power_plant"
+  },
+  {
+    "id": "sirajganj-combined-cycle-power-plant",
+    "name_en": "Sirajganj combined cycle power plant",
+    "qid": "Q111265826",
+    "type": "power_plant"
+  },
+  {
+    "id": "sirajganj-sembcorp-combined-cycle-power-plant",
+    "name_en": "Sirajganj Sembcorp combined cycle power plant",
+    "qid": "Q111265825",
+    "type": "power_plant"
+  },
+  {
+    "id": "chandpur-pdb-combined-cycle-power-plant",
+    "name_en": "Chandpur PDB combined cycle power plant",
+    "qid": "Q111265831",
+    "type": "power_plant"
+  },
+  {
+    "id": "haripur-bpdb-power-plant",
+    "name_en": "Haripur BPDB Power Plant",
+    "qid": "Q111265828",
+    "type": "power_plant"
+  },
+  {
+    "id": "haripur-412-mw-combined-cycle-power-plant",
+    "name_en": "Haripur 412 MW Combined Cycle Power Plant",
+    "qid": "Q111265829",
+    "type": "power_plant"
+  },
+  {
+    "id": "chandpur-doreen-power-power-plant",
+    "name_en": "Chandpur Doreen Power power plant",
+    "qid": "Q111265834",
+    "type": "power_plant"
+  },
+  {
+    "id": "chapainawabganj-power-plant",
+    "name_en": "Chapainawabganj power plant",
+    "qid": "Q111265835",
+    "type": "power_plant"
+  },
+  {
+    "id": "chandpur-desh-energy-power-plant",
+    "name_en": "Chandpur Desh Energy power plant",
+    "qid": "Q111265833",
+    "type": "power_plant"
+  },
+  {
+    "id": "united-anwara-power-plant",
+    "name_en": "United Anwara power plant",
+    "qid": "Q111265838",
+    "type": "power_plant"
+  },
+  {
+    "city": "Raozan Upazila",
+    "id": "raozan-power-station",
+    "name_bn": "চট্টগ্রাম বিদ্যুৎ কেন্দ্র",
+    "name_en": "Raozan Power Station",
+    "qid": "Q7293784",
+    "type": "power_plant"
+  },
+  {
+    "city": "Ishwardi Upazila",
+    "id": "rooppur-nuclear-power-plant",
+    "name_bn": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র",
+    "name_en": "Rooppur Nuclear Power Plant",
+    "qid": "Q7380438",
+    "type": "power_plant"
+  },
+  {
+    "city": "Keraniganj Upazila",
+    "id": "aourahati-power-plant",
+    "name_en": "Aourahati power plant",
+    "qid": "Q111265747",
+    "type": "power_plant"
+  },
+  {
+    "city": "Mirsharai Upazila",
+    "id": "mirsarai-bpdb-rpcl-power-plant",
+    "name_en": "Mirsarai BPDB-RPCL power plant",
+    "qid": "Q111265815",
+    "type": "power_plant"
+  },
+  {
+    "id": "baraka-shikalbaha-and-karnaphuli-power-plant",
+    "name_en": "Baraka Shikalbaha and Karnaphuli power plant",
+    "qid": "Q111265839",
+    "type": "power_plant"
+  },
+  {
+    "id": "acorn-power-plant",
+    "name_en": "Acorn power plant",
+    "qid": "Q111265836",
+    "type": "power_plant"
+  },
+  {
+    "id": "anlima-energy-chattogram-power-plant",
+    "name_en": "Anlima Energy Chattogram power plant",
+    "qid": "Q111265837",
+    "type": "power_plant"
+  },
+  {
+    "id": "shahjibazar-power-plant",
+    "name_en": "Shahjibazar power plant",
+    "qid": "Q111265843",
+    "type": "power_plant"
+  },
+  {
+    "id": "energypac-power-venture-chittagong",
+    "name_en": "Energypac Power Venture Chittagong",
+    "qid": "Q111265840",
+    "type": "power_plant"
+  },
+  {
+    "id": "madarganj-solar-power-plant",
+    "name_bn": "মাদারগঞ্জ সৌর বিদ্যুৎ কেন্দ্র",
+    "name_en": "Madarganj Solar Power Plant",
+    "qid": "Q141365312",
+    "type": "power_plant"
+  }
+]

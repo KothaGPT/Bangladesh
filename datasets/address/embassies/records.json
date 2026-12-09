@@ -1,0 +1,349 @@
+[
+  {
+    "address": "Madani Avenue, Baridhara Diplomatic Enclave",
+    "city": "Dhaka",
+    "country": "France",
+    "id": "embassy-of-france-dhaka",
+    "name_bn": "ফরাসি দূতাবাস, ঢাকা",
+    "name_en": "Embassy of France, Dhaka",
+    "qid": "Q2841612",
+    "type": "embassy"
+  },
+  {
+    "address": "U.N. Road 2, Baridhara, P.O. Box 6003, Dhaka 1212",
+    "city": "Dhaka",
+    "country": "Vatican City",
+    "id": "apostolic-nunciature-to-bangladesh",
+    "name_en": "Apostolic Nunciature to Bangladesh",
+    "qid": "Q3879496",
+    "type": "embassy"
+  },
+  {
+    "address": "Bay's Edgewater, NE (N) 12 Madani Avenue, 6th Floor, Gulshan 2",
+    "city": "Dhaka",
+    "country": "Sweden",
+    "id": "embassy-of-sweden-dhaka",
+    "name_bn": "সুইডেনের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of Sweden, Dhaka",
+    "qid": "Q18449202",
+    "type": "embassy"
+  },
+  {
+    "address": "Bay’s Edgewater, Plot 12, North Avenue, Gulshan 2",
+    "city": "Dhaka",
+    "country": "Norway",
+    "id": "embassy-of-norway-dhaka",
+    "name_bn": "নরওয়ের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of Norway, Dhaka",
+    "qid": "Q19383566",
+    "type": "embassy"
+  },
+  {
+    "address": "United Nations Road, Baridhara",
+    "city": "Dhaka",
+    "country": "United Kingdom",
+    "id": "british-high-commission-dhaka",
+    "name_bn": "ব্রিটিশ হাই কমিশন, ঢাকা",
+    "name_en": "British High Commission, Dhaka",
+    "qid": "Q19891093",
+    "type": "embassy"
+  },
+  {
+    "address": "12 Madani Avenue, Baridhara, Dhaka -1212",
+    "city": "Dhaka",
+    "country": "United States",
+    "id": "embassy-of-the-united-states-dhaka",
+    "name_bn": "যুক্তরাষ্ট্রের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of the United States, Dhaka",
+    "qid": "Q19891423",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Australia",
+    "id": "australian-high-commission-bangladesh",
+    "name_en": "Australian High Commission, Bangladesh",
+    "qid": "Q23891496",
+    "type": "embassy"
+  },
+  {
+    "address": "Bay's Edgewater, NE(N) 12, Madani Avenue, North Avenue, Dhaka",
+    "city": "Dhaka",
+    "country": "Kingdom of Denmark",
+    "id": "embassy-of-denmark-in-dhaka",
+    "name_bn": "ডেনমার্কের দূতাবাস, ঢাকা",
+    "name_en": "embassy of Denmark in Dhaka",
+    "qid": "Q28426671",
+    "type": "embassy"
+  },
+  {
+    "address": "Plot No. 5, Dutabash Road, Baridhara, Dhaka-1212",
+    "city": "Dhaka",
+    "country": "Japan",
+    "id": "embassy-of-japan-dhaka",
+    "name_bn": "জাপানের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of Japan, Dhaka",
+    "qid": "Q28533533",
+    "type": "embassy"
+  },
+  {
+    "address": "Road 90, House 49, Gulshan II",
+    "city": "Dhaka",
+    "country": "Kingdom of the Netherlands",
+    "id": "embassy-of-the-netherlands-dhaka",
+    "name_bn": "নেদারল্যান্ডসের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of the Netherlands, Dhaka",
+    "qid": "Q38050100",
+    "type": "embassy"
+  },
+  {
+    "address": "5 (شمال شرق) لام، شارع 83 ، جولشان - 2 ، دكا 1212.",
+    "city": "Dhaka",
+    "country": "Saudi Arabia",
+    "id": "embassy-of-saudi-arabia-dhaka",
+    "name_en": "Embassy of Saudi Arabia, Dhaka",
+    "qid": "Q54857293",
+    "type": "embassy"
+  },
+  {
+    "address": "Saimon Centre, House No 4A, Road No 22",
+    "city": "Dhaka",
+    "country": "Spain",
+    "id": "embassy-of-spain-dhaka",
+    "name_en": "Embassy of Spain, Dhaka",
+    "qid": "Q65165593",
+    "type": "embassy"
+  },
+  {
+    "address": "প্লট নং. ১-৩, পার্ক রোড, বারিধারা",
+    "city": "Dhaka",
+    "country": "India",
+    "id": "high-commission-of-india-dhaka",
+    "name_bn": "ভারতীয় হাই কমিশন ঢাকা",
+    "name_en": "High Commission of India, Dhaka",
+    "qid": "Q73088441",
+    "type": "embassy"
+  },
+  {
+    "address": "191 Madani Avenue, Gulshan North Avenue, Gulshan No-2, Dhaka",
+    "city": "Dhaka",
+    "country": "United Arab Emirates",
+    "id": "embassy-of-the-united-arab-emirates-dhaka",
+    "name_en": "Embassy of the United Arab Emirates, Dhaka",
+    "qid": "Q81801704",
+    "type": "embassy"
+  },
+  {
+    "address": "Bay's Edgewater, 8th Floor, Plot 12, North Avenue, Gulshan 2, Dhaka 1212",
+    "city": "Dhaka",
+    "country": "Switzerland",
+    "id": "embassy-of-switzerland-dhaka",
+    "name_en": "Embassy of Switzerland, Dhaka",
+    "qid": "Q101095795",
+    "type": "embassy"
+  },
+  {
+    "address": "Road n. 74/79 - Plot n. 2/3 - Gulshan 2",
+    "city": "Dhaka",
+    "country": "Italy",
+    "id": "embassy-of-italy-in-bangladesh",
+    "name_bn": "বাংলাদেশে ইতালির দূতাবাস",
+    "name_en": "embassy of Italy in Bangladesh",
+    "qid": "Q104927442",
+    "type": "embassy"
+  },
+  {
+    "address": "Bay's Edgewater, NE(N) 12, North Avenue, Gulshan-2",
+    "city": "Dhaka",
+    "country": "Brazil",
+    "id": "embassy-of-brazil-in-bangladesh",
+    "name_en": "embassy of Brazil in Bangladesh",
+    "qid": "Q105756994",
+    "type": "embassy"
+  },
+  {
+    "address": "United Nations Road, Road No. 2",
+    "city": "Dhaka",
+    "country": "Nepal",
+    "id": "embassy-of-nepal-in-bangladesh",
+    "name_bn": "বাংলাদেশে নেপালের দূতাবাস",
+    "name_en": "embassy of Nepal in Bangladesh",
+    "qid": "Q106686342",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Palestine",
+    "id": "embassy-of-palestine-dhaka",
+    "name_bn": "ফিলিস্তিনের দূতাবাস, ঢাকা",
+    "name_en": "Embassy of Palestine, Dhaka",
+    "qid": "Q106752423",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "South Korea",
+    "id": "embassy-of-south-korea-dhaka",
+    "name_en": "Embassy of South Korea, Dhaka",
+    "qid": "Q107452681",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Thailand",
+    "id": "embassy-of-thailand-dhaka",
+    "name_en": "Embassy of Thailand, Dhaka",
+    "qid": "Q107452747",
+    "type": "embassy"
+  },
+  {
+    "address": "6, Madani Avenue, Baridhara Diplomatic Zone, Dhaka-1212",
+    "city": "Dhaka",
+    "country": "Turkey",
+    "id": "embassy-of-turkey-dhaka",
+    "name_en": "Embassy of Turkey, Dhaka",
+    "qid": "Q107452809",
+    "type": "embassy"
+  },
+  {
+    "address": "PLOT 2 &4, EMBASSY ROAD, BARIDHARA, DHAKA, BANGLADESH",
+    "city": "Dhaka",
+    "country": "People's Republic of China",
+    "id": "embassy-of-the-peoples-republic-of-china-dhaka",
+    "name_en": "Embassy of the People’s Republic of China, Dhaka",
+    "qid": "Q107453110",
+    "type": "embassy"
+  },
+  {
+    "address": "Road No. 53, Plot No. 14, Gulshan",
+    "city": "Dhaka",
+    "country": "Indonesia",
+    "id": "embassy-of-indonesia-dhaka",
+    "name_bn": "ইন্দোনেশিয়ার দূতাবাস, ঢাকা",
+    "name_en": "embassy of Indonesia, Dhaka",
+    "qid": "Q107526574",
+    "type": "embassy"
+  },
+  {
+    "address": "House NE(J) 9, Road 79, Gulshan-2",
+    "city": "Dhaka",
+    "country": "Russia",
+    "id": "embassy-of-russia-in-bangladesh",
+    "name_bn": "বাংলাদেশে রাশিয়ার দূতাবাস",
+    "name_en": "embassy of Russia in Bangladesh",
+    "qid": "Q109923260",
+    "type": "embassy"
+  },
+  {
+    "address": "House CEN (D) #3, Apt.A6, Road#95",
+    "city": "Dhaka",
+    "country": "Kosovo",
+    "id": "embassy-of-kosovo-dhaka",
+    "name_en": "Embassy of Kosovo, Dhaka",
+    "qid": "Q111539432",
+    "type": "embassy"
+  },
+  {
+    "address": "Dhaka 1212, Gulshan 2, Road No. 86, House 12A",
+    "city": "Dhaka",
+    "country": "Poland",
+    "id": "embassy-of-poland-in-dhaka-bangladesh",
+    "name_en": "Embassy of Poland in Dhaka, Bangladesh",
+    "qid": "Q115195885",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Morocco",
+    "id": "embassy-of-morocco-in-bangladesh",
+    "name_en": "embassy of Morocco in Bangladesh",
+    "qid": "Q121770250",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Argentina",
+    "id": "embassy-of-argentina-dhaka",
+    "name_bn": "আর্জেন্টিনা দুতাবাস, ঢাকা",
+    "name_en": "Embassy of Argentina, Dhaka",
+    "qid": "Q122422315",
+    "type": "embassy"
+  },
+  {
+    "address": "House No 10, Road No. 9, Baridhara, Gulshan",
+    "city": "Dhaka",
+    "country": "Afghanistan",
+    "id": "embassy-of-afghanistan-dhaka",
+    "name_en": "Embassy of Afghanistan, Dhaka",
+    "qid": "Q122953964",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "North Korea",
+    "id": "embassy-of-north-korea-dhaka",
+    "name_bn": "উত্তর কোরীয় দূতাবাস, ঢাকা",
+    "name_en": "Embassy of North Korea, Dhaka",
+    "qid": "Q124414961",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Malaysia",
+    "id": "high-commission-of-malaysia-dhaka",
+    "name_en": "High Commission of Malaysia, Dhaka",
+    "qid": "Q136298834",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Ministry of Foreign Affairs of the Socialist Republic of Vietnam",
+    "id": "embassy-of-vietnam-in-bangladesh",
+    "name_en": "Embassy of Vietnam in Bangladesh",
+    "qid": "Q136503556",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka",
+    "country": "Pakistan",
+    "id": "high-commission-of-pakistan-dhaka",
+    "name_en": "High Commission of Pakistan, Dhaka",
+    "qid": "Q137721811",
+    "type": "embassy"
+  },
+  {
+    "city": "Dhaka Division",
+    "country": "Maldives",
+    "id": "high-commission-of-the-maldives-dhaka",
+    "name_bn": "মালদ্বীপের হাই কমিশন, ঢাকা",
+    "name_en": "High Commission of the Maldives, Dhaka",
+    "qid": "Q101887010",
+    "type": "embassy"
+  },
+  {
+    "address": "11 Madani Avenue, Baridhara Diplomatic Enclave, Dhaka 1212",
+    "city": "Dhaka District",
+    "country": "Germany",
+    "id": "embassy-of-germany-bangladesh",
+    "name_bn": "জার্মানির দূতাবাস, ঢাকা",
+    "name_en": "Embassy of Germany, Bangladesh",
+    "qid": "Q24948072",
+    "type": "embassy"
+  },
+  {
+    "address": "United Nations Road, Baridhara, Dhaka",
+    "city": "Dhaka District",
+    "country": "Canada",
+    "id": "high-commission-of-canada-in-bangladesh",
+    "name_en": "High commission of Canada in Bangladesh",
+    "qid": "Q104363866",
+    "type": "embassy"
+  },
+  {
+    "country": "Hungary",
+    "id": "hungarian-embassy-in-dacca",
+    "name_en": "Hungarian embassy in Dacca",
+    "qid": "Q141508546",
+    "type": "embassy"
+  }
+]

@@ -1,0 +1,474 @@
+[
+  {
+    "city": "Dhaka",
+    "id": "bangladesh-institute-of-research-and-rehabilitation-for-diabetes-endocrine-and-metabolic-disorders",
+    "name_bn": "বারডেম",
+    "name_en": "Bangladesh Institute of Research and Rehabilitation for Diabetes, Endocrine and Metabolic Disorders",
+    "qid": "Q4855319",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "mitford-hospital-dhaka",
+    "name_bn": "মিটফোর্ড হাসপাতাল, ঢাকা",
+    "name_en": "Mitford Hospital, Dhaka",
+    "qid": "Q6881560",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-cancer-research-hospital",
+    "name_bn": "জাতীয় ক্যান্সার গবেষণা ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "National Institute of Cancer Research & Hospital",
+    "qid": "Q6973620",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-traumatology-and-orthopedic-rehabilitation",
+    "name_bn": "জাতীয় অর্থোপেডিক হাসপাতাল ও পুনর্বাসন প্রতিষ্ঠান",
+    "name_en": "National Institute of Traumatology and Orthopedic Rehabilitation",
+    "qid": "Q6973746",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "pioneer-dental-college-hospital",
+    "name_en": "Pioneer Dental College & Hospital",
+    "qid": "Q7196681",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "shaheed-suhrawardy-medical-college-hospital",
+    "name_bn": "শহীদ সোহ্রাওয়ার্দী মেডিকেল কলেজ হাসপাতাল",
+    "name_en": "Shaheed Suhrawardy Medical College Hospital",
+    "qid": "Q7461556",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-ear-nose-and-throat-bangladesh",
+    "name_bn": "জাতীয় নাক কান গলা ইনস্টিটিউট",
+    "name_en": "National Institute of Ear, Nose and Throat (Bangladesh)",
+    "qid": "Q14956874",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-diseases-of-the-chest-and-hospital",
+    "name_bn": "জাতীয় বক্ষব্যাধি ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "National Institute of Diseases of the Chest and Hospital",
+    "qid": "Q16895674",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "dhaka-dental-college-and-hospital",
+    "name_bn": "ঢাকা ডেন্টাল কলেজ",
+    "name_en": "Dhaka Dental College and Hospital",
+    "qid": "Q16941201",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "dhaka-shishu-hospital",
+    "name_bn": "ঢাকা শিশু হাসপাতাল",
+    "name_en": "Dhaka Shishu Hospital",
+    "qid": "Q17064609",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "islamia-eye-hospital",
+    "name_bn": "ইস্পাহানী ইসলামিয়া চক্ষু ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "Islamia Eye Hospital",
+    "qid": "Q17065818",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "evercare-hospital-dhaka",
+    "name_bn": "এভারকেয়ার হাসপাতাল ঢাকা",
+    "name_en": "Evercare Hospital Dhaka",
+    "qid": "Q29025023",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-cardiovascular-diseases",
+    "name_bn": "জাতীয় হৃদরোগ ইনস্টিটিউট",
+    "name_en": "National Institute of Cardiovascular Diseases",
+    "qid": "Q30263889",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "dhaka-community-hospital-trust",
+    "name_en": "Dhaka Community Hospital Trust",
+    "qid": "Q30296392",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "combined-military-hospital",
+    "name_bn": "সম্মিলিত সামরিক হাসপাতাল",
+    "name_en": "Combined Military Hospital",
+    "qid": "Q30605914",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-neuroscience",
+    "name_bn": "ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সেস ও হাসপাতাল",
+    "name_en": "National Institute of Neuroscience",
+    "qid": "Q30687293",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-heart-foundation-hospital-research-institute",
+    "name_en": "National Heart Foundation Hospital & Research Institute",
+    "qid": "Q50035486",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-neurosciences-hospital",
+    "name_en": "National Institute of Neurosciences & Hospital",
+    "qid": "Q50035485",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "square-hospital",
+    "name_bn": "স্কয়ার হাসপাতাল",
+    "name_en": "Square Hospital",
+    "qid": "Q50038776",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "universal-medical-college-and-hospital",
+    "name_bn": "ইউনিভার্সেল মেডিকেল কলেজ হাসপাতাল",
+    "name_en": "Universal Medical College and Hospital",
+    "qid": "Q56629183",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "continental-hospital-plc",
+    "name_bn": "কন্টিনেন্টাল হাসপাতাল পিএলসি",
+    "name_en": "Continental Hospital PLC",
+    "qid": "Q65064732",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "kurmitola-general-hospital",
+    "name_bn": "কুর্মিটোলা মাল্টিকেয়ার স্পেশালাইজড হাসপাতাল",
+    "name_en": "Kurmitola General Hospital",
+    "qid": "Q87719223",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "central-police-hospital",
+    "name_bn": "কেন্দ্রীয় পুলিশ হাসপাতাল",
+    "name_en": "Central Police Hospital",
+    "qid": "Q94690349",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "kuwait-bangladesh-friendship-government-hospital",
+    "name_bn": "কুয়েত বাংলাদেশ মৈত্রী সরকারি হাসপাতাল",
+    "name_en": "Kuwait Bangladesh Friendship Government Hospital",
+    "qid": "Q97246150",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-gastroliver-institute-hospital",
+    "name_bn": "জাতীয় গ্যাস্ট্রোলিভার ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "National Gastroliver Institute & Hospital",
+    "qid": "Q106615236",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-institute-of-mental-health-and-hospital",
+    "name_bn": "জাতীয় মানসিক স্বাস্থ্য ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "National Institute of Mental Health and Hospital",
+    "qid": "Q112632470",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "gonoshasthaya-nagar-hospital",
+    "name_bn": "গণস্বাস্থ্য নগর হাসপাতাল",
+    "name_en": "Gonoshasthaya Nagar Hospital",
+    "qid": "Q117467172",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "labaid-specialized-hospital",
+    "name_bn": "ল্যাবএইড বিশেষায়িত হাসপাতাল",
+    "name_en": "Labaid Specialized Hospital",
+    "qid": "Q117467182",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "national-center-for-control-of-rheumatic-fever-heart-disease",
+    "name_bn": "জাতীয় বাতজ্বরজনিত হৃদরোগ নিয়ন্ত্রণ কেন্দ্র",
+    "name_en": "National Center for Control of Rheumatic Fever & Heart Disease",
+    "qid": "Q118080592",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka",
+    "id": "insaf-barakah-kidney-general-hospital",
+    "name_bn": "ইনসাফ বারাকাহ কিডনি ও জেনারেল হাসপাতাল",
+    "name_en": "Insaf Barakah Kidney & General Hospital",
+    "qid": "Q135911231",
+    "type": "hospital"
+  },
+  {
+    "city": "Rajshahi",
+    "id": "rajshahi-medical-college",
+    "name_bn": "রাজশাহী মেডিকেল কলেজ",
+    "name_en": "Rajshahi Medical College",
+    "qid": "Q7286426",
+    "type": "hospital"
+  },
+  {
+    "city": "Chittagong",
+    "id": "bangabandhu-memorial-hospital",
+    "name_bn": "বঙ্গবন্ধু মেমোরিয়াল হাসপাতাল",
+    "name_en": "Bangabandhu Memorial Hospital",
+    "qid": "Q27963935",
+    "type": "hospital"
+  },
+  {
+    "city": "Chittagong",
+    "id": "chittagong-general-hospital",
+    "name_bn": "চট্টগ্রাম জেনারেল হাসপাতাল",
+    "name_en": "Chittagong General Hospital",
+    "qid": "Q37808533",
+    "type": "hospital"
+  },
+  {
+    "city": "Chittagong",
+    "id": "imperial-hospital-limited",
+    "name_bn": "ইমপেরিয়াল হাসপাতাল লিমিটেড",
+    "name_en": "Imperial Hospital Limited",
+    "qid": "Q66819411",
+    "type": "hospital"
+  },
+  {
+    "city": "Chittagong",
+    "id": "chittagong-eye-infirmary-and-training-complex",
+    "name_bn": "চট্টগ্রাম চক্ষু হাসপাতাল ও প্রশিক্ষণ কেন্দ্র",
+    "name_en": "Chittagong Eye Infirmary and Training Complex",
+    "qid": "Q117467777",
+    "type": "hospital"
+  },
+  {
+    "city": "Cumilla",
+    "id": "cumilla-general-hospital",
+    "name_bn": "কুমিল্লা জেনারেল হাসপাতাল",
+    "name_en": "Cumilla General Hospital",
+    "qid": "Q115163367",
+    "type": "hospital"
+  },
+  {
+    "city": "Ghazipur",
+    "id": "sheikh-fazilatunnesa-mujib-memorial-kpj-specialized-hospital-nursing-college",
+    "name_bn": "শেখ ফজিলাতুন্নেছা মুজিব মেমোরিয়াল কেপিজে বিশেষায়িত হাসপাতাল এবং নার্সিং কলেজ",
+    "name_en": "Sheikh Fazilatunnesa Mujib Memorial KPJ Specialized Hospital & Nursing College",
+    "qid": "Q117151960",
+    "type": "hospital"
+  },
+  {
+    "city": "Savar Upazila",
+    "id": "gonoshasthaya-kendra",
+    "name_bn": "গণস্বাস্থ্য কেন্দ্র",
+    "name_en": "Gonoshasthaya Kendra",
+    "qid": "Q58308940",
+    "type": "hospital"
+  },
+  {
+    "city": "Tongi",
+    "id": "shaheed-ahsan-ullah-master-general-hospital",
+    "name_bn": "শহীদ আহসান উল্লাহ মাস্টার জেনারেল হাসপাতাল",
+    "name_en": "Shaheed Ahsan Ullah Master General Hospital",
+    "qid": "Q112224707",
+    "type": "hospital"
+  },
+  {
+    "city": "Barisal Sadar Upazila",
+    "id": "ambia-memorial-hospital-and-diagnostic",
+    "name_bn": "আম্বিয়া মেমোরিয়াল হসপিটাল অ্যান্ড ডায়াগনস্টিক",
+    "name_en": "Ambia Memorial Hospital and Diagnostic",
+    "qid": "Q57647260",
+    "type": "hospital"
+  },
+  {
+    "city": "Barisal Sadar Upazila",
+    "id": "barisal-general-hospital",
+    "name_bn": "বরিশাল জেনারেল হসপিটাল",
+    "name_en": "Barisal General Hospital",
+    "qid": "Q57652518",
+    "type": "hospital"
+  },
+  {
+    "city": "Barisal Sadar Upazila",
+    "id": "rahat-anwar-hospital-barisal",
+    "name_bn": "রাহাত আনোয়ার হাসপাতাল, বরিশাল",
+    "name_en": "Rahat Anwar Hospital, Barisal",
+    "qid": "Q57652582",
+    "type": "hospital"
+  },
+  {
+    "city": "Mirzapur Upazila",
+    "id": "kumudini-hospital",
+    "name_bn": "কুমুদিনী হাসপাতাল",
+    "name_en": "Kumudini Hospital",
+    "qid": "Q96386429",
+    "type": "hospital"
+  },
+  {
+    "city": "Uttara",
+    "id": "ahsania-mission-cancer-and-general-hospital",
+    "name_bn": "আহছানিয়া মিশন ক্যান্সার অ্যান্ড জেনারেল হাসপাতাল",
+    "name_en": "Ahsania Mission Cancer and General Hospital",
+    "qid": "Q136543442",
+    "type": "hospital"
+  },
+  {
+    "city": "Kushtia District",
+    "id": "kusthia-general-hospital",
+    "name_bn": "কুষ্টিয়া জেনারেল হাসপাতাল",
+    "name_en": "Kusthia General Hospital",
+    "qid": "Q125023024",
+    "type": "hospital"
+  },
+  {
+    "city": "Dinajpur District",
+    "id": "lamb-hospital",
+    "name_en": "LAMB Hospital",
+    "qid": "Q14565598",
+    "type": "hospital"
+  },
+  {
+    "city": "Dhaka District",
+    "id": "east-west-medical-college-hospital",
+    "name_bn": "ইস্ট-ওয়েস্ট মেডিকেল কলেজ ও হাসপাতাল",
+    "name_en": "East-West Medical College & Hospital",
+    "qid": "Q31728821",
+    "type": "hospital"
+  },
+  {
+    "city": "Kushtia",
+    "id": "selima-medical-college-and-hospital",
+    "name_bn": "সেলিমা মেডিকেল কলেজ ও হাসপাতাল",
+    "name_en": "Selima Medical College and Hospital",
+    "qid": "Q132714739",
+    "type": "hospital"
+  },
+  {
+    "city": "Hemayetpur",
+    "id": "pabna-mental-hospital",
+    "name_bn": "পাবনা মানসিক হাসপাতাল",
+    "name_en": "Pabna Mental Hospital",
+    "qid": "Q25587819",
+    "type": "hospital"
+  },
+  {
+    "city": "Ramna Thana",
+    "id": "dhaka-medical-college",
+    "name_bn": "ঢাকা মেডিকেল কলেজ",
+    "name_en": "Dhaka Medical College",
+    "qid": "Q1207503",
+    "type": "hospital"
+  },
+  {
+    "city": "Shamoly",
+    "id": "ckd-urology-hospital",
+    "name_bn": "সিকেডি অ্যান্ড ইউরোলজি হসপিটাল",
+    "name_en": "CKD & Urology Hospital",
+    "qid": "Q117218855",
+    "type": "hospital"
+  },
+  {
+    "city": "Tejgaon Industrial Area Thana",
+    "id": "mh-samorita-hospital-medical-college",
+    "name_bn": "এম এইচ শমরিতা মেডিকেল কলেজ",
+    "name_en": "MH Samorita Hospital & Medical College",
+    "qid": "Q138570179",
+    "type": "hospital"
+  },
+  {
+    "id": "mojibunnessa-eye-hospital",
+    "name_en": "Mojibunnessa Eye Hospital",
+    "qid": "Q6895064",
+    "type": "hospital"
+  },
+  {
+    "id": "bangladesh-hospital",
+    "name_bn": "বাংলাদেশ ফিল্ড হাসপাতাল",
+    "name_en": "Bangladesh Hospital",
+    "qid": "Q19873021",
+    "type": "hospital"
+  },
+  {
+    "id": "national-institute-of-burn-and-plastic-surgery",
+    "name_bn": "জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউট",
+    "name_en": "National Institute of Burn and Plastic Surgery",
+    "qid": "Q68280400",
+    "type": "hospital"
+  },
+  {
+    "id": "national-institute-of-ophthalmology-hospital",
+    "name_bn": "জাতীয় চক্ষুবিজ্ঞান ইনস্টিটিউট ও হাসপাতাল",
+    "name_en": "National Institute of Ophthalmology & Hospital",
+    "qid": "Q68319786",
+    "type": "hospital"
+  },
+  {
+    "id": "phyleria-hospital-sayedpur",
+    "name_bn": "ফাইলেরিয়া হাসপাতাল",
+    "name_en": "Phyleria Hospital, Sayedpur",
+    "qid": "Q97252427",
+    "type": "hospital"
+  },
+  {
+    "id": "national-institute-of-kidney-diseases-urology",
+    "name_bn": "জাতীয় কিডনি রোগ ও ইউরোলজি ইনস্টিটিউট",
+    "name_en": "National Institute of Kidney Diseases & Urology",
+    "qid": "Q117858326",
+    "type": "hospital"
+  },
+  {
+    "id": "250-bedded-tb-hospital",
+    "name_bn": "২৫০ শয্যা বিশিষ্ট টিবি হাসপাতাল",
+    "name_en": "250 Bedded TB Hospital",
+    "qid": "Q129338904",
+    "type": "hospital"
+  },
+  {
+    "id": "government-employee-hospital",
+    "name_bn": "সরকারি কর্মচারী হাসপাতাল",
+    "name_en": "Government Employee Hospital",
+    "qid": "Q136149039",
+    "type": "hospital"
+  },
+  {
+    "id": "dhaka-childrens-hospital",
+    "name_en": "Dhaka Children’s Hospital",
+    "qid": "Q136935623",
+    "type": "hospital"
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "iata": "CXB",
+    "icao": "VGCB",
+    "id": "cox-s-bazar-airport",
+    "name_bn": "কক্সবাজার বিমানবন্দর",
+    "name_en": "Cox's Bazar Airport",
+    "qid": "Q1657851",
+    "type": "airport"
+  },
+  {
+    "iata": "SPD",
+    "icao": "VGSD",
+    "id": "saidpur-airport",
+    "name_bn": "সৈয়দপুর বিমানবন্দর",
+    "name_en": "Saidpur Airport",
+    "qid": "Q2875735",
+    "type": "airport"
+  },
+  {
+    "iata": "RJH",
+    "icao": "VGRJ",
+    "id": "shah-makhdum-airport",
+    "name_bn": "শাহ মখদুম বিমানবন্দর",
+    "name_en": "Shah Makhdum Airport",
+    "qid": "Q2875736",
+    "type": "airport"
+  },
+  {
+    "icao": "VGTJ",
+    "id": "tejgaon-airport",
+    "name_bn": "তেজগাঁও বিমানবন্দর",
+    "name_en": "Tejgaon Airport",
+    "qid": "Q3350608",
+    "type": "airport"
+  },
+  {
+    "iata": "ZHM",
+    "icao": "VGSH",
+    "id": "shamshernagar-airport",
+    "name_bn": "শমশেরনগর বিমানবন্দর",
+    "name_en": "Shamshernagar Airport",
+    "qid": "Q11824738",
+    "type": "airport"
+  },
+  {
+    "iata": "CLA",
+    "icao": "VGCM",
+    "id": "comilla-airport",
+    "name_bn": "কুমিল্লা বিমানবন্দর",
+    "name_en": "Comilla Airport",
+    "qid": "Q12692290",
+    "type": "airport"
+  },
+  {
+    "icao": "VGBG",
+    "id": "bogra-airport",
+    "name_bn": "বগুড়া বিমানবন্দর",
+    "name_en": "Bogra Airport",
+    "qid": "Q16843969",
+    "type": "airport"
+  },
+  {
+    "iata": "TKR",
+    "icao": "VGSG",
+    "id": "thakurgaon-stolport",
+    "name_bn": "ঠাকুরগাঁও বিমানবন্দর",
+    "name_en": "Thakurgaon STOLport",
+    "qid": "Q16901467",
+    "type": "airport"
+  },
+  {
+    "city": "Dhaka",
+    "iata": "DAC",
+    "icao": "VGHS",
+    "id": "hazrat-shahjalal-international-airport",
+    "name_bn": "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর",
+    "name_en": "Hazrat Shahjalal International Airport",
+    "qid": "Q30603",
+    "type": "airport"
+  },
+  {
+    "city": "Jashore District",
+    "iata": "JSR",
+    "icao": "VGJR",
+    "id": "jessore-airport",
+    "name_bn": "যশোর বিমানবন্দর",
+    "name_en": "Jessore Airport",
+    "qid": "Q1929029",
+    "type": "airport"
+  },
+  {
+    "city": "Barishal",
+    "iata": "BZL",
+    "icao": "VGBR",
+    "id": "barisal-airport",
+    "name_bn": "বরিশাল বিমানবন্দর",
+    "name_en": "Barisal Airport",
+    "qid": "Q2233185",
+    "type": "airport"
+  },
+  {
+    "city": "Sylhet Division",
+    "iata": "ZYL",
+    "icao": "VGSY",
+    "id": "osmani-international-airport",
+    "name_bn": "ওসমানী আন্তর্জাতিক বিমানবন্দর",
+    "name_en": "Osmani International Airport",
+    "qid": "Q162139",
+    "type": "airport"
+  },
+  {
+    "city": "Patenga",
+    "iata": "CGP",
+    "icao": "VGEG",
+    "id": "shah-amanat-international-airport",
+    "name_bn": "শাহ আমানত আন্তর্জাতিক বিমানবন্দর",
+    "name_en": "Shah Amanat International Airport",
+    "qid": "Q525609",
+    "type": "airport"
+  },
+  {
+    "city": "Ishwardi Upazila",
+    "iata": "IRD",
+    "icao": "VGIS",
+    "id": "ishurdi-airport",
+    "name_bn": "ঈশ্বরদী বিমানবন্দর",
+    "name_en": "Ishurdi Airport",
+    "qid": "Q3017215",
+    "type": "airport"
+  },
+  {
+    "city": "Lalmonirhat District",
+    "icao": "VGLM",
+    "id": "lalmonirhat-airport",
+    "name_bn": "লালমনিরহাট বিমানবন্দর",
+    "name_en": "Lalmonirhat Airport",
+    "qid": "Q10853002",
+    "type": "airport"
+  },
+  {
+    "city": "Sirajganj",
+    "id": "sirajganj-airport",
+    "name_bn": "সিরাজগঞ্জ বিমানবন্দর",
+    "name_en": "Sirajganj Airport",
+    "qid": "Q105594636",
+    "type": "airport"
+  },
+  {
+    "city": "Bajitpur Upazila",
+    "id": "bajitpur-airport",
+    "name_bn": "বাজিতপুর বিমানবন্দর",
+    "name_en": "Bajitpur Airport",
+    "qid": "Q105619671",
+    "type": "airport"
+  },
+  {
+    "id": "dohazari-airfield",
+    "name_bn": "দোহাজারী বিমানঘাটি",
+    "name_en": "Dohazari Airfield",
+    "qid": "Q5288549",
+    "type": "airport"
+  },
+  {
+    "id": "hathazari-airfield",
+    "name_bn": "হাটহাজারী এয়ারফিল্ড",
+    "name_en": "Hathazari Airfield",
+    "qid": "Q5681474",
+    "type": "airport"
+  },
+  {
+    "id": "sandwip",
+    "name_en": "Sandwip",
+    "qid": "Q11824725",
+    "type": "airport"
+  },
+  {
+    "id": "tangail-airport",
+    "name_bn": "টাঙ্গাইল বিমানবন্দর",
+    "name_en": "Tangail Airport",
+    "qid": "Q24944032",
+    "type": "airport"
+  }
+]

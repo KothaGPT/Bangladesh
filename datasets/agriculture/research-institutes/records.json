@@ -1,0 +1,197 @@
+[
+  {
+    "city": "Dhaka",
+    "id": "bangladesh-agricultural-research-institute",
+    "name_bn": "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Agricultural Research Institute",
+    "qid": "Q4855260",
+    "type": "research_institute"
+  },
+  {
+    "city": "Dhaka",
+    "id": "bangladesh-rice-research-institute",
+    "name_bn": "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Rice Research Institute",
+    "qid": "Q4855372",
+    "type": "research_institute"
+  },
+  {
+    "city": "Dhaka",
+    "id": "bangladesh-livestock-research-institute",
+    "name_bn": "বাংলাদেশ প্রাণিসম্পদ গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Livestock Research Institute",
+    "qid": "Q28225311",
+    "type": "research_institute"
+  },
+  {
+    "city": "Noakhali District",
+    "id": "agriculture-training-institute",
+    "name_bn": "কৃষি প্রশিক্ষণ ইনস্টিটিউট",
+    "name_en": "Agriculture Training Institute",
+    "qid": "Q16058241",
+    "type": "research_institute"
+  },
+  {
+    "city": "Rajshahi",
+    "id": "bangladesh-sericulture-research-and-training-institute",
+    "name_bn": "বাংলাদেশ রেশম চাষ গবেষণা ও প্রশিক্ষণ ইনস্টিটিউট",
+    "name_en": "Bangladesh Sericulture Research and Training Institute",
+    "qid": "Q30266916",
+    "type": "research_institute"
+  },
+  {
+    "city": "Rajshahi",
+    "id": "basanta-kumar-agricultural-institute",
+    "name_bn": "বসন্তকুমার এগ্রিকালচারাল ইন্সটিটিউট",
+    "name_en": "Basanta Kumar Agricultural Institute",
+    "qid": "Q31725691",
+    "type": "research_institute"
+  },
+  {
+    "city": "Rangpur",
+    "id": "agriculture-training-institute-tajhat-rangpur",
+    "name_bn": "কৃষি প্রশিক্ষণ ইনস্টিটিউট, তাজহাট, রংপুর",
+    "name_en": "Agriculture Training Institute, Tajhat, Rangpur",
+    "qid": "Q131424498",
+    "type": "research_institute"
+  },
+  {
+    "city": "Mymensingh",
+    "id": "bangladesh-fisheries-research-institute",
+    "name_bn": "বাংলাদেশ মৎস্য গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Fisheries Research Institute",
+    "qid": "Q28225298",
+    "type": "research_institute"
+  },
+  {
+    "city": "Khagrachari",
+    "id": "khagrachari-hill-district-council-horticulture-park",
+    "name_bn": "খাগড়াছড়ি পার্বত্য জেলা পরিষদ হর্টিকালচার পার্ক",
+    "name_en": "Khagrachari Hill District Council Horticulture Park",
+    "qid": "Q66722634",
+    "type": "research_institute"
+  },
+  {
+    "city": "Khagrachari",
+    "id": "khagrachari-hill-district-council-horticulture-park-lake",
+    "name_bn": "খাগড়াছড়ি পার্বত্য জেলা পরিষদ হর্টিকালচার পার্ক লেক",
+    "name_en": "Khagrachari Hill District Council Horticulture Park Lake",
+    "qid": "Q66753130",
+    "type": "research_institute"
+  },
+  {
+    "city": "Raipur Upazila",
+    "id": "raipur-fish-hatchery-and-training-centre",
+    "name_bn": "রায়পুর মৎস্য প্রজনন ও প্রশিক্ষণ কেন্দ্র",
+    "name_en": "Raipur Fish Hatchery and Training Centre",
+    "qid": "Q7285041",
+    "type": "research_institute"
+  },
+  {
+    "city": "Ishwardi Upazila",
+    "id": "bangladesh-sugarcrop-research-institute",
+    "name_bn": "বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Sugarcrop Research Institute",
+    "qid": "Q28172888",
+    "type": "research_institute"
+  },
+  {
+    "city": "Raozan Upazila",
+    "id": "upazila-livestock-development-center",
+    "name_en": "Upazila Livestock Development Center",
+    "qid": "Q61640744",
+    "type": "research_institute"
+  },
+  {
+    "city": "Gaibandha Sadar Upazila",
+    "id": "institute-of-livestock-science-and-technology-gaibandha",
+    "name_bn": "ইনস্টিটিউট অব লাইভস্টক সায়েন্স এন্ড টেকনোলজি, আইএলএসটি, গাইবান্ধা",
+    "name_en": "Institute of Livestock Science and Technology, Gaibandha",
+    "qid": "Q131904818",
+    "type": "research_institute"
+  },
+  {
+    "id": "bangladesh-marine-fisheries-academy",
+    "name_bn": "বাংলাদেশ মেরিন ফিশারিজ একাডেমি",
+    "name_en": "Bangladesh Marine Fisheries Academy",
+    "qid": "Q4855343",
+    "type": "research_institute"
+  },
+  {
+    "id": "fish-museum-biodiversity-center",
+    "name_bn": "ফিশ মিউজিয়াম এন্ড বায়োডাইভার্সিটি সেন্টার",
+    "name_en": "Fish Museum & Biodiversity Center",
+    "qid": "Q5454552",
+    "type": "research_institute"
+  },
+  {
+    "id": "bangladesh-agricultural-research-council",
+    "name_bn": "বাংলাদেশ কৃষি গবেষণা কাউন্সিল",
+    "name_en": "Bangladesh Agricultural Research Council",
+    "qid": "Q13058847",
+    "type": "research_institute"
+  },
+  {
+    "id": "bangladesh-institute-of-nuclear-agriculture",
+    "name_bn": "বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Institute of Nuclear Agriculture",
+    "qid": "Q17015338",
+    "type": "research_institute"
+  },
+  {
+    "id": "bangladesh-jute-research-institute",
+    "name_bn": "বাংলাদেশ পাট গবেষণা ইনস্টিটিউট",
+    "name_en": "Bangladesh Jute Research Institute",
+    "qid": "Q28172791",
+    "type": "research_institute"
+  },
+  {
+    "id": "bangladesh-agricultural-development-corporation",
+    "name_bn": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন",
+    "name_en": "Bangladesh Agricultural Development Corporation",
+    "qid": "Q28225356",
+    "type": "research_institute"
+  },
+  {
+    "id": "soil-resources-development-institute",
+    "name_bn": "মৃত্তিকা সম্পদ উন্নয়ন ইনস্টিটিউট",
+    "name_en": "Soil Resources Development Institute",
+    "qid": "Q28225442",
+    "type": "research_institute"
+  },
+  {
+    "id": "national-agriculture-training-academy",
+    "name_bn": "জাতীয় কৃষি প্রশিক্ষণ একাডেমি",
+    "name_en": "National Agriculture Training Academy",
+    "qid": "Q39049243",
+    "type": "research_institute"
+  },
+  {
+    "id": "jute-diversification-promotion-centre",
+    "name_bn": "জুট ডাইভারসিফিকেশন প্রমোশন সেন্টার",
+    "name_en": "Jute Diversification Promotion Centre",
+    "qid": "Q48731478",
+    "type": "research_institute"
+  },
+  {
+    "id": "saarc-agriculture-centre",
+    "name_bn": "সার্ক কৃষি কেন্দ্র",
+    "name_en": "SAARC Agriculture Centre",
+    "qid": "Q67988647",
+    "type": "research_institute"
+  },
+  {
+    "id": "bcs-livestock-academy",
+    "name_bn": "বিসিএস লাইভস্টক একাডেমি",
+    "name_en": "BCS Livestock Academy",
+    "qid": "Q117466271",
+    "type": "research_institute"
+  },
+  {
+    "id": "fisheries-training-academy",
+    "name_bn": "মৎস্য প্রশিক্ষণ একাডেমি",
+    "name_en": "Fisheries Training Academy",
+    "qid": "Q117466290",
+    "type": "research_institute"
+  }
+]

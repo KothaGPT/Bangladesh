@@ -1,0 +1,139 @@
+[
+  {
+    "city": "Madaripur District",
+    "id": "charmuguria-eco-park",
+    "name_bn": "চরমুগুরিয়া ইকোপার্ক",
+    "name_en": "Charmuguria Eco-Park",
+    "qid": "Q63213189",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Chittagong",
+    "id": "chittagong-zoo",
+    "name_bn": "চট্টগ্রাম চিড়িয়াখানা",
+    "name_en": "Chittagong Zoo",
+    "qid": "Q18987429",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Chittagong",
+    "id": "foy-s-lake-concord",
+    "name_bn": "ফয়েজ লেক কনকর্ড",
+    "name_en": "Foy's Lake Concord",
+    "qid": "Q60749703",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Dhaka Division",
+    "id": "masjid-al-mustafa",
+    "name_bn": "মসজিদ আল মুস্তফা",
+    "name_en": "Masjid Al Mustafa",
+    "qid": "Q129652137",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Rangunia Upazila",
+    "id": "aviary-and-eco-park-rangunia-chittagong",
+    "name_bn": "এভিয়ারী ও ইকো-পার্ক, রাঙ্গুনিয়া, চট্টগ্রাম",
+    "name_en": "Aviary and Eco-Park, Rangunia, Chittagong",
+    "qid": "Q55232280",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Kazirbag Union",
+    "id": "kazirbag-eco-park",
+    "name_bn": "কাজিরবাগ ইকো পার্ক",
+    "name_en": "Kazirbag Eco-Park",
+    "qid": "Q105064633",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Thanchi Upazila",
+    "id": "tama-tungi",
+    "name_bn": "তমা তুঙ্গী",
+    "name_en": "Tama Tungi",
+    "qid": "Q113681620",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Cox's Bazar",
+    "id": "radiant-fish-world",
+    "name_bn": "রেডিয়েন্ট ফিশ ওয়ার্ল্ড",
+    "name_en": "Radiant Fish World",
+    "qid": "Q55232305",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Rangpur",
+    "id": "vinnyajagat",
+    "name_bn": "ভিন্নজগৎ",
+    "name_en": "Vinnyajagat",
+    "qid": "Q60523244",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Gazipur District",
+    "id": "gazipur-safari-park",
+    "name_bn": "গাজীপুর সাফারি পার্ক",
+    "name_en": "Gazipur Safari Park",
+    "qid": "Q16345864",
+    "type": "tourist_attraction"
+  },
+  {
+    "city": "Bakshiganj Upazila",
+    "id": "lauchapra-leisure-center",
+    "name_bn": "লাউচাপড়া অবকাশ কেন্দ্র",
+    "name_en": "Lauchapra Leisure Center",
+    "qid": "Q141827131",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "bangladesh-national-zoo",
+    "name_bn": "বাংলাদেশ জাতীয় চিড়িয়াখানা",
+    "name_en": "Bangladesh National Zoo",
+    "qid": "Q3350326",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "dulhazra-safari-park",
+    "name_bn": "ডুলাহাজারা সাফারি পার্ক",
+    "name_en": "Dulhazra Safari Park",
+    "qid": "Q5313401",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "recreation-park-and-rangpur-zoo",
+    "name_bn": "রংপুর চিড়িয়াখানা",
+    "name_en": "Recreation Park and Rangpur Zoo",
+    "qid": "Q13059506",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "nandan-park",
+    "name_bn": "নন্দন পার্ক",
+    "name_en": "Nandan Park",
+    "qid": "Q25587058",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "fantasy-kingdom",
+    "name_bn": "ফ্যান্টাসি কিংডম",
+    "name_en": "Fantasy Kingdom",
+    "qid": "Q25587062",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "comilla-zoo-and-botanical-garden",
+    "name_bn": "কুমিল্লা চিড়িয়াখানা ও বোটানিক্যাল গার্ডেন",
+    "name_en": "Comilla Zoo and Botanical Garden",
+    "qid": "Q29025197",
+    "type": "tourist_attraction"
+  },
+  {
+    "id": "dibir-haor",
+    "name_bn": "ডিবির হাওর",
+    "name_en": "Dibir Haor",
+    "qid": "Q64585021",
+    "type": "tourist_attraction"
+  }
+]

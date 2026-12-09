@@ -1,0 +1,2283 @@
+[
+  {
+    "city": "Dhaka",
+    "id": "anwer-khan-modern-university",
+    "name_bn": "আনোয়ার খান মডার্ন ইউনিভার্সিটি",
+    "name_en": "Anwer Khan Modern University",
+    "qid": "Q110734899",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2026,
+    "id": "dhaka-central-university",
+    "name_bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটি",
+    "name_en": "Dhaka Central University",
+    "qid": "Q133289082",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2025,
+    "id": "grameen-university",
+    "name_bn": "গ্রামীন ইউনিভার্সিটি",
+    "name_en": "Grameen University",
+    "qid": "Q133316400",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "southeast-university",
+    "name_bn": "সাউথইস্ট ইউনিভার্সিটি",
+    "name_en": "Southeast University",
+    "qid": "Q7569402",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1994,
+    "id": "stamford-university-bangladesh",
+    "name_bn": "স্টামফোর্ড বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Stamford University Bangladesh",
+    "qid": "Q7597417",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "state-university-of-bangladesh",
+    "name_bn": "স্টেট ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "State University of Bangladesh",
+    "qid": "Q7603604",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "united-international-university",
+    "name_bn": "ইউনাইটেড ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "United International University",
+    "qid": "Q7887878",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1996,
+    "id": "university-of-asia-pacific",
+    "name_bn": "ইউনিভার্সিটি অব এশিয়া প্যাসিফিক",
+    "name_en": "University of Asia Pacific",
+    "qid": "Q7895090",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "university-of-development-alternative",
+    "name_bn": "ইউনিভার্সিটি অব ডেভেলপমেন্ট অল্টারনেটিভ",
+    "name_en": "University of Development Alternative",
+    "qid": "Q7895340",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "university-of-information-technology-and-sciences",
+    "name_bn": "ইউনিভার্সিটি অব ইনফরমেশন টেকনোলজি অ্যান্ড সায়েন্সেস",
+    "name_en": "University of Information Technology and Sciences",
+    "qid": "Q7895551",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "university-of-liberal-arts-bangladesh",
+    "name_bn": "ইউনিভার্সিটি অব লিবারেল আর্টস বাংলাদেশ",
+    "name_en": "University of Liberal Arts Bangladesh",
+    "qid": "Q7895627",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "id": "university-of-south-asia-bangladesh",
+    "name_bn": "ইউনিভার্সিটি অব সাউথ এশিয়া",
+    "name_en": "University of South Asia, Bangladesh",
+    "qid": "Q7896313",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "uttara-university",
+    "name_bn": "উত্তরা ইউনিভার্সিটি",
+    "name_en": "Uttara University",
+    "qid": "Q7903384",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "victoria-university-of-bangladesh",
+    "name_bn": "ভিক্টোরিয়া ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "Victoria University of Bangladesh",
+    "qid": "Q7927115",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1998,
+    "id": "world-university-of-bangladesh",
+    "name_bn": "ওয়ার্ল্ড ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "World University of Bangladesh",
+    "qid": "Q8036384",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2013,
+    "id": "notre-dame-university-bangladesh",
+    "name_bn": "নটর ডেম বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Notre Dame University Bangladesh",
+    "qid": "Q18601435",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "bangladesh-university-of-health-sciences",
+    "name_bn": "বাংলাদেশ ইউনিভার্সিটি অব হেল্থ সায়েন্সেস",
+    "name_en": "Bangladesh University of Health Sciences",
+    "qid": "Q30260326",
+    "type": "university"
+  },
+  {
+    "city": "Satkhira District",
+    "id": "satkhira-university-of-science-and-technology",
+    "name_bn": "সাতক্ষীরা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Satkhira University of Science and Technology",
+    "qid": "Q126901442",
+    "type": "university"
+  },
+  {
+    "city": "Savar Upazila",
+    "founded_year": 2023,
+    "id": "international-islami-university-of-science-and-technology-bangladesh",
+    "name_bn": "ইন্টারন্যাশনাল ইসলামী ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি, বাংলাদেশ",
+    "name_en": "International Islami University of Science and Technology Bangladesh",
+    "qid": "Q126974891",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1876,
+    "id": "bangladesh-university-of-engineering-and-technology",
+    "name_bn": "বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh University of Engineering and Technology",
+    "qid": "Q506330",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1921,
+    "id": "university-of-dhaka",
+    "name_bn": "ঢাকা বিশ্ববিদ্যালয়",
+    "name_en": "University of Dhaka",
+    "qid": "Q1480421",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2008,
+    "id": "aeronautical-college-of-bangladesh",
+    "name_bn": "এ্যারোনটিকাল কলেজ অব বাংলাদেশ",
+    "name_en": "Aeronautical College of Bangladesh",
+    "qid": "Q4688352",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1965,
+    "id": "bangladesh-medical-university",
+    "name_bn": "বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Medical University",
+    "qid": "Q4855005",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1972,
+    "id": "bangladesh-college-of-physicians-and-surgeons",
+    "name_bn": "বাংলাদেশ কলেজ অব ফিজিশিয়ানস এন্ড সার্জনস",
+    "name_en": "Bangladesh College of Physicians and Surgeons",
+    "qid": "Q4855286",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1992,
+    "id": "bangladesh-open-university",
+    "name_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Open University",
+    "qid": "Q4855358",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1921,
+    "id": "bangladesh-university-of-textiles",
+    "name_bn": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh University of Textiles",
+    "qid": "Q4855391",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2008,
+    "id": "bangladesh-university-of-professionals",
+    "name_bn": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস্",
+    "name_en": "Bangladesh University of Professionals",
+    "qid": "Q4855392",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "id": "college-of-aviation-technology",
+    "name_bn": "কলেজ অব এভিয়েশন টেকনোলজি",
+    "name_en": "College of Aviation & Technology",
+    "qid": "Q5146648",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1954,
+    "id": "government-physical-education-college-dhaka",
+    "name_bn": "সরকারি শারীরিক শিক্ষা কলেজ, ঢাকা",
+    "name_en": "Government Physical Education College, Dhaka",
+    "qid": "Q5589029",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1993,
+    "id": "independent-university-bangladesh",
+    "name_bn": "ইন্ডিপেন্ডেন্ট বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Independent University, Bangladesh",
+    "qid": "Q6017353",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "id": "the-institute-of-cost-and-management-accountants-of-bangladesh",
+    "name_bn": "দি ইনস্টিটিউট অব কস্ট অ্যান্ড ম্যানেজমেন্ট একাউন্টেন্টস অব বাংলাদেশ",
+    "name_en": "The Institute of Cost and Management Accountants of Bangladesh",
+    "qid": "Q6040179",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1991,
+    "id": "international-university-of-business-agriculture-and-technology",
+    "name_bn": "ইন্টারন্যাশনাল ইউনিভার্সিটি অব বিজনেস এগ্রিকালচার অ্যান্ড টেকনোলজি",
+    "name_en": "International University of Business Agriculture and Technology",
+    "qid": "Q6054154",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1863,
+    "id": "jagannath-university",
+    "name_bn": "জগন্নাথ বিশ্ববিদ্যালয়",
+    "name_en": "Jagannath University",
+    "qid": "Q6122176",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "id": "jamia-rahmania-arabia",
+    "name_bn": "জামিয়া রাহমানিয়া আরাবিয়া",
+    "name_en": "Jamia Rahmania Arabia",
+    "qid": "Q6146448",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1956,
+    "id": "jamia-shariyyah-malibagh-dhaka",
+    "name_bn": "জামিয়া শরইয়্যাহ মালিবাগ, ঢাকা",
+    "name_en": "Jamia Shariyyah Malibagh, Dhaka",
+    "qid": "Q6146455",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1992,
+    "id": "north-south-university",
+    "name_bn": "নর্থ সাউথ বিশ্ববিদ্যালয়",
+    "name_en": "North South University",
+    "qid": "Q7056796",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "northern-university-bangladesh",
+    "name_bn": "নর্দান ইউনিভার্সিটি বাংলাদেশ",
+    "name_en": "Northern University Bangladesh",
+    "qid": "Q7059096",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1996,
+    "id": "the-people-s-university-of-bangladesh",
+    "name_bn": "দ্য পিপলস ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "The People's University of Bangladesh",
+    "qid": "Q7165808",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "id": "police-staff-college-bangladesh",
+    "name_bn": "পুলিশ স্টাফ কলেজ",
+    "name_en": "Police Staff College, Bangladesh",
+    "qid": "Q7209508",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "presidency-university",
+    "name_bn": "প্রেসিডেন্সি ইউনিভার্সিটি",
+    "name_en": "Presidency University",
+    "qid": "Q7241089",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2002,
+    "id": "prime-university",
+    "name_bn": "প্রাইম বিশ্ববিদ্যালয়",
+    "name_en": "Prime University",
+    "qid": "Q7243360",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "primeasia-university",
+    "name_bn": "প্রাইম এশিয়া বিশ্ববিদ্যালয়",
+    "name_en": "Primeasia University",
+    "qid": "Q7243384",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 1996,
+    "id": "queens-university",
+    "name_bn": "কুইন্স বিশ্ববিদ্যালয়",
+    "name_en": "Queens University",
+    "qid": "Q7270828",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2003,
+    "id": "shanto-mariam-university-of-creative-technology",
+    "name_bn": "শান্ত-মারিয়াম ইউনিভার্সিটি অব ক্রিয়েটিভ টেকনোলজি",
+    "name_en": "Shanto-Mariam University of Creative Technology",
+    "qid": "Q7489095",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka",
+    "founded_year": 2001,
+    "id": "sher-e-bangla-agricultural-university",
+    "name_bn": "শেরেবাংলা কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Sher-e-Bangla Agricultural University",
+    "qid": "Q7494600",
+    "type": "university"
+  },
+  {
+    "city": "Barishal",
+    "founded_year": 2016,
+    "id": "university-of-global-village",
+    "name_bn": "ইউনিভার্সিটি অব গ্লোবাল ভিলেজ",
+    "name_en": "University of Global Village",
+    "qid": "Q92740441",
+    "type": "university"
+  },
+  {
+    "city": "Pirojpur District",
+    "founded_year": 2022,
+    "id": "pirojpur-science-and-technology-university",
+    "name_bn": "পিরোজপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Pirojpur Science and Technology University",
+    "qid": "Q119496124",
+    "type": "university"
+  },
+  {
+    "city": "Chapai Nawabganj",
+    "id": "exim-bank-agricultural-university-bangladesh",
+    "name_bn": "এক্সিম ব্যাংক কৃষি বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Exim Bank Agricultural University Bangladesh",
+    "qid": "Q27037326",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 2015,
+    "id": "northern-university-of-business-and-technology-khulna",
+    "name_bn": "নর্দান ইউনিভার্সিটি অব বিজনেস অ্যান্ড টেকনোলোজি খুলনা",
+    "name_en": "Northern University of Business and Technology Khulna",
+    "qid": "Q56649378",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "id": "khulna-city-medical-college-hospital",
+    "name_bn": "খুলনা সিটি মেডিকেল কলেজ ও হাসপাতাল",
+    "name_en": "Khulna City Medical College Hospital",
+    "qid": "Q121878808",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "id": "bangladesh-army-university-of-science-technology-khulna",
+    "name_bn": "বাংলাদেশ সেনাবাহিনী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়, খুলনা",
+    "name_en": "Bangladesh Army University of Science & Technology, Khulna",
+    "qid": "Q134550052",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 1991,
+    "id": "khulna-university",
+    "name_bn": "খুলনা বিশ্ববিদ্যালয়",
+    "name_en": "Khulna University",
+    "qid": "Q13057681",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 2012,
+    "id": "north-western-university",
+    "name_bn": "নর্থ ওয়েস্টার্ন বিশ্ববিদ্যালয়",
+    "name_en": "North Western University",
+    "qid": "Q19894846",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 1963,
+    "id": "khulna-polytechnic-institute",
+    "name_bn": "খুলনা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Khulna Polytechnic Institute",
+    "qid": "Q28225217",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 1953,
+    "id": "khulna-government-girls-college",
+    "name_bn": "খুলনা সরকারি মহিলা কলেজ",
+    "name_en": "Khulna Government Girls College",
+    "qid": "Q47297031",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi",
+    "founded_year": 2012,
+    "id": "varendra-university",
+    "name_bn": "বরেন্দ্র বিশ্ববিদ্যালয়",
+    "name_en": "Varendra University",
+    "qid": "Q16345900",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi",
+    "founded_year": 2015,
+    "id": "bangladesh-army-university-of-engineering-technology",
+    "name_bn": "বাংলাদেশ সেনাবাহিনী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Army University of Engineering & Technology",
+    "qid": "Q19364994",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi",
+    "founded_year": 2013,
+    "id": "north-bengal-international-university",
+    "name_bn": "নর্থ বেঙ্গল ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "North Bengal International University",
+    "qid": "Q31725695",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram Division",
+    "founded_year": 1962,
+    "id": "chittagong-polytechnic-institute",
+    "name_bn": "চট্টগ্রাম পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Chittagong Polytechnic Institute",
+    "qid": "Q13057811",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram Division",
+    "founded_year": 2016,
+    "id": "chittagong-medical-university",
+    "name_bn": "চট্টগ্রাম মেডিকেল বিশ্ববিদ্যালয়",
+    "name_en": "Chittagong Medical University",
+    "qid": "Q19891182",
+    "type": "university"
+  },
+  {
+    "city": "Shariatpur District",
+    "founded_year": 2012,
+    "id": "z-h-sikder-university-of-science-technology",
+    "name_bn": "জেড এইচ সিকদার বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Z. H. Sikder University of Science & Technology",
+    "qid": "Q56661716",
+    "type": "university"
+  },
+  {
+    "city": "Shariatpur District",
+    "id": "shariatpur-agricultural-university",
+    "name_bn": "শরীয়তপুর কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Shariatpur Agricultural University",
+    "qid": "Q119495558",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "id": "navy-medical-college-chattogram",
+    "name_bn": "নেভি মেডিকেল কলেজ, চট্টগ্রাম",
+    "name_en": "Navy Medical College, Chattogram",
+    "qid": "Q137391426",
+    "type": "university"
+  },
+  {
+    "city": "Rangpur",
+    "id": "rangpur-carmichael-university",
+    "name_bn": "রংপুর কারমাইকেল বিশ্ববিদ্যালয়",
+    "name_en": "Rangpur Carmichael University",
+    "qid": "Q124152944",
+    "type": "university"
+  },
+  {
+    "city": "Rangpur",
+    "founded_year": 2023,
+    "id": "teesta-university",
+    "name_bn": "তিস্তা ইউনিভার্সিটি",
+    "name_en": "Teesta University",
+    "qid": "Q124653604",
+    "type": "university"
+  },
+  {
+    "city": "Bandarban",
+    "founded_year": 2019,
+    "id": "bandarban-university",
+    "name_bn": "বান্দরবান বিশ্ববিদ্যালয়",
+    "name_en": "Bandarban University",
+    "qid": "Q126007885",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "founded_year": 1998,
+    "id": "southern-university-bangladesh",
+    "name_bn": "সাউদার্ন ইউনিভার্সিটি বাংলাদেশ",
+    "name_en": "Southern University, Bangladesh",
+    "qid": "Q7570573",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "founded_year": 1966,
+    "id": "university-of-chittagong",
+    "name_bn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+    "name_en": "University of Chittagong",
+    "qid": "Q7895267",
+    "type": "university"
+  },
+  {
+    "city": "Lakshmipur District",
+    "id": "lakshmipur-science-and-technology-university",
+    "name_bn": "লক্ষ্মীপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Lakshmipur Science and Technology University",
+    "qid": "Q83834416",
+    "type": "university"
+  },
+  {
+    "city": "Meherpur District",
+    "id": "meherpur-university",
+    "name_bn": "মেহেরপুর বিশ্ববিদ্যালয়",
+    "name_en": "Meherpur University",
+    "qid": "Q118115730",
+    "type": "university"
+  },
+  {
+    "city": "Barishal",
+    "founded_year": 2011,
+    "id": "university-of-barishal",
+    "name_bn": "বরিশাল বিশ্ববিদ্যালয়",
+    "name_en": "University of Barishal",
+    "qid": "Q7895110",
+    "type": "university"
+  },
+  {
+    "city": "Barguna District",
+    "founded_year": 2006,
+    "id": "barguna-polytechnic-institute",
+    "name_bn": "বরগুনা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Barguna Polytechnic Institute",
+    "qid": "Q16345893",
+    "type": "university"
+  },
+  {
+    "city": "Feni District",
+    "founded_year": 2012,
+    "id": "feni-university",
+    "name_bn": "ফেনী বিশ্ববিদ্যালয়",
+    "name_en": "Feni University",
+    "qid": "Q25586181",
+    "type": "university"
+  },
+  {
+    "city": "Faridpur District",
+    "founded_year": 2013,
+    "id": "times-university-bangladesh",
+    "name_bn": "টাইমস বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Times University Bangladesh",
+    "qid": "Q56653680",
+    "type": "university"
+  },
+  {
+    "city": "Bogura District",
+    "founded_year": 2025,
+    "id": "bogura-science-and-technology-university",
+    "name_bn": "বগুড়া বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Bogura Science and Technology University",
+    "qid": "Q83833463",
+    "type": "university"
+  },
+  {
+    "city": "Kushtia District",
+    "founded_year": 1964,
+    "id": "kushtia-polytechnic-institute",
+    "name_bn": "কুষ্টিয়া পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Kushtia Polytechnic Institute",
+    "qid": "Q17153843",
+    "type": "university"
+  },
+  {
+    "city": "Rangpur",
+    "founded_year": 1882,
+    "id": "rangpur-polytechnic-institute",
+    "name_bn": "রংপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Rangpur Polytechnic Institute",
+    "qid": "Q21609747",
+    "type": "university"
+  },
+  {
+    "city": "Uttara",
+    "founded_year": 2016,
+    "id": "tagore-university-of-creative-arts",
+    "name_bn": "রবীন্দ্র সৃজনকলা বিশ্ববিদ্যালয়",
+    "name_en": "Tagore University of Creative Arts",
+    "qid": "Q110477496",
+    "type": "university"
+  },
+  {
+    "city": "Thakurgaon District",
+    "id": "thakurgaon-university",
+    "name_bn": "ঠাকুরগাঁও বিশ্ববিদ্যালয়",
+    "name_en": "Thakurgaon University",
+    "qid": "Q119495408",
+    "type": "university"
+  },
+  {
+    "city": "Madarganj Upazila",
+    "founded_year": 1967,
+    "id": "madarganj-abdul-ali-mirza-kasem-kamil-madrasah",
+    "name_bn": "মাদারগঞ্জ আব্দুল আলী মির্জা কাসেম কামিল মাদরাসা",
+    "name_en": "Madarganj Abdul Ali Mirza Kasem Kamil Madrasah",
+    "qid": "Q134479313",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 1995,
+    "id": "sylhet-agricultural-university",
+    "name_bn": "সিলেট কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Sylhet Agricultural University",
+    "qid": "Q7660557",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 2001,
+    "id": "sylhet-international-university",
+    "name_bn": "সিলেট ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Sylhet International University",
+    "qid": "Q7660563",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 2012,
+    "id": "north-east-university-bangladesh",
+    "name_bn": "নর্থ ইস্ট ইউনিভার্সিটি বাংলাদেশ",
+    "name_en": "North East University Bangladesh",
+    "qid": "Q16895923",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2013,
+    "id": "fareast-international-university",
+    "name_bn": "ফারইস্ট ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Fareast International University",
+    "qid": "Q28225457",
+    "type": "university"
+  },
+  {
+    "city": "Manikganj District",
+    "founded_year": 2015,
+    "id": "npi-university-of-bangladesh",
+    "name_bn": "এনপিআই ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "NPI University of Bangladesh",
+    "qid": "Q55394426",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "id": "sylhet-medical-university",
+    "name_bn": "সিলেট মেডিকেল বিশ্ববিদ্যালয়, সিলেট",
+    "name_en": "Sylhet Medical University",
+    "qid": "Q59599473",
+    "type": "university"
+  },
+  {
+    "city": "Kishoreganj District",
+    "founded_year": 2021,
+    "id": "kishoreganj-university",
+    "name_bn": "কিশোরগঞ্জ বিশ্ববিদ্যালয়",
+    "name_en": "Kishoreganj University",
+    "qid": "Q86502559",
+    "type": "university"
+  },
+  {
+    "city": "Naogaon District",
+    "id": "naogaon-university",
+    "name_bn": "নওগাঁ বিশ্ববিদ্যালয়",
+    "name_en": "Naogaon University",
+    "qid": "Q119495237",
+    "type": "university"
+  },
+  {
+    "city": "Narayanganj District",
+    "id": "narayanganj-science-and-technology-university",
+    "name_bn": "নারায়ণগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Narayanganj Science and Technology University",
+    "qid": "Q130702769",
+    "type": "university"
+  },
+  {
+    "city": "Khulna",
+    "founded_year": 1969,
+    "id": "khulna-university-of-engineering-technology",
+    "name_bn": "খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Khulna University of Engineering & Technology",
+    "qid": "Q6402929",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi",
+    "founded_year": 1954,
+    "id": "university-of-rajshahi",
+    "name_bn": "রাজশাহী বিশ্ববিদ্যালয়",
+    "name_en": "University of Rajshahi",
+    "qid": "Q3350920",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi",
+    "founded_year": 1964,
+    "id": "rajshahi-university-of-engineering-technology",
+    "name_bn": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Rajshahi University of Engineering & Technology",
+    "qid": "Q7286433",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "founded_year": 2008,
+    "id": "asian-university-for-women",
+    "name_bn": "এশিয়ান ইউনিভার্সিটি ফর উইমেন",
+    "name_en": "Asian University for Women",
+    "qid": "Q4806765",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "founded_year": 1968,
+    "id": "chittagong-university-of-engineering-technology",
+    "name_bn": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Chittagong University of Engineering & Technology",
+    "qid": "Q4989145",
+    "type": "university"
+  },
+  {
+    "city": "Chittagong",
+    "founded_year": 2006,
+    "id": "chittagong-veterinary-and-animal-sciences-university",
+    "name_bn": "চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয়",
+    "name_en": "Chittagong Veterinary and Animal Sciences University",
+    "qid": "Q5102412",
+    "type": "university"
+  },
+  {
+    "city": "Brahmanbaria",
+    "founded_year": 1914,
+    "id": "jamia-islamia-yunusia",
+    "name_bn": "জামিয়া ইসলামিয়া ইউনুছিয়া মাদ্রাসা, ব্রাহ্মণবাড়িয়া",
+    "name_en": "Jamia Islamia Yunusia",
+    "qid": "Q6146416",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 1987,
+    "id": "shahjalal-university-of-science-and-technology",
+    "name_bn": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Shahjalal University of Science and Technology",
+    "qid": "Q5233952",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 2001,
+    "id": "leading-university",
+    "name_bn": "লিডিং ইউনিভার্সিটি",
+    "name_en": "Leading University",
+    "qid": "Q6508745",
+    "type": "university"
+  },
+  {
+    "city": "Sylhet",
+    "founded_year": 2003,
+    "id": "metropolitan-university",
+    "name_bn": "মেট্রোপলিটন ইউনিভার্সিটি",
+    "name_en": "Metropolitan University",
+    "qid": "Q6825298",
+    "type": "university"
+  },
+  {
+    "city": "Cumilla",
+    "founded_year": 2012,
+    "id": "britannia-university",
+    "name_bn": "ব্রিটানিয়া বিশ্ববিদ্যালয়",
+    "name_en": "Britannia University",
+    "qid": "Q25587563",
+    "type": "university"
+  },
+  {
+    "city": "Cumilla",
+    "founded_year": 1914,
+    "id": "bangladesh-survey-institute",
+    "name_bn": "বাংলাদেশ সার্ভে ইনস্টিটিউট",
+    "name_en": "Bangladesh Survey Institute",
+    "qid": "Q25587565",
+    "type": "university"
+  },
+  {
+    "city": "Kaliakair Upazila",
+    "founded_year": 2016,
+    "id": "university-of-frontier-technology-bangladesh",
+    "name_bn": "ইউনিভার্সিটি অব ফ্রন্টিয়ার টেকনোলজি, বাংলাদেশ",
+    "name_en": "University of Frontier Technology, Bangladesh",
+    "qid": "Q60463842",
+    "type": "university"
+  },
+  {
+    "city": "Habiganj Sadar Upazila",
+    "founded_year": 2020,
+    "id": "habiganj-agricultural-university",
+    "name_bn": "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Habiganj Agricultural University",
+    "qid": "Q65318701",
+    "type": "university"
+  },
+  {
+    "city": "Kurigram",
+    "founded_year": 2021,
+    "id": "kurigram-agricultural-university",
+    "name_bn": "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Kurigram Agricultural University",
+    "qid": "Q112108681",
+    "type": "university"
+  },
+  {
+    "city": "Kushtia Sadar Upazila",
+    "founded_year": 2021,
+    "id": "lalon-university-of-science-and-arts",
+    "name_bn": "লালন বিজ্ঞান ও কলা বিশ্ববিদ্যালয়",
+    "name_en": "Lalon University of Science and Arts",
+    "qid": "Q125134709",
+    "type": "university"
+  },
+  {
+    "city": "Kumarkhali Upazila",
+    "id": "justice-abu-jafor-siddiqui-university-of-science-and-technology",
+    "name_bn": "জাস্টিস আবু জাফর সিদ্দিকী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Justice Abu Jafor Siddiqui University of Science and Technology",
+    "qid": "Q127256851",
+    "type": "university"
+  },
+  {
+    "city": "Gendaria",
+    "founded_year": 2024,
+    "id": "fazlur-rahman-medical-college",
+    "name_bn": "ফজলুর রহমান মেডিকেল কলেজ",
+    "name_en": "Fazlur Rahman Medical College",
+    "qid": "Q141885679",
+    "type": "university"
+  },
+  {
+    "city": "Rangamati District",
+    "founded_year": 2014,
+    "id": "rangamati-science-and-technology-university",
+    "name_bn": "রাঙ্গামাটি বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Rangamati Science and Technology University",
+    "qid": "Q20613237",
+    "type": "university"
+  },
+  {
+    "city": "Rajshahi District",
+    "founded_year": 1963,
+    "id": "rajshahi-government-polytechnic-institute",
+    "name_bn": "রাজশাহী সরকারি পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Rajshahi Government Polytechnic Institute",
+    "qid": "Q25587497",
+    "type": "university"
+  },
+  {
+    "city": "Kishoreganj District",
+    "founded_year": 2012,
+    "id": "ishakha-international-university-bangladesh",
+    "name_bn": "ঈশা খাঁ ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Ishakha International University, Bangladesh",
+    "qid": "Q48724401",
+    "type": "university"
+  },
+  {
+    "city": "Rangpur",
+    "founded_year": 2008,
+    "id": "begum-rokeya-university-rangpur",
+    "name_bn": "বেগম রোকেয়া বিশ্ববিদ্যালয়, রংপুর",
+    "name_en": "Begum Rokeya University, Rangpur",
+    "qid": "Q4880627",
+    "type": "university"
+  },
+  {
+    "city": "Tangail District",
+    "founded_year": 1999,
+    "id": "mawlana-bhashani-science-and-technology-university",
+    "name_bn": "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Mawlana Bhashani Science and Technology University",
+    "qid": "Q6794432",
+    "type": "university"
+  },
+  {
+    "city": "Sirajganj District",
+    "founded_year": 2015,
+    "id": "rabindra-university-bangladesh",
+    "name_bn": "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ",
+    "name_en": "Rabindra University, Bangladesh",
+    "qid": "Q20613210",
+    "type": "university"
+  },
+  {
+    "city": "Netrokona District",
+    "founded_year": 2018,
+    "id": "netrokona-university",
+    "name_bn": "নেত্রকোণা বিশ্ববিদ্যালয়",
+    "name_en": "Netrokona University",
+    "qid": "Q29015031",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 1989,
+    "id": "university-of-science-and-technology-chittagong",
+    "name_bn": "বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় চট্টগ্রাম",
+    "name_en": "University of Science and Technology, Chittagong",
+    "qid": "Q7896284",
+    "type": "university"
+  },
+  {
+    "city": "Savar Upazila",
+    "founded_year": 2009,
+    "id": "national-institute-of-textile-engineering-and-research",
+    "name_bn": "জাতীয় বস্ত্র প্রকৌশল ও গবেষণা ইনস্টিটিউট",
+    "name_en": "National Institute of Textile Engineering and Research",
+    "qid": "Q16895693",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 2013,
+    "id": "port-city-international-university",
+    "name_bn": "পোর্ট সিটি ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Port City International University",
+    "qid": "Q20646623",
+    "type": "university"
+  },
+  {
+    "city": "Mymensingh",
+    "founded_year": 1961,
+    "id": "bangladesh-agricultural-university",
+    "name_bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Agricultural University",
+    "qid": "Q4855264",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 1976,
+    "id": "bangladesh-naval-academy",
+    "name_bn": "বাংলাদেশ নেভাল একাডেমি",
+    "name_en": "Bangladesh Naval Academy",
+    "qid": "Q4855356",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 2001,
+    "id": "bgc-trust-university-bangladesh",
+    "name_bn": "বিজিসি ট্রাস্ট বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "BGC Trust University Bangladesh",
+    "qid": "Q4880622",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 2006,
+    "id": "east-delta-university",
+    "name_bn": "ইস্ট ডেল্টা বিশ্ববিদ্যালয়",
+    "name_en": "East Delta University",
+    "qid": "Q5328214",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 1995,
+    "id": "international-islamic-university-chittagong",
+    "name_bn": "আন্তর্জাতিক ইসলামী বিশ্ববিদ্যালয় চট্টগ্রাম",
+    "name_en": "International Islamic University Chittagong",
+    "qid": "Q6051239",
+    "type": "university"
+  },
+  {
+    "city": "Savar Upazila",
+    "founded_year": 1970,
+    "id": "jahangirnagar-university",
+    "name_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "name_en": "Jahangirnagar University",
+    "qid": "Q6123196",
+    "type": "university"
+  },
+  {
+    "city": "Mymensingh",
+    "founded_year": 2006,
+    "id": "jatiya-kabi-kazi-nazrul-islam-university",
+    "name_bn": "জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়",
+    "name_en": "Jatiya Kabi Kazi Nazrul Islam University",
+    "qid": "Q6164604",
+    "type": "university"
+  },
+  {
+    "city": "Chattogram District",
+    "founded_year": 2002,
+    "id": "premier-university",
+    "name_bn": "প্রিমিয়ার ইউনিভার্সিটি",
+    "name_en": "Premier University",
+    "qid": "Q7240345",
+    "type": "university"
+  },
+  {
+    "city": "Cumilla",
+    "founded_year": 2006,
+    "id": "comilla-university",
+    "name_bn": "কুমিল্লা বিশ্ববিদ্যালয়",
+    "name_en": "Comilla University",
+    "qid": "Q5151843",
+    "type": "university"
+  },
+  {
+    "city": "Pabna",
+    "founded_year": 2008,
+    "id": "pabna-university-of-science-and-technology",
+    "name_bn": "পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Pabna University of Science and Technology",
+    "qid": "Q7121811",
+    "type": "university"
+  },
+  {
+    "founded_year": 1957,
+    "id": "al-jamiah-al-islamiah-obaidia-nanupur",
+    "name_bn": "জামিয়া ইসলামিয়া ওবাইদিয়া নানুপুর",
+    "name_en": "Al-Jamiah Al-Islamiah Obaidia Nanupur",
+    "qid": "Q4702598",
+    "type": "university"
+  },
+  {
+    "founded_year": 1328,
+    "id": "al-jameatul-arabiatul-islamia-ziri",
+    "name_bn": "আল জামিয়াতুল আরবিয়াতুল ইসলামিয়া জিরি",
+    "name_en": "Al-Jameatul Arabiatul Islamia Ziri",
+    "qid": "Q4702601",
+    "type": "university"
+  },
+  {
+    "founded_year": 1924,
+    "id": "al-jamiatul-islamiah-azizul-uloom-babunagar",
+    "name_bn": "আল জামিয়াতুল ইসলামিয়া আজিজুল উলুম বাবুনগর",
+    "name_en": "Al-Jamiatul Islamiah Azizul Uloom Babunagar",
+    "qid": "Q4702602",
+    "type": "university"
+  },
+  {
+    "id": "al-jameatul-islamia-qasemul-uloom-charia",
+    "name_bn": "আল জামিয়াতুল ইসলামিয়া কাছেমুল উলুম চারিয়া",
+    "name_en": "Al-Jameatul-Islamia Qasemul Uloom Charia",
+    "qid": "Q4702604",
+    "type": "university"
+  },
+  {
+    "founded_year": 1999,
+    "id": "bgmea-university-of-fashion-technology",
+    "name_bn": "বিজিএমইএ ইউনিভার্সিটি অব ফ্যাশন অ্যান্ড টেকনোলজি",
+    "name_en": "BGMEA University of Fashion & Technology",
+    "qid": "Q4835554",
+    "type": "university"
+  },
+  {
+    "founded_year": 1976,
+    "id": "bangladesh-air-force-academy",
+    "name_bn": "বাংলাদেশ বিমান বাহিনী একাডেমি",
+    "name_en": "Bangladesh Air Force Academy",
+    "qid": "Q4855263",
+    "type": "university"
+  },
+  {
+    "founded_year": 1962,
+    "id": "barisal-polytechnic-institute",
+    "name_bn": "বরিশাল পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Barisal Polytechnic Institute",
+    "qid": "Q4860796",
+    "type": "university"
+  },
+  {
+    "founded_year": 1955,
+    "id": "bogra-polytechnic-institute",
+    "name_bn": "বগুড়া পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Bogra Polytechnic Institute",
+    "qid": "Q4937775",
+    "type": "university"
+  },
+  {
+    "founded_year": 1955,
+    "id": "dhaka-govt-polytechnic-institute",
+    "name_bn": "ঢাকা সরকারি পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Dhaka Govt. Polytechnic Institute",
+    "qid": "Q5268749",
+    "type": "university"
+  },
+  {
+    "id": "islamic-research-center-bangladesh",
+    "name_bn": "ইসলামিক রিসার্চ সেন্টার বাংলাদেশ",
+    "name_en": "Islamic Research Center Bangladesh",
+    "qid": "Q6082593",
+    "type": "university"
+  },
+  {
+    "id": "jamia-darul-ma-arif-al-islamia",
+    "name_bn": "জামেয়া দারুল মাআরিফ আল ইসলামিয়া",
+    "name_en": "Jamia Darul Ma'arif Al-Islamia",
+    "qid": "Q6146397",
+    "type": "university"
+  },
+  {
+    "founded_year": 1969,
+    "id": "jamia-islamia-darul-uloom-madania",
+    "name_en": "Jamia Islamia Darul Uloom Madania",
+    "qid": "Q6146415",
+    "type": "university"
+  },
+  {
+    "founded_year": 1960,
+    "id": "jamia-madania-angura-mohammadpur",
+    "name_bn": "জামিয়া মাদানিয়া আঙ্গুরা মুহাম্মদপুর",
+    "name_en": "Jamia Madania Angura Mohammadpur",
+    "qid": "Q6146422",
+    "type": "university"
+  },
+  {
+    "founded_year": 1370,
+    "id": "jamia-qurania-arabia-lalbagh",
+    "name_bn": "জামিয়া কুরআনিয়া আরাবিয়া লালবাগ",
+    "name_en": "Jamia Qurania Arabia Lalbagh",
+    "qid": "Q6146445",
+    "type": "university"
+  },
+  {
+    "id": "jamia-tawakkulia-renga-madrasah",
+    "name_bn": "জামেয়া তাওয়াক্কুলিয়া রেঙ্গা মাদ্রাসা",
+    "name_en": "Jamia Tawakkulia Renga Madrasah",
+    "qid": "Q6146460",
+    "type": "university"
+  },
+  {
+    "founded_year": 1915,
+    "id": "pabna-textile-engineering-college",
+    "name_bn": "পাবনা টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ",
+    "name_en": "Pabna Textile Engineering College",
+    "qid": "Q7121812",
+    "type": "university"
+  },
+  {
+    "founded_year": 2003,
+    "id": "royal-university-of-dhaka",
+    "name_bn": "রয়্যাল ইউনিভার্সিটি অব ঢাকা",
+    "name_en": "Royal University of Dhaka",
+    "qid": "Q7374955",
+    "type": "university"
+  },
+  {
+    "founded_year": 2012,
+    "id": "sheikh-zakariyyah-islamic-research-center",
+    "name_bn": "শাইখ যাকারিয়া ইসলামিক রিসার্চ সেন্টার",
+    "name_en": "Sheikh Zakariyyah Islamic Research Center",
+    "qid": "Q7492974",
+    "type": "university"
+  },
+  {
+    "founded_year": 1955,
+    "id": "sylhet-government-polytechnic-institute",
+    "name_bn": "সিলেট পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Sylhet Government Polytechnic Institute",
+    "qid": "Q7660562",
+    "type": "university"
+  },
+  {
+    "founded_year": 2005,
+    "id": "noakhali-science-and-technology-university",
+    "name_bn": "নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Noakhali Science and Technology University",
+    "qid": "Q10983190",
+    "type": "university"
+  },
+  {
+    "id": "chittagong-independent-university",
+    "name_bn": "চট্টগ্রাম ইনডিপেন্ডেন্ট ইউনিভার্সিটি",
+    "name_en": "Chittagong Independent University",
+    "qid": "Q17006626",
+    "type": "university"
+  },
+  {
+    "founded_year": 1963,
+    "id": "mymensingh-polytechnic-institute",
+    "name_bn": "ময়মনসিংহ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Mymensingh Polytechnic Institute",
+    "qid": "Q17199096",
+    "type": "university"
+  },
+  {
+    "founded_year": 2012,
+    "id": "khwaja-yunus-ali-university",
+    "name_bn": "খাজা ইউনুস আলী বিশ্ববিদ্যালয়",
+    "name_en": "Khwaja Yunus Ali University",
+    "qid": "Q18126802",
+    "type": "university"
+  },
+  {
+    "founded_year": 2002,
+    "id": "satkhira-polytechnic-institute",
+    "name_bn": "সাতক্ষীরা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Satkhira Polytechnic Institute",
+    "qid": "Q18355514",
+    "type": "university"
+  },
+  {
+    "id": "sonargaon-university",
+    "name_bn": "সোনারগাঁও বিশ্ববিদ্যালয়",
+    "name_en": "Sonargaon University",
+    "qid": "Q18379267",
+    "type": "university"
+  },
+  {
+    "founded_year": 1962,
+    "id": "pabna-polytechnic-institute",
+    "name_bn": "পাবনা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Pabna Polytechnic Institute",
+    "qid": "Q18931806",
+    "type": "university"
+  },
+  {
+    "founded_year": 1962,
+    "id": "comilla-polytechnic-institute",
+    "name_bn": "কুমিল্লা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Comilla Polytechnic Institute",
+    "qid": "Q18987360",
+    "type": "university"
+  },
+  {
+    "id": "ccn-university-of-science-technology",
+    "name_bn": "সিসিএন বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "CCN University of Science & Technology",
+    "qid": "Q19457554",
+    "type": "university"
+  },
+  {
+    "founded_year": 1964,
+    "id": "jashore-polytechnic-institute",
+    "name_bn": "যশোর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Jashore Polytechnic Institute",
+    "qid": "Q20613182",
+    "type": "university"
+  },
+  {
+    "founded_year": 2006,
+    "id": "chapai-nawabganj-polytechnic-institute",
+    "name_bn": "চাঁপাইনবাবগঞ্জ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Chapai Nawabganj Polytechnic Institute",
+    "qid": "Q20824087",
+    "type": "university"
+  },
+  {
+    "founded_year": 2013,
+    "id": "islamic-arabic-university",
+    "name_bn": "ইসলামি আরবি বিশ্ববিদ্যালয়",
+    "name_en": "Islamic Arabic University",
+    "qid": "Q23043282",
+    "type": "university"
+  },
+  {
+    "founded_year": 2014,
+    "id": "university-of-creative-technology-chittagong",
+    "name_bn": "ইউনিভার্সিটি অব ক্রিয়েটিভ টেকনোলজি, চট্টগ্রাম",
+    "name_en": "University of Creative Technology Chittagong",
+    "qid": "Q24883857",
+    "type": "university"
+  },
+  {
+    "founded_year": 2000,
+    "id": "institute-of-science-and-information-technology",
+    "name_en": "Institute of Science and Information Technology",
+    "qid": "Q24943485",
+    "type": "university"
+  },
+  {
+    "founded_year": 2010,
+    "id": "moulvibazar-polytechnic-institute",
+    "name_bn": "মৌলভীবাজার পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Moulvibazar Polytechnic Institute",
+    "qid": "Q25586087",
+    "type": "university"
+  },
+  {
+    "founded_year": 1963,
+    "id": "faridpur-polytechnic-institute",
+    "name_bn": "ফরিদপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Faridpur Polytechnic Institute",
+    "qid": "Q25587344",
+    "type": "university"
+  },
+  {
+    "founded_year": 1991,
+    "id": "tangail-polytechnic-institute",
+    "name_bn": "টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Tangail Polytechnic Institute",
+    "qid": "Q25587372",
+    "type": "university"
+  },
+  {
+    "founded_year": 2006,
+    "id": "narsingdi-polytechnic-institute",
+    "name_bn": "নরসিংদী পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Narsingdi Polytechnic Institute",
+    "qid": "Q25587463",
+    "type": "university"
+  },
+  {
+    "founded_year": 2005,
+    "id": "khulna-mohila-polytechnic-institute",
+    "name_bn": "খুলনা মহিলা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Khulna Mohila Polytechnic Institute",
+    "qid": "Q25587488",
+    "type": "university"
+  },
+  {
+    "id": "sherpur-polytechnic-institute",
+    "name_bn": "শেরপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Sherpur Polytechnic Institute",
+    "qid": "Q25587498",
+    "type": "university"
+  },
+  {
+    "founded_year": 2006,
+    "id": "lakshmipur-polytechnic-institute",
+    "name_bn": "লক্ষ্মীপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Lakshmipur Polytechnic Institute",
+    "qid": "Q25587499",
+    "type": "university"
+  },
+  {
+    "id": "munshiganj-polytechnic-institute",
+    "name_bn": "মুন্সীগঞ্জ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Munshiganj Polytechnic Institute",
+    "qid": "Q25587507",
+    "type": "university"
+  },
+  {
+    "id": "kishoreganj-polytechnic-institute",
+    "name_bn": "কিশোরগঞ্জ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Kishoreganj Polytechnic Institute",
+    "qid": "Q25587510",
+    "type": "university"
+  },
+  {
+    "founded_year": 2004,
+    "id": "jhenaidah-polytechnic-institute",
+    "name_bn": "ঝিনাইদহ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Jhenaidah Polytechnic Institute",
+    "qid": "Q25587514",
+    "type": "university"
+  },
+  {
+    "founded_year": 2004,
+    "id": "sirajgonj-polytechnic-institute",
+    "name_bn": "সিরাজগঞ্জ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Sirajgonj Polytechnic Institute",
+    "qid": "Q25587523",
+    "type": "university"
+  },
+  {
+    "founded_year": 2004,
+    "id": "cox-s-bazar-polytechnic-institute",
+    "name_bn": "কক্সবাজার পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Cox's Bazar Polytechnic Institute",
+    "qid": "Q25587592",
+    "type": "university"
+  },
+  {
+    "founded_year": 2015,
+    "id": "bangladesh-army-international-university-of-science-technology",
+    "name_bn": "বাংলাদেশ সেনাবাহিনী আন্তর্জাতিক বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়, কুমিল্লা",
+    "name_en": "Bangladesh Army International University of Science & Technology",
+    "qid": "Q25587684",
+    "type": "university"
+  },
+  {
+    "founded_year": 2001,
+    "id": "shariatpur-polytechnic-institute",
+    "name_bn": "শরীয়তপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Shariatpur Polytechnic Institute",
+    "qid": "Q25587987",
+    "type": "university"
+  },
+  {
+    "founded_year": 2005,
+    "id": "brahmanbaria-polytechnic-institute",
+    "name_bn": "ব্রাহ্মণবাড়িয়া পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Brahmanbaria Polytechnic Institute",
+    "qid": "Q25588272",
+    "type": "university"
+  },
+  {
+    "founded_year": 2008,
+    "id": "magura-polytechnic-institute",
+    "name_bn": "মাগুরা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Magura Polytechnic Institute",
+    "qid": "Q25588306",
+    "type": "university"
+  },
+  {
+    "founded_year": 1964,
+    "id": "feni-polytechnic-institute",
+    "name_bn": "ফেনী পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Feni Polytechnic Institute",
+    "qid": "Q26258529",
+    "type": "university"
+  },
+  {
+    "id": "bangladesh-maritime-university",
+    "name_bn": "বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Maritime University",
+    "qid": "Q30591100",
+    "type": "university"
+  },
+  {
+    "founded_year": 2013,
+    "id": "cox-s-bazar-international-university",
+    "name_bn": "কক্সবাজার ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Cox's Bazar International University",
+    "qid": "Q31726194",
+    "type": "university"
+  },
+  {
+    "founded_year": 2000,
+    "id": "haji-abul-hossain-institute-of-technology",
+    "name_bn": "হাজী আবুল হোসেন ইনস্টিটিউট অব টেকনোলজি",
+    "name_en": "Haji Abul Hossain Institute of Technology",
+    "qid": "Q38251862",
+    "type": "university"
+  },
+  {
+    "founded_year": 1967,
+    "id": "graphic-arts-institute",
+    "name_bn": "গ্রাফিক আর্টস ইনস্টিটিউট",
+    "name_en": "Graphic Arts Institute",
+    "qid": "Q48730725",
+    "type": "university"
+  },
+  {
+    "founded_year": 2013,
+    "id": "german-university-bangladesh",
+    "name_bn": "জার্মান বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "German University Bangladesh",
+    "qid": "Q56653681",
+    "type": "university"
+  },
+  {
+    "founded_year": 2013,
+    "id": "ranada-prasad-shaha-university",
+    "name_bn": "রণদা প্রসাদ সাহা বিশ্ববিদ্যালয়",
+    "name_en": "Ranada Prasad Shaha University",
+    "qid": "Q56661664",
+    "type": "university"
+  },
+  {
+    "founded_year": 2012,
+    "id": "first-capital-university-of-bangladesh-chuadanga",
+    "name_bn": "ফার্স্ট ক্যাপিটাল ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "First Capital University of Bangladesh, Chuadanga",
+    "qid": "Q56662104",
+    "type": "university"
+  },
+  {
+    "founded_year": 2016,
+    "id": "canadian-university-of-bangladesh",
+    "name_bn": "কানাডিয়ান ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "Canadian University of Bangladesh",
+    "qid": "Q56662320",
+    "type": "university"
+  },
+  {
+    "founded_year": 2017,
+    "id": "rajshahi-medical-university",
+    "name_bn": "রাজশাহী মেডিকেল বিশ্ববিদ্যালয়",
+    "name_en": "Rajshahi Medical University",
+    "qid": "Q56816080",
+    "type": "university"
+  },
+  {
+    "founded_year": 2015,
+    "id": "khulna-agricultural-university",
+    "name_bn": "খুলনা কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Khulna Agricultural University",
+    "qid": "Q61365816",
+    "type": "university"
+  },
+  {
+    "id": "the-international-university-of-scholars",
+    "name_bn": "ইন্টারন্যাশনাল ইউনিভার্সিটি অব স্কলারস",
+    "name_en": "The International University of Scholars",
+    "qid": "Q64011667",
+    "type": "university"
+  },
+  {
+    "founded_year": 2013,
+    "id": "brahmaputra-international-university",
+    "name_bn": "ব্রহ্মপুত্র ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Brahmaputra International University",
+    "qid": "Q64011731",
+    "type": "university"
+  },
+  {
+    "founded_year": 2019,
+    "id": "aviation-and-aerospace-university-bangladesh",
+    "name_bn": "অ্যাভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয়, বাংলাদেশ",
+    "name_en": "Aviation and Aerospace University, Bangladesh",
+    "qid": "Q67654472",
+    "type": "university"
+  },
+  {
+    "founded_year": 2020,
+    "id": "sunamganj-science-and-technology-university",
+    "name_bn": "সুনামগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Sunamganj Science and Technology University",
+    "qid": "Q83831881",
+    "type": "university"
+  },
+  {
+    "founded_year": 2020,
+    "id": "khulna-medical-university",
+    "name_bn": "খুলনা মেডিক্যাল বিশ্ববিদ্যালয়",
+    "name_en": "Khulna Medical University",
+    "qid": "Q83837104",
+    "type": "university"
+  },
+  {
+    "founded_year": 2020,
+    "id": "chandpur-science-and-technology-university",
+    "name_bn": "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Chandpur Science and Technology University",
+    "qid": "Q83839243",
+    "type": "university"
+  },
+  {
+    "id": "charbhadrasan-government-college",
+    "name_en": "Charbhadrasan Government College",
+    "qid": "Q105710333",
+    "type": "university"
+  },
+  {
+    "founded_year": 2015,
+    "id": "rabindra-maitree-university",
+    "name_bn": "রবীন্দ্র মৈত্রী বিশ্ববিদ্যালয়",
+    "name_en": "Rabindra Maitree University",
+    "qid": "Q106399173",
+    "type": "university"
+  },
+  {
+    "id": "badedeorail-fultali-kamil-madrasa",
+    "name_bn": "বাদেদেওরাইল ফুলতলী কামিল মাদ্রাসা",
+    "name_en": "Badedeorail Fultali Kamil Madrasa",
+    "qid": "Q108652849",
+    "type": "university"
+  },
+  {
+    "founded_year": 1976,
+    "id": "command-and-staff-training-institute",
+    "name_bn": "বিমান বাহিনী কমান্ড ও স্টাফ ট্রেনিং ইনস্টিটিউট",
+    "name_en": "Command and Staff Training Institute",
+    "qid": "Q110235810",
+    "type": "university"
+  },
+  {
+    "founded_year": 1965,
+    "id": "jessore-government-women-s-college",
+    "name_bn": "যশোর সরকারি মহিলা কলেজ",
+    "name_en": "Jessore Government Women's College",
+    "qid": "Q110300630",
+    "type": "university"
+  },
+  {
+    "id": "rtm-al-kabir-technical-university",
+    "name_bn": "আরটিএম আল-কবির টেকনিক্যাল ইউনিভার্সিটি",
+    "name_en": "RTM Al-Kabir Technical University",
+    "qid": "Q110700721",
+    "type": "university"
+  },
+  {
+    "id": "university-of-brahmanbaria",
+    "name_bn": "ব্রাহ্মণবাড়িয়া বিশ্ববিদ্যালয়",
+    "name_en": "University of Brahmanbaria",
+    "qid": "Q110701555",
+    "type": "university"
+  },
+  {
+    "id": "university-of-skill-enrichment-and-technology",
+    "name_bn": "ইউনিভার্সিটি অব স্কিল এনরিচমেন্ট অ্যান্ড টেকনোলজি",
+    "name_en": "University of Skill Enrichment and Technology",
+    "qid": "Q110713850",
+    "type": "university"
+  },
+  {
+    "id": "international-standard-university",
+    "name_bn": "ইন্টারন্যাশনাল স্ট্যান্ডার্ড ইউনিভার্সিটি",
+    "name_en": "International Standard University",
+    "qid": "Q110714219",
+    "type": "university"
+  },
+  {
+    "id": "znrf-university-of-management-sciences",
+    "name_bn": "জেডএনআরএফ ইউনিভার্সিটি অব ম্যানেজমেন্ট সায়েন্সেস",
+    "name_en": "ZNRF University of Management Sciences",
+    "qid": "Q110734263",
+    "type": "university"
+  },
+  {
+    "founded_year": 2021,
+    "id": "dr-momtaz-begum-university-of-science-and-technology",
+    "name_bn": "ডা. মমতাজ বেগম ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি",
+    "name_en": "Dr. Momtaz Begum University of Science and Technology",
+    "qid": "Q111534346",
+    "type": "university"
+  },
+  {
+    "id": "chattogram-bgmea-university-of-fashion-and-technology",
+    "name_bn": "চট্টগ্রাম বিজিএমইএ ইউনিভার্সিটি অব ফ্যাশন অ্যান্ড টেকনোলজি",
+    "name_en": "Chattogram BGMEA University of Fashion and Technology",
+    "qid": "Q113634591",
+    "type": "university"
+  },
+  {
+    "id": "ahsania-mission-university-of-science-and-technology",
+    "name_bn": "আহ্ছানিয়া মিশন বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Ahsania Mission University of Science and Technology",
+    "qid": "Q114123649",
+    "type": "university"
+  },
+  {
+    "id": "khulna-khan-bahadur-ahsanullah-university",
+    "name_bn": "খুলনা খান বাহাদুর আহ্ছানউল্লা বিশ্ববিদ্যালয়",
+    "name_en": "Khulna Khan Bahadur Ahsanullah University",
+    "qid": "Q114139298",
+    "type": "university"
+  },
+  {
+    "id": "trust-university-barishal",
+    "name_bn": "ট্রাস্ট ইউনিভার্সিটি, বরিশাল",
+    "name_en": "Trust University, Barishal",
+    "qid": "Q114140795",
+    "type": "university"
+  },
+  {
+    "id": "shah-makhdum-management-university-rajshahi",
+    "name_bn": "শাহ মখদুম ম্যানেজমেন্ট ইউনিভার্সিটি, রাজশাহী",
+    "name_en": "Shah Makhdum Management University, Rajshahi",
+    "qid": "Q114141426",
+    "type": "university"
+  },
+  {
+    "id": "microland-university-of-science-and-technology",
+    "name_bn": "মাইক্রোল্যান্ড ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি",
+    "name_en": "Microland University of Science and Technology",
+    "qid": "Q114151653",
+    "type": "university"
+  },
+  {
+    "id": "begum-khaleda-zia-mahabiddalay",
+    "name_bn": "বেগম খালেদা জিয়া মহাবিদ্যালয়",
+    "name_en": "Begum Khaleda Zia Mahabiddalay",
+    "qid": "Q122973471",
+    "type": "university"
+  },
+  {
+    "id": "gopalganj-textile-engineering-college",
+    "name_bn": "গোপালগঞ্জ টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ",
+    "name_en": "Gopalganj Textile Engineering College",
+    "qid": "Q123171249",
+    "type": "university"
+  },
+  {
+    "founded_year": 1998,
+    "id": "pathshala-south-asian-media-institute",
+    "name_bn": "পাঠশালা সাউথ এশিয়ান মিডিয়া ইনস্টিটিউট",
+    "name_en": "Pathshala South Asian Media Institute",
+    "qid": "Q130688734",
+    "type": "university"
+  },
+  {
+    "id": "jamalpur-textile-institute",
+    "name_bn": "জামালপুর টেক্সটাইল ইনস্টিটিউট",
+    "name_en": "Jamalpur Textile Institute",
+    "qid": "Q134883067",
+    "type": "university"
+  },
+  {
+    "id": "infra-polytechnic-institute-barisal",
+    "name_bn": "ইনফ্রা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Infra Polytechnic Institute, Barisal",
+    "qid": "Q136701301",
+    "type": "university"
+  },
+  {
+    "id": "munshiganj-medical-college",
+    "name_bn": "মুন্সীগঞ্জ মেডিকেল কলেজ",
+    "name_en": "Munshiganj Medical College",
+    "qid": "Q137655970",
+    "type": "university"
+  },
+  {
+    "id": "government-suhrawardi-college",
+    "name_bn": "সরকারি সোহরাওয়ার্দী কলেজ",
+    "name_en": "Government Suhrawardi College",
+    "qid": "Q138605882",
+    "type": "university"
+  },
+  {
+    "founded_year": 2016,
+    "id": "institute-of-apparel-management",
+    "name_bn": "ইনস্টিটিউট অব অ্যাপারেল ম্যানেজমেন্ট",
+    "name_en": "Institute of Apparel Management",
+    "qid": "Q139854103",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1995,
+    "id": "dhaka-international-university",
+    "name_bn": "ঢাকা ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Dhaka International University",
+    "qid": "Q1707102",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1994,
+    "id": "american-international-university-bangladesh",
+    "name_bn": "আমেরিকান ইন্টারন্যাশনাল ইউনিভার্সিটি-বাংলাদেশ",
+    "name_en": "American International University-Bangladesh",
+    "qid": "Q3194784",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2002,
+    "id": "green-university-of-bangladesh",
+    "name_bn": "গ্রিন ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "Green University of Bangladesh",
+    "qid": "Q3347307",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2006,
+    "id": "asa-university-bangladesh",
+    "name_bn": "আশা বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "ASA University Bangladesh",
+    "qid": "Q4654070",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1995,
+    "id": "ahsanullah-university-of-science-and-technology",
+    "name_bn": "আহছানউল্লা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Ahsanullah University of Science and Technology",
+    "qid": "Q4696357",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2002,
+    "id": "america-bangladesh-university",
+    "name_bn": "আমেরিকা বাংলাদেশ ইউনিভার্সিটি",
+    "name_en": "America Bangladesh University",
+    "qid": "Q4742743",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1996,
+    "id": "asian-university-of-bangladesh",
+    "name_bn": "এশিয়ান ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "Asian University of Bangladesh",
+    "qid": "Q4806767",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2004,
+    "id": "atish-dipankar-university-of-science-and-technology",
+    "name_bn": "অতীশ দীপঙ্কর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Atish Dipankar University of Science and Technology",
+    "qid": "Q4815854",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2001,
+    "id": "brac-university",
+    "name_bn": "ব্র্যাক বিশ্ববিদ্যালয়",
+    "name_en": "BRAC University",
+    "qid": "Q4836325",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2005,
+    "id": "bangladesh-islami-university",
+    "name_bn": "বাংলাদেশ ইসলামী বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Islami University",
+    "qid": "Q4855322",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2001,
+    "id": "bangladesh-university",
+    "name_bn": "বাংলাদেশ ইউনিভার্সিটি",
+    "name_en": "Bangladesh University",
+    "qid": "Q4855389",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2003,
+    "id": "bangladesh-university-of-business-and-technology",
+    "name_bn": "বাংলাদেশ ইউনিভার্সিটি অব বিজনেস অ্যান্ড টেকনোলজি",
+    "name_en": "Bangladesh University of Business and Technology",
+    "qid": "Q4855390",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1993,
+    "id": "central-women-s-university",
+    "name_bn": "সেন্ট্রাল উইমেন্স ইউনিভার্সিটি",
+    "name_en": "Central Women's University",
+    "qid": "Q5062041",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2002,
+    "id": "city-university-bangladesh",
+    "name_bn": "সিটি ইউনিভার্সিটি",
+    "name_en": "City University, Bangladesh",
+    "qid": "Q5123476",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2002,
+    "id": "daffodil-international-university",
+    "name_bn": "ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Daffodil International University",
+    "qid": "Q5208319",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1989,
+    "id": "darul-ihsan-university",
+    "name_bn": "দারুল ইহসান বিশ্ববিদ্যালয়",
+    "name_en": "Darul Ihsan University",
+    "qid": "Q5225774",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1996,
+    "id": "east-west-university",
+    "name_bn": "ইস্ট ওয়েস্ট বিশ্ববিদ্যালয়",
+    "name_en": "East West University",
+    "qid": "Q5329668",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2003,
+    "id": "eastern-university",
+    "name_bn": "ইস্টার্ন ইউনিভার্সিটি",
+    "name_en": "Eastern University",
+    "qid": "Q5330551",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2000,
+    "id": "european-university-of-bangladesh",
+    "name_bn": "ইউরোপিয়ান ইউনিভার্সিটি অব বাংলাদেশ",
+    "name_en": "European University of Bangladesh",
+    "qid": "Q5413410",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1998,
+    "id": "gono-bishwabidyalay",
+    "name_bn": "গণ বিশ্ববিদ্যালয়",
+    "name_en": "Gono Bishwabidyalay",
+    "qid": "Q5582039",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2011,
+    "id": "hamdard-university-bangladesh",
+    "name_bn": "হামদর্দ বিশ্ববিদ্যালয় বাংলাদেশ",
+    "name_en": "Hamdard University Bangladesh",
+    "qid": "Q5644388",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2002,
+    "id": "ibais-university",
+    "name_bn": "ইবাইস ইউনিভার্সিটি",
+    "name_en": "IBAIS University",
+    "qid": "Q5968497",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2001,
+    "id": "manarat-international-university",
+    "name_bn": "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটি",
+    "name_en": "Manarat International University",
+    "qid": "Q6746956",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 1998,
+    "id": "military-institute-of-science-and-technology",
+    "name_bn": "মিলিটারি ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজি",
+    "name_en": "Military Institute of Science and Technology",
+    "qid": "Q6852059",
+    "type": "university"
+  },
+  {
+    "city": "Dhaka District",
+    "founded_year": 2004,
+    "id": "millennium-university",
+    "name_bn": "দ্য মিলেনিয়াম ইউনিভার্সিটি",
+    "name_en": "Millennium University",
+    "qid": "Q6858965",
+    "type": "university"
+  },
+  {
+    "city": "Patuakhali District",
+    "founded_year": 1989,
+    "id": "patuakhali-polytechnic-institute",
+    "name_bn": "পটুয়াখালী পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Patuakhali Polytechnic Institute",
+    "qid": "Q13058460",
+    "type": "university"
+  },
+  {
+    "city": "Bijoynagar Upazila",
+    "founded_year": 1965,
+    "id": "champaknagar-model-school-and-college",
+    "name_en": "Champaknagar Model School And College",
+    "qid": "Q19891122",
+    "type": "university"
+  },
+  {
+    "city": "Barishal District",
+    "founded_year": 2015,
+    "id": "global-university-bangladesh",
+    "name_bn": "গ্লোবাল ইউনিভার্সিটি বাংলাদেশ",
+    "name_en": "Global University Bangladesh",
+    "qid": "Q22079909",
+    "type": "university"
+  },
+  {
+    "city": "Dinajpur Sadar Upazila",
+    "founded_year": 1964,
+    "id": "dinajpur-polytechnic-institute",
+    "name_bn": "দিনাজপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Dinajpur Polytechnic Institute",
+    "qid": "Q25587485",
+    "type": "university"
+  },
+  {
+    "city": "Habiganj District",
+    "founded_year": 2005,
+    "id": "hobigonj-polytechnic-institute",
+    "name_bn": "হবিগঞ্জ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Hobigonj Polytechnic Institute",
+    "qid": "Q25587526",
+    "type": "university"
+  },
+  {
+    "city": "Shah Makdam Thana",
+    "id": "rajshahi-mohila-polytechnic-institute",
+    "name_bn": "রাজশাহী মহিলা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Rajshahi Mohila Polytechnic Institute",
+    "qid": "Q25588265",
+    "type": "university"
+  },
+  {
+    "city": "Mirpur Thana",
+    "id": "central-university-of-science-and-technology",
+    "name_bn": "সেন্ট্রাল ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি",
+    "name_en": "Central University of Science and Technology",
+    "qid": "Q29025771",
+    "type": "university"
+  },
+  {
+    "city": "Mirpur Thana",
+    "founded_year": 1977,
+    "id": "defence-services-command-and-staff-college-bangladesh",
+    "name_bn": "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজ",
+    "name_en": "Defence Services Command and Staff College (Bangladesh)",
+    "qid": "Q30599800",
+    "type": "university"
+  },
+  {
+    "city": "Thakurgaon Sadar Upazila",
+    "founded_year": 2004,
+    "id": "thakurgaon-polytechnic-institute",
+    "name_bn": "ঠাকুরগাঁও পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Thakurgaon Polytechnic Institute",
+    "qid": "Q54317619",
+    "type": "university"
+  },
+  {
+    "city": "Naogaon Sadar Upazila",
+    "founded_year": 2000,
+    "id": "naogaon-polytechnic-institute",
+    "name_bn": "নওগাঁ পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Naogaon Polytechnic Institute",
+    "qid": "Q54317644",
+    "type": "university"
+  },
+  {
+    "city": "Gopalganj District",
+    "founded_year": 2001,
+    "id": "gopalganj-science-and-technology-university",
+    "name_bn": "গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Gopalganj Science and Technology University",
+    "qid": "Q4855002",
+    "type": "university"
+  },
+  {
+    "city": "Jashore",
+    "founded_year": 2007,
+    "id": "jashore-university-of-science-and-technology",
+    "name_bn": "যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Jashore University of Science and Technology",
+    "qid": "Q6187902",
+    "type": "university"
+  },
+  {
+    "city": "Kaptai Upazila",
+    "founded_year": 1963,
+    "id": "bangladesh-sweden-polytechnic-institute",
+    "name_bn": "বাংলাদেশ সুইডেন পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Bangladesh Sweden Polytechnic Institute",
+    "qid": "Q18356484",
+    "type": "university"
+  },
+  {
+    "city": "Saidpur",
+    "id": "bangladesh-army-university-of-science-and-technology",
+    "name_bn": "বাংলাদেশ সেনাবাহিনী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Bangladesh Army University of Science and Technology",
+    "qid": "Q24949227",
+    "type": "university"
+  },
+  {
+    "city": "Kurigram Sadar Upazila",
+    "founded_year": 2005,
+    "id": "kurigram-polytechnic-institute",
+    "name_bn": "কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Kurigram Polytechnic Institute",
+    "qid": "Q25587464",
+    "type": "university"
+  },
+  {
+    "city": "Melandaha Upazila",
+    "founded_year": 2017,
+    "id": "jamalpur-science-and-technology-university",
+    "name_bn": "জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Jamalpur Science and Technology University",
+    "qid": "Q29016368",
+    "type": "university"
+  },
+  {
+    "city": "Burhanuddin Upazila",
+    "founded_year": 2005,
+    "id": "bhola-polytechnic-institute",
+    "name_bn": "ভোলা পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Bhola Polytechnic Institute",
+    "qid": "Q44562466",
+    "type": "university"
+  },
+  {
+    "city": "Kachua Upazila",
+    "founded_year": 2005,
+    "id": "chandpur-polytechnic-institute",
+    "name_bn": "চাঁদপুর পলিটেকনিক ইনস্টিটিউট",
+    "name_en": "Chandpur Polytechnic Institute",
+    "qid": "Q15733043",
+    "type": "university"
+  },
+  {
+    "city": "Gazipur District",
+    "founded_year": 1980,
+    "id": "dhaka-university-of-engineering-technology",
+    "name_bn": "ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Dhaka University of Engineering & Technology",
+    "qid": "Q13634029",
+    "type": "university"
+  },
+  {
+    "city": "Natore District",
+    "founded_year": 2013,
+    "id": "rajshahi-science-technology-university",
+    "name_bn": "রাজশাহী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Rajshahi Science & Technology University",
+    "qid": "Q28225251",
+    "type": "university"
+  },
+  {
+    "city": "Patuakhali",
+    "founded_year": 2000,
+    "id": "patuakhali-science-and-technology-university",
+    "name_bn": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Patuakhali Science and Technology University",
+    "qid": "Q7148748",
+    "type": "university"
+  },
+  {
+    "city": "Bogura Sadar Upazila",
+    "founded_year": 2001,
+    "id": "pundra-university-of-science-and-technology",
+    "name_bn": "পুণ্ড্র ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি",
+    "name_en": "Pundra University of Science and Technology",
+    "qid": "Q7260092",
+    "type": "university"
+  },
+  {
+    "city": "Kushtia",
+    "founded_year": 1979,
+    "id": "islamic-university-bangladesh",
+    "name_bn": "ইসলামী বিশ্ববিদ্যালয়, বাংলাদেশ",
+    "name_en": "Islamic University, Bangladesh",
+    "qid": "Q3347861",
+    "type": "university"
+  },
+  {
+    "city": "Dinajpur District",
+    "founded_year": 2002,
+    "id": "hajee-mohammad-danesh-science-technology-university",
+    "name_bn": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+    "name_en": "Hajee Mohammad Danesh Science & Technology University",
+    "qid": "Q5639859",
+    "type": "university"
+  },
+  {
+    "city": "Gazipur District",
+    "founded_year": 1981,
+    "id": "islamic-university-of-technology",
+    "name_bn": "ইসলামিক ইউনিভার্সিটি অব টেকনোলজি",
+    "name_en": "Islamic University of Technology",
+    "qid": "Q660856",
+    "type": "university"
+  },
+  {
+    "city": "Gazipur District",
+    "founded_year": 1998,
+    "id": "gazipur-agricultural-university",
+    "name_bn": "গাজীপুর কৃষি বিশ্ববিদ্যালয়",
+    "name_en": "Gazipur Agricultural University",
+    "qid": "Q3449522",
+    "type": "university"
+  },
+  {
+    "city": "Gazipur District",
+    "founded_year": 1992,
+    "id": "national-university",
+    "name_bn": "জাতীয় বিশ্ববিদ্যালয়",
+    "name_en": "National University",
+    "qid": "Q4855355",
+    "type": "university"
+  }
+]

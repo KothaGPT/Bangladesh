@@ -1,0 +1,40 @@
+api_version: cookbook/v1
+id: bd.tourism.attractions
+version: 0.1.0
+dataset:
+  id: bd.tourism.attractions
+  name:
+    en: Tourist Attractions in Bangladesh
+  domain: tourism
+  output_version: 1.0.0
+source:
+  id: wikidata
+  access: fixture
+  format: csv
+  fixture: fixtures/attractions.csv
+parameters:
+  language:
+    default: both
+    choices: [bn, en, both]
+    description: Which localized name fields to require and emit.
+  normalize_unicode:
+    default: true
+  remove_duplicates:
+    default: true
+transform:
+  module: transform.py
+  entrypoint: build_dataset
+validation:
+  record_schema: schemas/record.schema.json
+  quality_profile: generic
+output:
+  directory: build/cookbooks/bd.tourism.attractions
+  format: json
+  filename: records.json
+execution:
+  timeout_seconds: 600
+  allow_errors: false
+  network_access: false
+publication:
+  initial_status: development
+  require_human_review: true

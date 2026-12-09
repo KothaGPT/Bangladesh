@@ -1,0 +1,712 @@
+[
+  {
+    "id": "grameenphone",
+    "name_bn": "গ্রামীণফোন",
+    "name_en": "Grameenphone",
+    "qid": "Q1784973",
+    "type": "business"
+  },
+  {
+    "id": "aarong",
+    "name_bn": "আড়ং (ব্র্যাক)",
+    "name_en": "Aarong",
+    "qid": "Q4662619",
+    "type": "business"
+  },
+  {
+    "id": "agamee-prakashani",
+    "name_bn": "আগামী প্রকাশনী",
+    "name_en": "Agamee Prakashani",
+    "qid": "Q4691164",
+    "type": "business"
+  },
+  {
+    "id": "cirkle-telecommunication",
+    "name_bn": "সার্কেল (টেলিযোগাযোগ)",
+    "name_en": "Cirkle (telecommunication)",
+    "qid": "Q4699035",
+    "type": "business"
+  },
+  {
+    "id": "akij",
+    "name_bn": "আকিজ গ্রুপ",
+    "name_en": "Akij",
+    "qid": "Q4700954",
+    "type": "business"
+  },
+  {
+    "id": "bbc-janala",
+    "name_en": "BBC Janala",
+    "qid": "Q4834825",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-telecommunications-company-limited",
+    "name_bn": "বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানি লিমিটেড",
+    "name_en": "Bangladesh Telecommunications Company Limited",
+    "qid": "Q4836685",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-cement-manufacturers-association",
+    "name_bn": "বাংলাদেশ সিমেন্ট ম্যানুফ্যাকচারার্স অ্যাসোসিয়েশন",
+    "name_en": "Bangladesh Cement Manufacturers Association",
+    "qid": "Q4855279",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-ordnance-factories",
+    "name_bn": "বাংলাদেশ সমরাস্ত্র কারখানা",
+    "name_en": "Bangladesh Ordnance Factories",
+    "qid": "Q4855359",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-sangbad-sangstha",
+    "name_bn": "বাংলাদেশ সংবাদ সংস্থা",
+    "name_en": "Bangladesh Sangbad Sangstha",
+    "qid": "Q4855375",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-youth-leadership-center",
+    "name_bn": "বাংলাদেশ ইয়ুথ লিডারশিপ সেন্টার",
+    "name_en": "Bangladesh Youth Leadership Center",
+    "qid": "Q4855393",
+    "type": "business"
+  },
+  {
+    "id": "banglalink",
+    "name_bn": "বাংলালিংক",
+    "name_en": "Banglalink",
+    "qid": "Q4855508",
+    "type": "business"
+  },
+  {
+    "id": "credit-rating-information-and-services-limited",
+    "name_en": "Credit Rating Information and Services Limited",
+    "qid": "Q5183730",
+    "type": "business"
+  },
+  {
+    "id": "grameen-telecom",
+    "name_bn": "গ্রামীণ টেলিকম",
+    "name_en": "Grameen Telecom",
+    "qid": "Q5593625",
+    "type": "business"
+  },
+  {
+    "id": "kazi-farms-group",
+    "name_bn": "কাজী ফার্মস গ্রুপ",
+    "name_en": "Kazi Farms Group",
+    "qid": "Q6381088",
+    "type": "business"
+  },
+  {
+    "id": "m-m-ispahani-limited",
+    "name_bn": "এম. এম. ইস্পাহানি লিমিটেড",
+    "name_en": "M. M. Ispahani Limited",
+    "qid": "Q6712865",
+    "type": "business"
+  },
+  {
+    "id": "meghna-group",
+    "name_en": "Meghna Group",
+    "qid": "Q6809076",
+    "type": "business"
+  },
+  {
+    "id": "rangs-group",
+    "name_bn": "র্যাংগস গ্রুপ",
+    "name_en": "Rangs Group",
+    "qid": "Q7292918",
+    "type": "business"
+  },
+  {
+    "id": "robi-axiata",
+    "name_bn": "রবি (মোবাইল ফোন কোম্পানি)",
+    "name_en": "Robi Axiata",
+    "qid": "Q7352176",
+    "type": "business"
+  },
+  {
+    "id": "samdani-art-foundation",
+    "name_en": "Samdani Art Foundation",
+    "qid": "Q7409135",
+    "type": "business"
+  },
+  {
+    "id": "sheltech",
+    "name_bn": "শেলটেক",
+    "name_en": "Sheltech",
+    "qid": "Q7493938",
+    "type": "business"
+  },
+  {
+    "id": "square-pharmaceuticals",
+    "name_bn": "স্কয়ার ফার্মাসিউটিক্যাল্স লিমিটেড",
+    "name_en": "Square Pharmaceuticals",
+    "qid": "Q7582046",
+    "type": "business"
+  },
+  {
+    "id": "summit-group",
+    "name_bn": "সামিট গ্রুপ",
+    "name_en": "Summit Group",
+    "qid": "Q7637805",
+    "type": "business"
+  },
+  {
+    "id": "walton",
+    "name_bn": "ওয়ালটন গ্রুপ",
+    "name_en": "Walton",
+    "qid": "Q7966717",
+    "type": "business"
+  },
+  {
+    "id": "teletalk",
+    "name_bn": "টেলিটক",
+    "name_en": "Teletalk",
+    "qid": "Q8119721",
+    "type": "business"
+  },
+  {
+    "id": "dhaka-electric-supply-authority",
+    "name_bn": "ঢাকা বিদ্যুৎ বিতরণ কর্তৃপক্ষ",
+    "name_en": "Dhaka Electric Supply Authority",
+    "qid": "Q13058110",
+    "type": "business"
+  },
+  {
+    "id": "eastern-bank-bangladesh",
+    "name_bn": "ইস্টার্ণ ব্যাংক পিএলসি",
+    "name_en": "Eastern Bank (Bangladesh)",
+    "qid": "Q14533113",
+    "type": "business"
+  },
+  {
+    "id": "a-k-khan-company",
+    "name_bn": "এ কে খান এন্ড কোম্পানি",
+    "name_en": "A K Khan & Company",
+    "qid": "Q16057817",
+    "type": "business"
+  },
+  {
+    "id": "accord-on-fire-and-building-safety-in-bangladesh",
+    "name_bn": "বাংলাদেশে অগ্নি এবং ভবন নিরাপত্তায় একর্ড",
+    "name_en": "Accord on Fire and Building Safety in Bangladesh",
+    "qid": "Q16058025",
+    "type": "business"
+  },
+  {
+    "id": "gas-transmission-company-limited",
+    "name_bn": "গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেড",
+    "name_en": "Gas Transmission Company Limited",
+    "qid": "Q16251852",
+    "type": "business"
+  },
+  {
+    "id": "bkash",
+    "name_bn": "বিকাশ",
+    "name_en": "bKash",
+    "qid": "Q16346003",
+    "type": "business"
+  },
+  {
+    "id": "pran-rfl-group",
+    "name_bn": "প্রাণ-আরএফএল গ্রুপ",
+    "name_en": "PRAN-RFL Group",
+    "qid": "Q16743607",
+    "type": "business"
+  },
+  {
+    "id": "warid-bangladesh",
+    "name_bn": "ওয়ারিদ বাংলাদেশ",
+    "name_en": "Warid Bangladesh",
+    "qid": "Q17024066",
+    "type": "business"
+  },
+  {
+    "id": "infolink",
+    "name_en": "Infolink",
+    "qid": "Q17056515",
+    "type": "business"
+  },
+  {
+    "id": "ibn-sina-trust",
+    "name_bn": "ইবনে সিনা ট্রাস্ট",
+    "name_en": "Ibn Sina Trust",
+    "qid": "Q17065333",
+    "type": "business"
+  },
+  {
+    "id": "incepta-pharmaceuticals",
+    "name_bn": "ইনসেপ্টা ফার্মাসিউটিক্যালস লিমিটেড",
+    "name_en": "Incepta Pharmaceuticals",
+    "qid": "Q17065443",
+    "type": "business"
+  },
+  {
+    "id": "british-american-tobacco-bangladesh-company-limited",
+    "name_bn": "ব্রিটিশ আমেরিকান টোব্যাকো বাংলাদেশ",
+    "name_en": "British American Tobacco Bangladesh Company Limited",
+    "qid": "Q17183844",
+    "type": "business"
+  },
+  {
+    "id": "tiger-media-limited",
+    "name_bn": "টাইগার মিডিয়া লিমিটেড",
+    "name_en": "Tiger Media Limited",
+    "qid": "Q18394359",
+    "type": "business"
+  },
+  {
+    "id": "the-abhi-pictures",
+    "name_en": "The Abhi Pictures",
+    "qid": "Q19570733",
+    "type": "business"
+  },
+  {
+    "id": "reve-systems",
+    "name_bn": "রিভ সিস্টেমস",
+    "name_en": "REVE Systems",
+    "qid": "Q20051647",
+    "type": "business"
+  },
+  {
+    "id": "ping-pong-entertainment",
+    "name_bn": "পিং পং এন্টারটেইনমেন্ট",
+    "name_en": "Ping Pong Entertainment",
+    "qid": "Q24911375",
+    "type": "business"
+  },
+  {
+    "id": "milk-vita",
+    "name_bn": "মিল্কভিটা",
+    "name_en": "Milk Vita",
+    "qid": "Q28225521",
+    "type": "business"
+  },
+  {
+    "id": "idlc-finance-plc",
+    "name_bn": "আইডিএলসি ফাইন্যান্স পি এল সি",
+    "name_en": "IDLC Finance PLC",
+    "qid": "Q29025080",
+    "type": "business"
+  },
+  {
+    "id": "icb-islamic-bank",
+    "name_bn": "আইসিবি ইসলামিক ব্যাংক লিমিটেড",
+    "name_en": "ICB Islamic Bank",
+    "qid": "Q30135184",
+    "type": "business"
+  },
+  {
+    "id": "beginning-bangladesh",
+    "name_en": "Beginning (Bangladesh)",
+    "qid": "Q30263736",
+    "type": "business"
+  },
+  {
+    "id": "dhaka-regency-hotel-and-resort-bangladesh",
+    "name_en": "Dhaka Regency Hotel and Resort (Bangladesh)",
+    "qid": "Q30263772",
+    "type": "business"
+  },
+  {
+    "id": "ecstasy",
+    "name_en": "Ecstasy",
+    "qid": "Q30603693",
+    "type": "business"
+  },
+  {
+    "id": "agora",
+    "name_bn": "অগোরা সুপার স্টোর",
+    "name_en": "Agora",
+    "qid": "Q30608719",
+    "type": "business"
+  },
+  {
+    "id": "the-ibne-sina-pharmaceutical-industry-limited",
+    "name_bn": "দি ইবনে সিনা ফার্মাসিউটিক্যাল ইন্ডাস্ট্রি লিমিটেড",
+    "name_en": "The Ibne Sina Pharmaceutical Industry Limited",
+    "qid": "Q31727918",
+    "type": "business"
+  },
+  {
+    "id": "link3-technologies-ltd",
+    "name_bn": "লিংক৩",
+    "name_en": "Link3 Technologies Ltd",
+    "qid": "Q60760871",
+    "type": "business"
+  },
+  {
+    "id": "alim-industries-limited",
+    "name_bn": "আলীম ইন্ডাষ্ট্রিজ লিমিটেড",
+    "name_en": "Alim Industries Limited",
+    "qid": "Q85740768",
+    "type": "business"
+  },
+  {
+    "id": "chhatak-gas-field",
+    "name_bn": "ছাতক গ্যাসক্ষেত্র",
+    "name_en": "Chhatak Gas Field",
+    "qid": "Q89580731",
+    "type": "business"
+  },
+  {
+    "id": "amber-it",
+    "name_en": "Amber IT",
+    "qid": "Q98254251",
+    "type": "business"
+  },
+  {
+    "id": "bdjobs-com",
+    "name_en": "bdjobs.com",
+    "qid": "Q104636786",
+    "type": "business"
+  },
+  {
+    "id": "smart-technologies-bd-ltd",
+    "name_en": "Smart Technologies (BD) Ltd.",
+    "qid": "Q104883011",
+    "type": "business"
+  },
+  {
+    "id": "evaly",
+    "name_bn": "ইভ্যালি",
+    "name_en": "Evaly",
+    "qid": "Q106589420",
+    "type": "business"
+  },
+  {
+    "id": "go-zayaan-ltd",
+    "name_bn": "গো জায়ান",
+    "name_en": "Go Zayaan Ltd",
+    "qid": "Q109648452",
+    "type": "business"
+  },
+  {
+    "id": "flydining-restaurant",
+    "name_bn": "ফ্লাই ডাইনিং রেস্তোরাঁ",
+    "name_en": "FlyDining Restaurant",
+    "qid": "Q109856922",
+    "type": "business"
+  },
+  {
+    "id": "summit-power-limited",
+    "name_en": "Summit Power Limited",
+    "qid": "Q111286086",
+    "type": "business"
+  },
+  {
+    "id": "shohoz",
+    "name_bn": "সহজ",
+    "name_en": "Shohoz",
+    "qid": "Q111356804",
+    "type": "business"
+  },
+  {
+    "id": "aci-logistics-limited",
+    "name_en": "ACI Logistics Limited",
+    "qid": "Q115664584",
+    "type": "business"
+  },
+  {
+    "id": "le-reve",
+    "name_en": "Le Reve",
+    "qid": "Q119361574",
+    "type": "business"
+  },
+  {
+    "id": "sq-group",
+    "name_bn": "এস কিউ গ্রুপ",
+    "name_en": "SQ Group",
+    "qid": "Q124130437",
+    "type": "business"
+  },
+  {
+    "id": "shopup",
+    "name_en": "ShopUp",
+    "qid": "Q124372699",
+    "type": "business"
+  },
+  {
+    "id": "mrs-industries-limited",
+    "name_bn": "এমআরএস ইন্ডাস্ট্রিজ লিমিটেড",
+    "name_en": "MRS Industries Limited",
+    "qid": "Q125262379",
+    "type": "business"
+  },
+  {
+    "id": "kiam-metal-industries-limited",
+    "name_bn": "কিয়াম মেটাল ইন্ডাস্ট্রিজ লিমিটেড",
+    "name_en": "Kiam Metal Industries Limited",
+    "qid": "Q125302330",
+    "type": "business"
+  },
+  {
+    "id": "bangladesh-services-limited",
+    "name_bn": "বাংলাদেশ সার্ভিসেস লিমিটেড",
+    "name_en": "Bangladesh Services Limited",
+    "qid": "Q128799705",
+    "type": "business"
+  },
+  {
+    "id": "nippon-koei-bangladesh-ltd-bangladesh",
+    "name_en": "Nippon Koei Bangladesh Ltd. (Bangladesh)",
+    "qid": "Q133810980",
+    "type": "business"
+  },
+  {
+    "id": "echotex-bangladesh",
+    "name_en": "Echotex (Bangladesh)",
+    "qid": "Q135398263",
+    "type": "business"
+  },
+  {
+    "id": "abs-research-academy-bangladesh",
+    "name_en": "ABS Research Academy (Bangladesh)",
+    "qid": "Q136663535",
+    "type": "business"
+  },
+  {
+    "id": "taletor",
+    "name_en": "Taletor",
+    "qid": "Q137749186",
+    "type": "business"
+  },
+  {
+    "id": "nerddevs",
+    "name_en": "Nerddevs",
+    "qid": "Q139694606",
+    "type": "business"
+  },
+  {
+    "id": "sheikh-elevator-world",
+    "name_en": "Sheikh Elevator World",
+    "qid": "Q139701396",
+    "type": "business"
+  },
+  {
+    "id": "dynamic-solution-innovators-dsi",
+    "name_en": "Dynamic Solution Innovators (DSi)",
+    "qid": "Q139765077",
+    "type": "business"
+  },
+  {
+    "id": "tukri",
+    "name_bn": "টুকরি",
+    "name_en": "Tukri",
+    "qid": "Q140289249",
+    "type": "business"
+  },
+  {
+    "id": "orbitronix-technologies",
+    "name_en": "Orbitronix Technologies",
+    "qid": "Q140303288",
+    "type": "business"
+  },
+  {
+    "id": "digisoft-bangladesh",
+    "name_en": "DIGISOFT Bangladesh",
+    "qid": "Q140330204",
+    "type": "business"
+  },
+  {
+    "id": "rads",
+    "name_en": "RADS",
+    "qid": "Q140355382",
+    "type": "business"
+  },
+  {
+    "id": "chum-wellness",
+    "name_bn": "চাম ওয়েলনেস",
+    "name_en": "Chum Wellness",
+    "qid": "Q140472385",
+    "type": "business"
+  },
+  {
+    "id": "visa-center-bangladesh",
+    "name_en": "Visa Center Bangladesh",
+    "qid": "Q140550173",
+    "type": "business"
+  },
+  {
+    "id": "brainsroot",
+    "name_en": "BRAINSROOT",
+    "qid": "Q140695146",
+    "type": "business"
+  },
+  {
+    "id": "wegro-technologies-limited",
+    "name_bn": "উইগ্রো টেকনোলজিস লিমিটেড",
+    "name_en": "WeGro Technologies Limited",
+    "qid": "Q140771633",
+    "type": "business"
+  },
+  {
+    "id": "hushburg",
+    "name_en": "Hushburg",
+    "qid": "Q140934406",
+    "type": "business"
+  },
+  {
+    "id": "extent-technologies-limited",
+    "name_bn": "এক্সটেন্ট টেকনোলজিস লিমিটেড",
+    "name_en": "Extent Technologies Limited",
+    "qid": "Q141052449",
+    "type": "business"
+  },
+  {
+    "id": "newness-go",
+    "name_en": "Newness Go",
+    "qid": "Q141171555",
+    "type": "business"
+  },
+  {
+    "id": "fenalt",
+    "name_en": "Fenalt",
+    "qid": "Q141175329",
+    "type": "business"
+  },
+  {
+    "id": "dupno-international-limited",
+    "name_bn": "ডুপনো ইন্টারন্যাশনাল লিমিটেড",
+    "name_en": "Dupno International Limited",
+    "qid": "Q141205085",
+    "type": "business"
+  },
+  {
+    "id": "devxhub",
+    "name_en": "Devxhub",
+    "qid": "Q141507875",
+    "type": "business"
+  },
+  {
+    "id": "ss-feed-industries-ltd",
+    "name_bn": "এস এস ফিড ইন্ডাস্ট্রিজ লিমিটেড",
+    "name_en": "SS Feed Industries Ltd",
+    "qid": "Q141660511",
+    "type": "business"
+  },
+  {
+    "id": "changemaker-nexus-ltd-bangladesh",
+    "name_en": "ChangeMaker Nexus Ltd (Bangladesh)",
+    "qid": "Q141668853",
+    "type": "business"
+  },
+  {
+    "id": "hhh-research-consultancy-development-bangladesh",
+    "name_en": "HHH Research Consultancy & Development (Bangladesh)",
+    "qid": "Q141670155",
+    "type": "business"
+  },
+  {
+    "id": "the-envision-tech",
+    "name_bn": "দ্যা ইনভিশন টেক",
+    "name_en": "The Envision Tech",
+    "qid": "Q142021336",
+    "type": "business"
+  },
+  {
+    "id": "zorg-it",
+    "name_en": "Zorg IT",
+    "qid": "Q142119791",
+    "type": "business"
+  },
+  {
+    "id": "edvive",
+    "name_en": "Edvive",
+    "qid": "Q142184926",
+    "type": "business"
+  },
+  {
+    "id": "microun",
+    "name_en": "Microun",
+    "qid": "Q142270987",
+    "type": "business"
+  },
+  {
+    "id": "onvolume",
+    "name_en": "OnVolume",
+    "qid": "Q142271007",
+    "type": "business"
+  },
+  {
+    "id": "framex",
+    "name_bn": "FrameX",
+    "name_en": "FrameX",
+    "qid": "Q142280715",
+    "type": "business"
+  },
+  {
+    "id": "root-foods",
+    "name_bn": "রুট ফুডস",
+    "name_en": "Root Foods",
+    "qid": "Q142282103",
+    "type": "business"
+  },
+  {
+    "city": "Chattogram Division",
+    "id": "karnaphuli-paper-mills",
+    "name_bn": "কর্ণফুলী পেপার মিলস লিমিটেড",
+    "name_en": "Karnaphuli Paper Mills",
+    "qid": "Q6372828",
+    "type": "business"
+  },
+  {
+    "city": "Chittagong",
+    "id": "amy-online-travel-agency",
+    "name_bn": "এমি - অনলাইন ট্রাভল এজেন্সি",
+    "name_en": "Amy - Online Travel Agency",
+    "qid": "Q55827583",
+    "type": "business"
+  },
+  {
+    "city": "Gulshan Avenue",
+    "id": "upay",
+    "name_bn": "উপায়",
+    "name_en": "Upay",
+    "qid": "Q109587049",
+    "type": "business"
+  },
+  {
+    "city": "Rajnagar Upazila",
+    "id": "hostorient",
+    "name_en": "HostOrient",
+    "qid": "Q141053306",
+    "type": "business"
+  },
+  {
+    "id": "cbc-co-ltd",
+    "name_en": "CBC Co., Ltd.",
+    "qid": "Q142282100",
+    "type": "business"
+  },
+  {
+    "id": "probfly-it",
+    "name_en": "Probfly IT",
+    "qid": "Q142331537",
+    "type": "business"
+  },
+  {
+    "id": "sevvenlabs",
+    "name_en": "SevvenLabs",
+    "qid": "Q142373972",
+    "type": "business"
+  },
+  {
+    "id": "altscope",
+    "name_en": "altScope",
+    "qid": "Q142374578",
+    "type": "business"
+  },
+  {
+    "id": "goldsands-hotels-resorts-limited",
+    "name_bn": "গোল্ডস্যান্ডস হোটেলস অ্যান্ড রিসোর্টস লিমিটেড",
+    "name_en": "Goldsands Hotels & Resorts Limited",
+    "qid": "Q142401600",
+    "type": "business"
+  }
+]

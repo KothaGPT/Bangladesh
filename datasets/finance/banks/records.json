@@ -1,0 +1,347 @@
+[
+  {
+    "founded_year": 1983,
+    "id": "grameen-bank",
+    "name_bn": "গ্রামীণ ব্যাংক",
+    "name_en": "Grameen Bank",
+    "qid": "Q188567",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1972,
+    "id": "agrani-bank",
+    "name_bn": "অগ্রণী ব্যাংক লিমিটেড",
+    "name_en": "Agrani Bank",
+    "qid": "Q517050",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1971,
+    "id": "bangladesh-bank",
+    "name_bn": "বাংলাদেশ ব্যাংক",
+    "name_en": "Bangladesh Bank",
+    "qid": "Q806532",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1971,
+    "id": "janata-bank-plc",
+    "name_bn": "জনতা ব্যাংক পিএলসি",
+    "name_en": "Janata Bank PLC",
+    "qid": "Q3347028",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1972,
+    "id": "sonali-bank-plc",
+    "name_bn": "সোনালী ব্যাংক পিএলসি",
+    "name_en": "Sonali Bank PLC",
+    "qid": "Q3350382",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1972,
+    "id": "rupali-bank-plc",
+    "name_bn": "রূপালী ব্যাংক পিএলসি",
+    "name_en": "Rupali Bank PLC",
+    "qid": "Q3350427",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1995,
+    "id": "al-arafah-islami-bank-limited",
+    "name_bn": "আল-আরাফাহ ইসলামী ব্যাংক লিমিটেড",
+    "name_en": "Al-Arafah Islami Bank Limited",
+    "qid": "Q4702219",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2001,
+    "id": "brac-bank-plc",
+    "name_bn": "ব্র্যাক ব্যাংক পিএলসি",
+    "name_en": "BRAC Bank PLC",
+    "qid": "Q4836322",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1995,
+    "id": "dhaka-bank-plc",
+    "name_bn": "ঢাকা ব্যাংক পিএলসি",
+    "name_en": "Dhaka Bank PLC",
+    "qid": "Q5268715",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1976,
+    "id": "ific-bank",
+    "name_bn": "আইএফআইসি ব্যাংক লিমিটেড",
+    "name_en": "IFIC Bank",
+    "qid": "Q5970690",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1999,
+    "id": "mercantile-bank-limited-bangladesh",
+    "name_bn": "মার্কেন্টাইল ব্যাংক লিমিটেড",
+    "name_en": "Mercantile Bank Limited, Bangladesh",
+    "qid": "Q6818011",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1995,
+    "id": "prime-bank-limited",
+    "name_bn": "প্রাইম ব্যাংক লিমিটেড",
+    "name_en": "Prime Bank Limited",
+    "qid": "Q7243237",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1959,
+    "id": "pubali-bank-limited",
+    "name_bn": "পূবালী ব্যাংক লিমিটেড",
+    "name_en": "Pubali Bank Limited",
+    "qid": "Q7257253",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1995,
+    "id": "southeast-bank-plc",
+    "name_bn": "সাউথইস্ট ব্যাংক পিএলসি",
+    "name_en": "Southeast Bank PLC",
+    "qid": "Q7569311",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1948,
+    "id": "standard-chartered-bangladesh",
+    "name_bn": "স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশ",
+    "name_en": "Standard Chartered Bangladesh",
+    "qid": "Q7598194",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1985,
+    "id": "ncc-bank",
+    "name_bn": "এনসিসি ব্যাংক লিমিটেড",
+    "name_en": "NCC Bank",
+    "qid": "Q10294413",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1983,
+    "id": "islami-bank-bangladesh",
+    "name_bn": "ইসলামী ব্যাংক বাংলাদেশ পিএলসি",
+    "name_en": "Islami Bank Bangladesh",
+    "qid": "Q12486811",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1992,
+    "id": "eastern-bank-bangladesh",
+    "name_bn": "ইস্টার্ণ ব্যাংক পিএলসি",
+    "name_en": "Eastern Bank (Bangladesh)",
+    "qid": "Q14533113",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1973,
+    "id": "bangladesh-krishi-bank",
+    "name_bn": "বাংলাদেশ কৃষি ব্যাংক",
+    "name_en": "Bangladesh Krishi Bank",
+    "qid": "Q16345932",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1990,
+    "id": "export-import-bank-of-bangladesh",
+    "name_bn": "এক্সিম ব্যাংক",
+    "name_en": "Export Import Bank of Bangladesh",
+    "qid": "Q17509813",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2013,
+    "id": "nrb-bank",
+    "name_bn": "এনআরবি ব্যাংক লিমিটেড",
+    "name_en": "NRB Bank",
+    "qid": "Q18128833",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1976,
+    "id": "investment-corporation-of-bangladesh",
+    "name_bn": "ইনভেস্টমেন্ট কর্পোরেশন অব বাংলাদেশ",
+    "name_en": "Investment Corporation of Bangladesh",
+    "qid": "Q18385199",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1981,
+    "id": "ab-bank-plc",
+    "name_bn": "এবি ব্যাংক পিএলসি",
+    "name_en": "AB Bank PLC",
+    "qid": "Q19604330",
+    "type": "bank"
+  },
+  {
+    "id": "premier-bank-plc",
+    "name_bn": "দি প্রিমিয়ার ব্যাংক পিএলসি",
+    "name_en": "Premier Bank PLC.",
+    "qid": "Q19741018",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1999,
+    "id": "mutual-trust-bank-plc",
+    "name_bn": "মিউচুয়াল ট্রাস্ট ব্যাংক লিমিটেড",
+    "name_en": "Mutual Trust Bank PLC",
+    "qid": "Q22907128",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1988,
+    "id": "basic-bank-limited",
+    "name_bn": "বেসিক ব্যাংক লিমিটেড",
+    "name_en": "BASIC Bank Limited",
+    "qid": "Q23777925",
+    "type": "bank"
+  },
+  {
+    "id": "the-city-bank",
+    "name_bn": "সিটি ব্যাংক লিমিটেড",
+    "name_en": "The City Bank",
+    "qid": "Q23808113",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1999,
+    "id": "first-security-islami-bank-limited",
+    "name_bn": "ফার্স্ট সিকিউরিটি ইসলামী ব্যাংক লিমিটেড",
+    "name_en": "First Security Islami Bank Limited",
+    "qid": "Q24945823",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2016,
+    "id": "shimanto-bank",
+    "name_bn": "সীমান্ত ব্যাংক লিমিটেড",
+    "name_en": "Shimanto Bank",
+    "qid": "Q27987913",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2010,
+    "id": "probashi-kallyan-bank",
+    "name_bn": "প্রবাসী কল্যাণ ব্যাংক",
+    "name_en": "Probashi Kallyan Bank",
+    "qid": "Q27990635",
+    "type": "bank"
+  },
+  {
+    "founded_year": 1988,
+    "id": "standard-bank-limited",
+    "name_bn": "স্ট্যান্ডার্ড ব্যাংক লিমিটেড",
+    "name_en": "Standard Bank Limited",
+    "qid": "Q28225438",
+    "type": "bank"
+  },
+  {
+    "id": "idlc-finance-plc",
+    "name_bn": "আইডিএলসি ফাইন্যান্স পি এল সি",
+    "name_en": "IDLC Finance PLC",
+    "qid": "Q29025080",
+    "type": "bank"
+  },
+  {
+    "id": "global-islami-bank",
+    "name_bn": "গ্লোবাল ইসলামী ব্যাংক লিমিটেড",
+    "name_en": "Global Islami Bank",
+    "qid": "Q30135177",
+    "type": "bank"
+  },
+  {
+    "id": "union-bank-limited",
+    "name_bn": "ইউনিয়ন ব্যাংক লিমিটেড",
+    "name_en": "Union Bank Limited",
+    "qid": "Q30135181",
+    "type": "bank"
+  },
+  {
+    "id": "midland-bank-limited",
+    "name_bn": "মিডল্যান্ড ব্যাংক লিমিটেড",
+    "name_en": "Midland Bank Limited",
+    "qid": "Q30135186",
+    "type": "bank"
+  },
+  {
+    "id": "padma-bank-plc",
+    "name_bn": "পদ্মা ব্যাংক পিএলসি",
+    "name_en": "Padma Bank PLC",
+    "qid": "Q30135188",
+    "type": "bank"
+  },
+  {
+    "id": "modhumoti-bank-plc",
+    "name_bn": "মধুমতি ব্যাংক পিএলসি",
+    "name_en": "Modhumoti Bank PLC.",
+    "qid": "Q30135191",
+    "type": "bank"
+  },
+  {
+    "id": "south-bangla-agriculture-and-commerce-bank-limited",
+    "name_bn": "সাউথ বাংলা এগ্রিকালচার এন্ড কমার্স ব্যাংক লিমিটেড",
+    "name_en": "South Bangla Agriculture and Commerce Bank Limited",
+    "qid": "Q30135193",
+    "type": "bank"
+  },
+  {
+    "id": "palli-sanchay-bank",
+    "name_bn": "পল্লী সঞ্চয় ব্যাংক",
+    "name_en": "Palli Sanchay Bank",
+    "qid": "Q30135196",
+    "type": "bank"
+  },
+  {
+    "id": "community-bank-bangladesh-limited",
+    "name_bn": "কমিউনিটি ব্যাংক বাংলাদেশ লিমিটেড",
+    "name_en": "Community Bank Bangladesh Limited",
+    "qid": "Q65091234",
+    "type": "bank"
+  },
+  {
+    "id": "bengal-commercial-bank",
+    "name_bn": "বেঙ্গল কমার্শিয়াল ব্যাংক",
+    "name_en": "Bengal Commercial Bank",
+    "qid": "Q97383420",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2020,
+    "id": "citizens-bank-plc",
+    "name_bn": "সিটিজেনস ব্যাংক পিএলসি",
+    "name_en": "Citizens Bank Plc",
+    "qid": "Q106398869",
+    "type": "bank"
+  },
+  {
+    "id": "nrb-commercial-bank-limited",
+    "name_bn": "এনআরবি কমার্শিয়াল ব্যাংক লিমিটেড",
+    "name_en": "NRB Commercial Bank Limited",
+    "qid": "Q112968509",
+    "type": "bank"
+  },
+  {
+    "id": "sammilito-islami-bank",
+    "name_bn": "সম্মিলিত ইসলামী ব্যাংক",
+    "name_en": "Sammilito Islami Bank",
+    "qid": "Q137184022",
+    "type": "bank"
+  },
+  {
+    "founded_year": 2010,
+    "id": "sandhani-life-finance-limited",
+    "name_en": "Sandhani Life Finance Limited",
+    "qid": "Q142193569",
+    "type": "bank"
+  }
+]

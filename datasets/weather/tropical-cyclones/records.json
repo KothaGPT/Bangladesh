@@ -1,0 +1,55 @@
+[
+  {
+    "end_date": "1988-11-30",
+    "id": "1988-bangladesh-cyclone",
+    "name_bn": "১৯৮৮ বাংলাদেশ ঘূর্ণিঝড়",
+    "name_en": "1988 Bangladesh cyclone",
+    "qid": "Q20164486",
+    "start_date": "1988-11-21",
+    "type": "tropical_cyclone"
+  },
+  {
+    "end_date": "2019-11-11",
+    "id": "cyclone-matmo-bulbul",
+    "name_bn": "ঘূর্ণিঝড় মাতমো-বুলবুল",
+    "name_en": "Cyclone Matmo-Bulbul",
+    "qid": "Q74152090",
+    "start_date": "2019-10-29",
+    "type": "tropical_cyclone"
+  },
+  {
+    "end_date": "2020-05-21",
+    "id": "cyclone-amphan",
+    "name_bn": "ঘূর্ণিঝড় আম্পান",
+    "name_en": "Cyclone Amphan",
+    "qid": "Q94694597",
+    "start_date": "2020-05-16",
+    "type": "tropical_cyclone"
+  },
+  {
+    "end_date": "2022-10-26",
+    "id": "cyclone-sitrang",
+    "name_bn": "ঘূর্ণিঝড় সিত্রাং",
+    "name_en": "Cyclone Sitrang",
+    "qid": "Q114832812",
+    "start_date": "2022-10-22",
+    "type": "tropical_cyclone"
+  },
+  {
+    "end_date": "2023-05-15",
+    "id": "cyclone-mocha",
+    "name_bn": "ঘূর্ণিঝড় মোখা",
+    "name_en": "Cyclone Mocha",
+    "qid": "Q118289190",
+    "start_date": "2023-05-09",
+    "type": "tropical_cyclone"
+  },
+  {
+    "id": "cyclone-remal",
+    "name_bn": "ঘূর্ণিঝড় রেমাল",
+    "name_en": "Cyclone Remal",
+    "qid": "Q126097801",
+    "start_date": "2024-05-24",
+    "type": "tropical_cyclone"
+  }
+]

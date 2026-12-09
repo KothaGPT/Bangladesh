@@ -1,0 +1,275 @@
+[
+  {
+    "id": "ministry-of-expatriates-welfare-and-overseas-employment",
+    "name_bn": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়",
+    "name_en": "Ministry of Expatriates' Welfare and Overseas Employment",
+    "qid": "Q24893825",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-local-government-rural-development-and-co-operatives",
+    "name_bn": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়",
+    "name_en": "Ministry of Local Government, Rural Development and Co-operatives",
+    "qid": "Q24893903",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-fisheries-and-livestock",
+    "name_bn": "মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়",
+    "name_en": "Ministry of Fisheries and Livestock",
+    "qid": "Q24895111",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-chittagong-hill-tracts-affairs",
+    "name_bn": "পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Chittagong Hill Tracts Affairs",
+    "qid": "Q24897286",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-women-and-children-affairs",
+    "name_bn": "নারী ও শিশু বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Women and Children Affairs",
+    "qid": "Q24897339",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-liberation-war-affairs",
+    "name_bn": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Liberation War Affairs",
+    "qid": "Q25204276",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-religious-affairs",
+    "name_bn": "ধর্ম বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Religious Affairs",
+    "qid": "Q25204280",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-railways",
+    "name_bn": "রেলপথ মন্ত্রণালয়",
+    "name_en": "Ministry of Railways",
+    "qid": "Q25204295",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-commerce",
+    "name_bn": "বাণিজ্য মন্ত্রণালয়",
+    "name_en": "Ministry of Commerce",
+    "qid": "Q25209215",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-civil-aviation-and-tourism",
+    "name_bn": "বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়",
+    "name_en": "Ministry of Civil Aviation and Tourism",
+    "qid": "Q25209250",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-water-resources",
+    "name_bn": "পানি সম্পদ মন্ত্রণালয়",
+    "name_en": "Ministry of Water Resources",
+    "qid": "Q25209275",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-planning",
+    "name_bn": "পরিকল্পনা মন্ত্রণালয়",
+    "name_en": "Ministry of Planning",
+    "qid": "Q25209286",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-shipping",
+    "name_bn": "নৌপরিবহন মন্ত্রণালয়",
+    "name_en": "Ministry of Shipping",
+    "qid": "Q25209292",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-labour-and-employment",
+    "name_bn": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়",
+    "name_en": "Ministry of Labour and Employment",
+    "qid": "Q25209333",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-youth-and-sports-bangladesh",
+    "name_bn": "যুব ও ক্রীড়া মন্ত্রণালয়",
+    "name_en": "Ministry of Youth and Sports (Bangladesh)",
+    "qid": "Q25209337",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-industries",
+    "name_bn": "শিল্প মন্ত্রণালয়",
+    "name_en": "Ministry of Industries",
+    "qid": "Q25302675",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-foreign-affairs",
+    "name_bn": "পররাষ্ট্র মন্ত্রণালয়",
+    "name_en": "Ministry of Foreign Affairs",
+    "qid": "Q3347142",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-education",
+    "name_bn": "শিক্ষা মন্ত্রণালয়",
+    "name_en": "Ministry of Education",
+    "qid": "Q6866840",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-environment-forest-and-climate-change",
+    "name_bn": "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়",
+    "name_en": "Ministry of Environment, Forest and Climate Change",
+    "qid": "Q13058854",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-textiles-and-jute",
+    "name_bn": "বস্ত্র ও পাট মন্ত্রণালয়",
+    "name_en": "Ministry of Textiles and Jute",
+    "qid": "Q15725892",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-health-and-family-welfare",
+    "name_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়",
+    "name_en": "Ministry of Health and Family Welfare",
+    "qid": "Q16952233",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-defence",
+    "name_bn": "প্রতিরক্ষা মন্ত্রণালয়",
+    "name_en": "Ministry of Defence",
+    "qid": "Q17015270",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-finance",
+    "name_bn": "অর্থ মন্ত্রণালয়",
+    "name_en": "Ministry of Finance",
+    "qid": "Q17068712",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-science-and-technology",
+    "name_bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়",
+    "name_en": "Ministry of Science and Technology",
+    "qid": "Q17068754",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-home-affairs",
+    "name_bn": "স্বরাষ্ট্র মন্ত্রণালয়",
+    "name_en": "Ministry of Home Affairs",
+    "qid": "Q17073581",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-food",
+    "name_bn": "খাদ্য মন্ত্রণালয়",
+    "name_en": "Ministry of Food",
+    "qid": "Q18987367",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-posts-telecommunications-and-information-technology",
+    "name_bn": "ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়",
+    "name_en": "Ministry of Posts, Telecommunications and Information Technology",
+    "qid": "Q18987498",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-information-and-broadcasting",
+    "name_bn": "তথ্য ও সম্প্রচার মন্ত্রণালয়",
+    "name_en": "Ministry of Information and Broadcasting",
+    "qid": "Q18987536",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-cultural-affairs",
+    "name_bn": "সংস্কৃতি বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Cultural Affairs",
+    "qid": "Q19745020",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-law-justice-and-parliamentary-affairs",
+    "name_bn": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়",
+    "name_en": "Ministry of Law, Justice and Parliamentary Affairs",
+    "qid": "Q20612468",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-agriculture",
+    "name_bn": "কৃষি মন্ত্রণালয়",
+    "name_en": "Ministry of Agriculture",
+    "qid": "Q20612519",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-public-administration",
+    "name_bn": "জনপ্রশাসন মন্ত্রণালয়",
+    "name_en": "Ministry of Public Administration",
+    "qid": "Q20612609",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-social-welfare",
+    "name_bn": "সমাজকল্যাণ মন্ত্রণালয়",
+    "name_en": "Ministry of Social Welfare",
+    "qid": "Q20613329",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-power-energy-and-mineral-resources",
+    "name_bn": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়",
+    "name_en": "Ministry of Power, Energy and Mineral Resources",
+    "qid": "Q24301315",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-primary-and-mass-education",
+    "name_bn": "প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়",
+    "name_en": "Ministry of Primary and Mass Education",
+    "qid": "Q24471468",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-land",
+    "name_bn": "ভূমি মন্ত্রণালয়",
+    "name_en": "Ministry of Land",
+    "qid": "Q24884019",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-housing-and-public-works",
+    "name_bn": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয়",
+    "name_en": "Ministry of Housing and Public Works",
+    "qid": "Q24886707",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-disaster-management-and-relief",
+    "name_bn": "দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়",
+    "name_en": "Ministry of Disaster Management and Relief",
+    "qid": "Q24891374",
+    "type": "ministry"
+  },
+  {
+    "id": "ministry-of-road-transport-and-bridges",
+    "name_bn": "সড়ক পরিবহন ও সেতু মন্ত্রণালয়",
+    "name_en": "Ministry of Road Transport and Bridges",
+    "qid": "Q24892364",
+    "type": "ministry"
+  }
+]

@@ -1,0 +1,759 @@
+[
+  {
+    "id": "gauda",
+    "name_bn": "গৌড়",
+    "name_en": "Gauḍa",
+    "qid": "Q1496277",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "momin-mosque",
+    "name_bn": "মমিন মসজিদ",
+    "name_en": "Momin Mosque",
+    "qid": "Q3906655",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "bhitagarh",
+    "name_bn": "ভিতরগড় দুর্গ",
+    "name_en": "Bhitagarh",
+    "qid": "Q4901839",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "jagaddala-mahavihara",
+    "name_bn": "জগদ্দল বিহার",
+    "name_en": "Jagaddala Mahavihara",
+    "qid": "Q6122067",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "shita-coat-bihar-nawabganj",
+    "name_bn": "সীতাকোট বিহার",
+    "name_en": "Shita Coat Bihar, Nawabganj",
+    "qid": "Q7499134",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "borot-bhayna",
+    "name_bn": "ভরতভায়না",
+    "name_en": "Borot Bhayna",
+    "qid": "Q16346081",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "gopalganj-twin-temple",
+    "name_bn": "গোপালগঞ্জ মন্দির",
+    "name_en": "Gopalganj Twin Temple",
+    "qid": "Q19891608",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "kodla-math",
+    "name_bn": "কোদলা মঠ",
+    "name_en": "Kodla Math",
+    "qid": "Q20824023",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "shahzadpur-kachharibari",
+    "name_bn": "রবীন্দ্র কাছারি বাড়ি",
+    "name_en": "Shahzadpur Kachharibari",
+    "qid": "Q24896853",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "palace-of-raja-harish-chandra-savar",
+    "name_bn": "রাজা হরিশচন্দ্রের প্রাসাদ",
+    "name_en": "Palace of Raja Harish Chandra, Savar",
+    "qid": "Q25587362",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "gokul-medh",
+    "name_bn": "গোকুল মেধ",
+    "name_en": "Gokul Medh",
+    "qid": "Q25588540",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "group-of-megalithic-tombs",
+    "name_bn": "মেগালিথ সমাধি সৌধ",
+    "name_en": "Group of Megalithic Tombs",
+    "qid": "Q26789805",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "dargah-of-shah-ismail-gaji",
+    "name_bn": "শাহ ইসমাইল গাজীর দরগাহ",
+    "name_en": "Dargah of Shah Ismail Gaji",
+    "qid": "Q26981425",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "reza-khoda-mosque",
+    "name_bn": "রেজা খোদা মসজিদ",
+    "name_en": "Reza Khoda Mosque",
+    "qid": "Q27044949",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "mithapukur-bara-mosque",
+    "name_bn": "মিঠাপুকুর বড় মসজিদ",
+    "name_en": "Mithapukur Bara Mosque",
+    "qid": "Q27098211",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "kadirbox-mondal-mosque",
+    "name_bn": "কাদিরবক্স মন্ডল মসজিদ",
+    "name_en": "Kadirbox Mondal Mosque",
+    "qid": "Q27212047",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "krishna-temple-magura",
+    "name_bn": "কৃষ্ণ মন্দির (মাগুরা)",
+    "name_en": "Krishna Temple (Magura)",
+    "qid": "Q27215249",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "khalishpur-nilkuthi-bhaban",
+    "name_bn": "খালিশপুর নীলকুঠি ভবন",
+    "name_en": "Khalishpur Nilkuthi Bhaban",
+    "qid": "Q27215274",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "dasa-vuja-temple",
+    "name_bn": "দশ ভূজা মন্দির",
+    "name_en": "Dasa Vuja Temple",
+    "qid": "Q27215418",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "house-of-nihar-ranjan-gupta",
+    "name_bn": "নীহাররঞ্জন গুপ্তের বাড়ি",
+    "name_en": "House of Nihar Ranjan Gupta",
+    "qid": "Q27215430",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "patharghata",
+    "name_bn": "পাথরঘাটা",
+    "name_en": "Patharghata",
+    "qid": "Q27216027",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "keshtha-khepar-math-puthia",
+    "name_bn": "কেষ্ট ক্ষ্যাপার মঠ",
+    "name_en": "Keshtha Khepar Math, Puthia",
+    "qid": "Q27216109",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "krishnapur-gobinda-temple-puthia",
+    "name_bn": "কৃষ্ণপুর গোবিন্দ মন্দির, পুঠিয়া",
+    "name_en": "Krishnapur Gobinda Temple, Puthia",
+    "qid": "Q27216220",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "gosai-akhra",
+    "name_bn": "গোসাই আখড়া",
+    "name_en": "Gosai Akhra",
+    "qid": "Q27216295",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "laldighi-temple",
+    "name_bn": "লালদিঘি মন্দির",
+    "name_en": "Laldighi Temple",
+    "qid": "Q27231656",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "golakdham-temple",
+    "name_bn": "গোলকধাম মন্দির",
+    "name_en": "Golakdham Temple",
+    "qid": "Q27231671",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "ramsagar-temple",
+    "name_bn": "রামসাগর মন্দির",
+    "name_en": "Ramsagar Temple",
+    "qid": "Q27231672",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "chor-chakravortys-mound",
+    "name_bn": "চোর চক্রবর্তীর ঢিবি",
+    "name_en": "Chor Chakravorty’s Mound",
+    "qid": "Q27231673",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "bibi-begni-mosque",
+    "name_bn": "বিবি বেগনী মসজিদ",
+    "name_en": "Bibi Begni Mosque",
+    "qid": "Q31724401",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "house-of-begum-rokeya",
+    "name_bn": "বেগম রোকেয়ার বাড়ি",
+    "name_en": "House of Begum Rokeya",
+    "qid": "Q31724435",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "fulchouki-mosque",
+    "name_bn": "ফুলচৌকি মসজিদ",
+    "name_en": "Fulchouki Mosque",
+    "qid": "Q31724438",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "ancient-mosque-adjacent-house-of-begum-rokeya",
+    "name_bn": "বেগম রোকেয়ার বাড়ি সংলগ্ন প্রাচীন মসজিদ",
+    "name_en": "Ancient Mosque Adjacent House of Begum Rokeya",
+    "qid": "Q31724483",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "nidaria-mosque",
+    "name_bn": "নিদারিয়া মসজিদ",
+    "name_en": "Nidaria Mosque",
+    "qid": "Q31724498",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "atowari-imambara",
+    "name_bn": "আটোয়ারী ইমামবাড়া",
+    "name_en": "Atowari Imambara",
+    "qid": "Q31724516",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "bordeshwari-temple",
+    "name_bn": "বরদেশ্বরী মন্দির",
+    "name_en": "Bordeshwari Temple",
+    "qid": "Q31724524",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "shahjadpur-dargah-mosque",
+    "name_bn": "শাহজাদপুর দরগাহ মসজিদ",
+    "name_en": "Shahjadpur Dargah Mosque",
+    "qid": "Q31724612",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "pathagar-mosque",
+    "name_bn": "পাঠাগার ঢিবি",
+    "name_en": "Pathagar Mosque",
+    "qid": "Q31724673",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "archaeological-remains-at-uchai-village",
+    "name_bn": "উঁচাই গ্রামের প্রত্নতাত্ত্বিক ধ্বংসাবশেষ",
+    "name_en": "Archaeological remains at Uchai Village",
+    "qid": "Q31724715",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "arifail-shrine",
+    "name_bn": "আড়িফাইল মাজার",
+    "name_en": "Arifail Shrine",
+    "qid": "Q38079954",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "nateshwar-deul",
+    "name_bn": "নাটেশ্বর",
+    "name_en": "Nateshwar Deul",
+    "qid": "Q101413636",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "alhaj-zamir-khan-jame-mosque",
+    "name_bn": "আলহাজ্ব জমির খাঁ জামে মসজিদ",
+    "name_en": "Alhaj Zamir Khan Jame Mosque",
+    "qid": "Q122442051",
+    "type": "archaeological_site"
+  },
+  {
+    "id": "darashbari-madrasha",
+    "name_bn": "দারাস বাড়ী মাদ্রাসা",
+    "name_en": "Darashbari Madrasha",
+    "qid": "Q126325987",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Dhaka",
+    "id": "saat-masjid",
+    "name_bn": "সাত গম্বুজ মসজিদ",
+    "name_en": "Saat Masjid",
+    "qid": "Q7395716",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barisal Division",
+    "id": "archaeological-sites-in-barishal-division",
+    "name_bn": "বরিশাল বিভাগের প্রত্নতাত্ত্বিক স্থান",
+    "name_en": "Archaeological sites in Barishal Division",
+    "qid": "Q76505468",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Dhaka Division",
+    "id": "archaeological-sites-in-dhaka-division",
+    "name_bn": "ঢাকা বিভাগের প্রত্নতাত্ত্বিক স্থান",
+    "name_en": "Archaeological sites in Dhaka Division",
+    "qid": "Q82864520",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Shariatpur District",
+    "id": "rudrakar-matha",
+    "name_bn": "রুদ্রকর মঠ",
+    "name_en": "Rudrakar Matha",
+    "qid": "Q97497457",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Shariatpur District",
+    "id": "fatehjongpur-fort",
+    "name_bn": "ফতেহজংপুর দুর্গ",
+    "name_en": "Fatehjongpur Fort",
+    "qid": "Q122725521",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barguna District",
+    "id": "bibi-chini-mosque",
+    "name_bn": "বিবি চিনি মসজিদ",
+    "name_en": "Bibi Chini Mosque",
+    "qid": "Q31724132",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barisal Division",
+    "id": "collectorate-bhaban",
+    "name_bn": "কালেক্টরেট ভবন, বরিশাল",
+    "name_en": "Collectorate Bhaban",
+    "qid": "Q31724336",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Dhaka District",
+    "id": "khan-mohammad-mirdha-mosque",
+    "name_bn": "খান মোহাম্মদ মৃধা মসজিদ",
+    "name_en": "Khan Mohammad Mirdha Mosque",
+    "qid": "Q2667438",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla District",
+    "id": "mainamati",
+    "name_bn": "ময়নামতি",
+    "name_en": "Mainamati",
+    "qid": "Q6736254",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla District",
+    "id": "shalban-vihara",
+    "name_bn": "শালবন বৌদ্ধ বিহার",
+    "name_en": "Shalban Vihara",
+    "qid": "Q7487152",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Dhaka District",
+    "id": "sat-gambuj-mosque-tomb",
+    "name_bn": "সাত গম্বুজ মসজিদ সমাধি",
+    "name_en": "Sat Gambuj Mosque Tomb",
+    "qid": "Q82869059",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla District",
+    "id": "new-shalban-vihara",
+    "name_bn": "নতুন শালবন বিহার",
+    "name_en": "New Shalban Vihara",
+    "qid": "Q111849376",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Bogura District",
+    "id": "mahasthangarh",
+    "name_bn": "মহাস্থানগড়",
+    "name_en": "Mahasthangarh",
+    "qid": "Q3085127",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Bogura District",
+    "id": "pundranagar",
+    "name_bn": "পুন্ড্রনগর",
+    "name_en": "Pundranagar",
+    "qid": "Q7260091",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Bogura District",
+    "id": "palace-of-parshuram",
+    "name_bn": "পরশুরামের প্রাসাদ",
+    "name_en": "Palace of Parshuram",
+    "qid": "Q25588508",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Bogura District",
+    "id": "mangalkot",
+    "name_bn": "মঙ্গলকোট",
+    "name_en": "Mangalkot",
+    "qid": "Q31724751",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jhalokati District",
+    "id": "saturia-zamindar-bari",
+    "name_bn": "সাতুরিয়া জমিদার বাড়ি",
+    "name_en": "Saturia Zamindar Bari",
+    "qid": "Q31724845",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jhalokati District",
+    "id": "khanbari-old-jami-mosque-complex",
+    "name_bn": "খানবাড়ি পুরাতন জামে মসজিদ",
+    "name_en": "Khanbari Old Jami Mosque Complex",
+    "qid": "Q76648704",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jhalokati District",
+    "id": "ancient-jami-mosque-rajapur-upazila",
+    "name_bn": "প্রাচীন জামে মসজিদ, রাজাপুর, ঝালকাঠি",
+    "name_en": "Ancient Jami Mosque, Rajapur Upazila",
+    "qid": "Q82863223",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jashore District",
+    "id": "egaro-shiv-temple",
+    "name_bn": "এগারো শিব মন্দির",
+    "name_en": "Egaro Shiv Temple",
+    "qid": "Q27215228",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jhalokati District",
+    "id": "galua-paka-mosque",
+    "name_bn": "গালুয়া পাকা মসজিদ",
+    "name_en": "Galua Paka Mosque",
+    "qid": "Q31724137",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Sunamganj District",
+    "id": "gourarong-jomidar-bari",
+    "name_bn": "গৌরারং জমিদার বাড়ি",
+    "name_en": "Gourarong Jomidar Bari",
+    "qid": "Q64343361",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Pirojpur District",
+    "id": "rayerkathi-jomidar-bari",
+    "name_bn": "রায়েরকাঠি জমিদার বাড়ি",
+    "name_en": "Rayerkathi Jomidar Bari",
+    "qid": "Q64861170",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Chattogram District",
+    "id": "jhewari",
+    "name_en": "Jhewari",
+    "qid": "Q96049700",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Kushtia District",
+    "id": "sonaikundi-nilkuthi",
+    "name_bn": "সোনাইকুণ্ডি নীলকুঠি",
+    "name_en": "Sonaikundi Nilkuthi",
+    "qid": "Q126326748",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Patuakhali District",
+    "id": "shrirampur-mosque",
+    "name_bn": "শ্রীরামপুর মসজিদ",
+    "name_en": "Shrirampur Mosque",
+    "qid": "Q76529966",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Patuakhali District",
+    "id": "majidbaria-shahi-mosque",
+    "name_bn": "মজিদবাড়িয়া শাহী মসজিদ",
+    "name_en": "Majidbaria Shahi Mosque",
+    "qid": "Q76633918",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Naogaon District",
+    "id": "bhimer-panti",
+    "name_bn": "ভিমের পান্টি",
+    "name_en": "Bhimer Panti",
+    "qid": "Q27459148",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Naogaon District",
+    "id": "balihar-rajbari",
+    "name_bn": "বলিহার রাজবাড়ী",
+    "name_en": "Balihar Rajbari",
+    "qid": "Q31724215",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Naogaon District",
+    "id": "agrapuri-vihar",
+    "name_bn": "অগ্রপুরী বিহার",
+    "name_en": "Agrapuri Vihar",
+    "qid": "Q31724619",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "colonel-mura",
+    "name_bn": "কর্নেলের মুড়া",
+    "name_en": "Colonel Mura",
+    "qid": "Q56085884",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "balagajir-mura",
+    "name_bn": "বালাগাজীর মুড়া",
+    "name_en": "Balagajir Mura",
+    "qid": "Q63213506",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "bairagir-mura",
+    "name_bn": "বৈরাগী মুড়া",
+    "name_en": "Bairagir Mura",
+    "qid": "Q63213510",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Badalgachhi Upazila",
+    "id": "paharpur",
+    "name_bn": "পাহাড়পুর",
+    "name_en": "Paharpur",
+    "qid": "Q96050749",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Bakshiganj Upazila",
+    "id": "kamalpur-battlefield",
+    "name_bn": "কামালপুর যুদ্ধক্ষেত্র",
+    "name_en": "Kamalpur Battlefield",
+    "qid": "Q141829952",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barishal District",
+    "id": "karapur-miah-bari-mosque",
+    "name_bn": "কড়াপুর মিয়াবাড়ি মসজিদ",
+    "name_en": "Karapur Miah Bari Mosque",
+    "qid": "Q25587967",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barishal District",
+    "id": "qasba-mosque",
+    "name_bn": "কসবা মসজিদ",
+    "name_en": "Qasba Mosque",
+    "qid": "Q31724128",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barishal District",
+    "id": "kamalapur-mosque",
+    "name_bn": "কমলাপুর মসজিদ",
+    "name_en": "Kamalapur Mosque",
+    "qid": "Q31724129",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barishal District",
+    "id": "mahilara-sarkar-math",
+    "name_bn": "সরকার মঠ",
+    "name_en": "Mahilara Sarkar Math",
+    "qid": "Q31724140",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Barishal District",
+    "id": "nasrat-gazi-mosque",
+    "name_bn": "নসরত গাজীর মসজিদ",
+    "name_en": "Nasrat Gazi Mosque",
+    "qid": "Q31724627",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Ujirpur Union",
+    "id": "ujirpur-mound",
+    "name_bn": "উজিরপুর টিলা",
+    "name_en": "Ujirpur Mound",
+    "qid": "Q56158811",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Kaliganj Upazila",
+    "id": "gorar-mosque",
+    "name_bn": "গোরার মসজিদ",
+    "name_en": "Gorar Mosque",
+    "qid": "Q138732335",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "anand-bihar",
+    "name_bn": "আনন্দবিহার",
+    "name_en": "Anand Bihar",
+    "qid": "Q13056967",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "kotila-mura",
+    "name_bn": "কুটিলা মুড়া",
+    "name_en": "Kotila Mura",
+    "qid": "Q13057582",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "itakhola-mura",
+    "name_bn": "ইটাখোলা মুড়া",
+    "name_en": "Itakhola Mura",
+    "qid": "Q16345035",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "rupban-mura",
+    "name_bn": "রূপবান মুড়া",
+    "name_en": "Rupban Mura",
+    "qid": "Q26962476",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "charpatra-mura",
+    "name_bn": "চারপত্র মুড়া",
+    "name_en": "Charpatra Mura",
+    "qid": "Q29838798",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "lotikot-mura",
+    "name_bn": "লতিকোট মুড়া",
+    "name_en": "Lotikot Mura",
+    "qid": "Q31724363",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Cumilla Adarsha Sadar Upazila",
+    "id": "chandi-mura",
+    "name_bn": "চন্ডীমুড়া",
+    "name_en": "Chandi Mura",
+    "qid": "Q31724582",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Sonargaon Upazila",
+    "id": "sonargaon",
+    "name_bn": "সোনারগাঁও",
+    "name_en": "Sonargaon",
+    "qid": "Q3350313",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Belabo Upazila",
+    "id": "wari-bateshwar-ruins",
+    "name_bn": "উয়ারী-বটেশ্বর",
+    "name_en": "Wari-Bateshwar ruins",
+    "qid": "Q7969421",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Sonargaon Upazila",
+    "id": "panam-city",
+    "name_bn": "পানাম নগর",
+    "name_en": "Panam City",
+    "qid": "Q13058532",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Badarganj Upazila",
+    "id": "chaprakot-mound",
+    "name_bn": "চাপড়াকোট ঢিবি",
+    "name_en": "Chaprakot Mound",
+    "qid": "Q27126763",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Koyra Upazila",
+    "id": "mosjidkur-mosque",
+    "name_bn": "মসজিদকুঁড় মসজিদ",
+    "name_en": "Mosjidkur Mosque",
+    "qid": "Q27215504",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Kalaroa Upazila",
+    "id": "sham-shundor-temple",
+    "name_bn": "শ্যাম সুন্দর মন্দির",
+    "name_en": "Sham Shundor Temple",
+    "qid": "Q27215673",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Gomostapur",
+    "id": "rohanpur-octagonal-tomb",
+    "name_bn": "রহনপুর অষ্টভুজী সমাধিসৌধ",
+    "name_en": "Rohanpur Octagonal Tomb",
+    "qid": "Q25587690",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Jhaudia Union",
+    "id": "jhaudia-shahi-mosque",
+    "name_bn": "ঝাউদিয়া শাহী মসজিদ",
+    "name_en": "Jhaudia Shahi Mosque",
+    "qid": "Q27215340",
+    "type": "archaeological_site"
+  },
+  {
+    "city": "Raruli Union",
+    "id": "house-of-sir-prafulla-chandra-roy",
+    "name_bn": "স্যার প্রফুল্ল চন্দ্র রায়ের বাড়ি",
+    "name_en": "House of Sir Prafulla Chandra Roy",
+    "qid": "Q27215707",
+    "type": "archaeological_site"
+  }
+]
