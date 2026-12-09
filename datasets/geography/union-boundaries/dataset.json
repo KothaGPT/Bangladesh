@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "geojson",
+      "path": "boundaries.geojson",
+      "records": 5160,
+      "sha256": "13daed80672978fceab4d7cd9908efadc2f03b05417b99df1de74cbc78287d21"
+    }
+  ],
+  "id": "bd.geography.union-boundaries",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের ইউনিয়ন ও পৌরসভার সীমানা (সরলীকৃত)",
+    "en": "Union and municipality boundaries of Bangladesh (simplified)"
+  },
+  "primary_file": "boundaries.geojson",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:42:25.856306Z",
+    "sources": [
+      {
+        "id": "geoboundaries",
+        "name": "geoBoundaries gbOpen BGD ADM4",
+        "retrieved_at": "2026-12-09T15:42:25.856306Z",
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM4/"
+      }
+    ],
+    "verification_notes": "geoBoundaries ADM4 covers union councils, municipalities and city corporations; features carry English shapeName only, no parent linkage until union attribute data is reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}
