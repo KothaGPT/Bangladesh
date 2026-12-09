@@ -34,7 +34,7 @@ dev = [
   "pip-audit>=2.7",
   "types-jsonschema>=4.26.0.20261006",
 ]
-docs = ["mkdocs-material>=9", "mkdocstrings[python]>=0.27"]
+docs = ["mkdocs-material>=9", "mkdocstrings[python]>=1.0.8"]
 cookbook = ["bangladesh-cookbook[notebook]>=0.1.0"]
 
 [tool.uv.sources]
