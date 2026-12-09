@@ -88,14 +88,14 @@ two primary packages.
 - [x] Provide a recipe-driven cookbook (`cookbooks/`, `bangladesh-cookbook`, `bangladesh cookbook`) that stages generated datasets with checksums, provenance and quality reports before explicit promotion.
 - [ ] Define per-domain source-of-truth and update frequency with maintainers.
 - [ ] Complete legal/license review for each imported dataset.
-- [ ] Add domain-specific hierarchy and geographic integrity rules alongside each real dataset (administrative geography profile implemented for divisions/districts/upazilas/unions; extend as new domains land).
+- [ ] Add domain-specific hierarchy and geographic integrity rules alongside each real dataset (administrative geography profile implemented for divisions/districts/upazilas/unions; cross-dataset boundary integrity checks implemented in `bangladesh_catalog.geography.validate_geography_integrity` and reported as non-blocking warnings by `bangladesh data validate`; extend as new domains land).
 
 ## Phase E — API, CLI and web platform
 
 - [x] Provide a Typer CLI for local dataset lifecycle operations.
 - [x] Provide read-only FastAPI routes with request IDs and optional API-key middleware.
 - [x] Provide OpenAPI docs and configurable CORS exact-origin allowlists.
-- [ ] Enforce production rate limits at the API gateway/reverse proxy; application middleware does not provide distributed rate limiting.
+- [ ] Enforce production rate limits at the API gateway/reverse proxy; the optional in-process `RateLimitMiddleware` (`BANGLADESH_RATE_LIMIT` / `rate_limit`) is per-process defense in depth and does not provide distributed rate limiting.
 - [ ] Configure production secrets, TLS termination, access logs, metrics, alerting and backups.
 - [ ] Implement the web catalog only after its requirements and deployment target are approved.
 

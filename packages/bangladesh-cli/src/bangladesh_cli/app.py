@@ -13,6 +13,7 @@ from bangladesh_catalog import (
     build_catalog,
     create_dataset_from_file,
     validate_dataset_tree,
+    validate_geography_integrity,
 )
 from bangladesh_search import search_records
 from bangladesh_cookbook import (
@@ -131,6 +132,9 @@ def data_validate(
         sources_file=sources if sources.is_file() else None,
         max_file_bytes=max_file_bytes,
     )
+    warnings = validate_geography_integrity(root, max_file_bytes=max_file_bytes)
+    for warning in warnings:
+        console.print(f"[yellow]warning:[/yellow] {warning}")
     if errors:
         for error in errors:
             console.print(f"[red]{error}[/red]")

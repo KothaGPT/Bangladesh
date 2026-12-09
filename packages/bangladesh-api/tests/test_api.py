@@ -182,3 +182,56 @@ def test_accept_language_negotiation_respects_quality_values():
     assert response.json()["data"]["locale"] == "en-BD"
     fallback = client.get("/v1/country", headers={"Accept-Language": "en;q=0, bn;q=0"})
     assert fallback.json()["data"]["locale"] == "bn-BD"
+
+
+def test_rate_limit_returns_429_with_retry_after():
+    client = TestClient(create_app(rate_limit=(2, 60)))
+    assert client.get("/healthz").status_code == 200
+    assert client.get("/healthz").status_code == 200
+    response = client.get("/healthz")
+    assert response.status_code == 429
+    assert response.json()["detail"] == "Rate limit exceeded"
+    assert int(response.headers["Retry-After"]) >= 1
+    assert response.headers["X-Request-ID"]
+
+
+def test_rate_limit_window_resets():
+    now = [1_000.0]
+    client = TestClient(create_app(rate_limit=(1, 60), clock=lambda: now[0]))
+    assert client.get("/healthz").status_code == 200
+    assert client.get("/healthz").status_code == 429
+    now[0] += 61
+    assert client.get("/healthz").status_code == 200
+
+
+def test_rate_limit_disabled_by_default():
+    client = TestClient(create_app())
+    for _ in range(5):
+        assert client.get("/healthz").status_code == 200
+
+
+def test_rate_limit_rejects_invalid_values():
+    import pytest
+
+    with pytest.raises(ValueError):
+        create_app(rate_limit=(0, 60))
+    with pytest.raises(ValueError):
+        create_app(rate_limit=(10, 0))
+    with pytest.raises(ValueError):
+        create_app(rate_limit=(True, 60))
+
+
+def test_rate_limit_env_var_parsing(monkeypatch):
+    monkeypatch.setenv("BANGLADESH_RATE_LIMIT", "5:30")
+    client = TestClient(create_app())
+    for _ in range(5):
+        assert client.get("/healthz").status_code == 200
+    assert client.get("/healthz").status_code == 429
+
+
+def test_rate_limit_env_var_rejects_malformed(monkeypatch):
+    import pytest
+
+    monkeypatch.setenv("BANGLADESH_RATE_LIMIT", "not-a-spec")
+    with pytest.raises(ValueError):
+        create_app()
