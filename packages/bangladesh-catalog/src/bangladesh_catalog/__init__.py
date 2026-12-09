@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 from .builder import build_catalog
 from .importer import create_dataset_from_file
 from .validation import validate_dataset_tree

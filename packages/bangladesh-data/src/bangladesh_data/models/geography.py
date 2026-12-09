@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 """Geographic coordinate and boundary models."""
 
 from pydantic import Field

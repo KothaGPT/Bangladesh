@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 from .client import Bangladesh
 from .async_client import AsyncBangladesh
 from .config import SDKConfig, RetryPolicy

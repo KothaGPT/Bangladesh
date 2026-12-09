@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 """Geography endpoints backed by installed datasets."""
 
 from __future__ import annotations

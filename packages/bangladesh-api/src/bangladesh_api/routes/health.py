@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 from fastapi import APIRouter, Depends
 from ..dependencies import get_data
 from bangladesh_data import BangladeshData

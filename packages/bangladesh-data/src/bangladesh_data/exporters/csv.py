@@ -1,3 +1,7 @@
+# Copyright (c) KhulnaSoft, Ltd. All rights reserved.
+# SPDX-FileCopyrightText: 2026 KhulnaSoft, Ltd.
+# SPDX-License-Identifier: MIT
+
 """UTF-8 CSV exporter with deterministic columns and JSON-encoded nested values."""
 
 from __future__ import annotations
