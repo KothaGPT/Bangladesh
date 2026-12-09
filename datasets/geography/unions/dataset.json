@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 2564,
+      "sha256": "948272b393a87f71042c5a01bc6a666914326926c3f8fdffa6efef45fffaa56e"
+    }
+  ],
+  "id": "bd.geography.unions",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের ইউনিয়ন পরিষদসমূহ",
+    "en": "Union councils of Bangladesh"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:44:40.087700Z",
+    "sources": [
+      {
+        "id": "wikidata",
+        "name": "Wikidata union council items (Q3812392), Bangladesh",
+        "retrieved_at": "2026-12-09T15:44:40.087700Z",
+        "url": "https://www.wikidata.org/wiki/Q3812392"
+      }
+    ],
+    "verification_notes": "Wikidata has English labels for 2,564 of ~4,867 union councils; remaining items lack English labels. 4 records lack a resolved parent upazila."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}
