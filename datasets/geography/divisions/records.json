@@ -1,0 +1,58 @@
+[
+  {
+    "capital": "Barishal",
+    "id": "barishal",
+    "name_bn": "বরিশাল",
+    "name_en": "Barishal",
+    "type": "division"
+  },
+  {
+    "capital": "Chattogram",
+    "id": "chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "name_en": "Chattogram",
+    "type": "division"
+  },
+  {
+    "capital": "Dhaka",
+    "id": "dhaka",
+    "name_bn": "ঢাকা",
+    "name_en": "Dhaka",
+    "type": "division"
+  },
+  {
+    "capital": "Khulna",
+    "id": "khulna",
+    "name_bn": "খুলনা",
+    "name_en": "Khulna",
+    "type": "division"
+  },
+  {
+    "capital": "Mymensingh",
+    "id": "mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "name_en": "Mymensingh",
+    "type": "division"
+  },
+  {
+    "capital": "Rajshahi",
+    "id": "rajshahi",
+    "name_bn": "রাজশাহী",
+    "name_en": "Rajshahi",
+    "type": "division"
+  },
+  {
+    "capital": "Rangpur",
+    "id": "rangpur",
+    "name_bn": "রংপুর",
+    "name_en": "Rangpur",
+    "type": "division"
+  },
+  {
+    "capital": "Sylhet",
+    "id": "sylhet",
+    "name_bn": "সিলেট",
+    "name_en": "Sylhet",
+    "type": "division"
+  }
+]

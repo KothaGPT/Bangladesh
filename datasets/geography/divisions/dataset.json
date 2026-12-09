@@ -1,0 +1,35 @@
+{
+  "domain": "geography",
+  "files": [
+    {
+      "canonical": true,
+      "format": "json",
+      "path": "records.json",
+      "records": 8,
+      "sha256": "1123ef5d8d39543cf015d4a4f705a4589edb3358e357e5204dbb1a37e3e8b2d0"
+    }
+  ],
+  "id": "bd.geography.divisions",
+  "license": {
+    "status": "pending_review"
+  },
+  "name": {
+    "bn": "বাংলাদেশের প্রশাসনিক বিভাগসমূহ",
+    "en": "Bangladesh administrative divisions"
+  },
+  "primary_file": "records.json",
+  "provenance": {
+    "retrieved_at": "2026-12-09T15:17:50.890531Z",
+    "sources": [
+      {
+        "id": "bbs",
+        "name": "Compiled administrative geography (BBS administrative series)",
+        "retrieved_at": "2026-12-09T15:17:50.890531Z",
+        "url": "https://bbs.gov.bd/"
+      }
+    ],
+    "verification_notes": "Imported from a local file; source authority and redistribution rights have not been reviewed."
+  },
+  "status": "unverified",
+  "version": "1.0.0"
+}
