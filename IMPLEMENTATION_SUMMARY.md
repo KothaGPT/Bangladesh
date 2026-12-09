@@ -27,13 +27,18 @@ covered by the repository test suite.
 
 ## Local validation
 
-- 122 automated tests passed on the available Python 3.13 runtime.
-- Python source compilation and package TOML/workflow YAML parsing passed.
-- CLI smoke tests and the dataset-catalog-to-offline-runtime path passed.
-- Package wheel/sdist builds and a complete `uv.lock` were not verified here:
-  dependency-index DNS/network access was unavailable and Hatchling was not
-  installed locally. CI must perform those build checks on a network-enabled
-  runner before release.
+- 122 automated tests passed on Python 3.13/3.14 runtimes.
+- `uv lock` and `uv sync --all-packages --all-groups` completed cleanly;
+  the committed `uv.lock` resolves 136 packages.
+- Ruff lint/format, mypy (136 source files), REUSE lint and `pip-audit`
+  all pass.
+- Wheels and sdists built for all seven workspace distributions.
+- Installed-wheel verification in a clean Python 3.13 venv: bundled
+  schemas load via `bangladesh_schema.get_schema`, `BangladeshData`
+  country access returns `বাংলাদেশ`, and the offline
+  `bangladesh_sdk.Bangladesh` client serves `country.get()` without
+  network access.
+- The full supported Python/platform build matrix still runs in CI.
 
 ## Release and data gates
 
