@@ -24,7 +24,7 @@ skip_covered = true
 [dependency-groups]
 dev = [
   "pytest>=8.3",
-  "pytest-cov>=6",
+  "pytest-cov>=7.1.0",
   "pytest-asyncio>=0.24",
   "ruff>=0.9",
   "mypy>=1.13",
